@@ -430,37 +430,8 @@ export interface OfferFilter {
   sort: OfferSort;
   /** Only multi-buy offers ("12 für 8,00 €"). */
   multiBuy?: boolean;
-  /** Offers by what the Kaufland Card does for them; all of them when absent. */
-  card?: CardFilter;
-}
-
-/**
- * "card": offers with a price for card holders; "open": offers with a price for everybody,
- * that is without those that are only cheaper with the card.
- */
-export const CARD_FILTERS = ["all", "card", "open"] as const;
-export type CardFilter = (typeof CARD_FILTERS)[number];
-
-function passesCard(offer: Offer, card: CardFilter | undefined): boolean {
-  if (card === "card") return offer.cardPrice !== undefined;
-  if (card === "open") return offer.price !== undefined;
-  return true;
-}
-
-/** How many offers of the week each card filter leaves, apart from the other filters. */
-export function cardCounts(
-  offers: readonly Offer[],
-  week: IsoDate | null,
-  today: IsoDate,
-): Record<CardFilter, number> {
-  const current = offers.filter(
-    (o) => o.salesTo >= today && (week === null || mondayOf(o.salesFrom) === week),
-  );
-  return {
-    all: current.length,
-    card: current.filter((o) => passesCard(o, "card")).length,
-    open: current.filter((o) => passesCard(o, "open")).length,
-  };
+  /** Only offers with a price for holders of the Kaufland Card. */
+  card?: boolean;
 }
 
 /** The price is the total for several pieces, whether or not their number is known. */
@@ -492,7 +463,7 @@ function matching(offers: readonly Offer[], filter: OfferFilter, today: IsoDate)
     if (filter.week !== null && mondayOf(offer.salesFrom) !== filter.week) return false;
     if (filter.start !== null && offer.salesFrom !== filter.start) return false;
     if (filter.multiBuy && !isMultiBuy(offer)) return false;
-    if (!passesCard(offer, filter.card)) return false;
+    if (filter.card && offer.cardPrice === undefined) return false;
     if (!words.length) return true;
     const text = normalize(`${offer.title} ${offer.subtitle} ${offer.description ?? ""}`);
     return words.every((word) => text.includes(word));

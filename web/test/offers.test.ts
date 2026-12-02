@@ -3,7 +3,6 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { DataError } from "../src/data";
 import {
-  cardCounts,
   departmentCounts,
   filterOffers,
   groupCounts,
@@ -19,7 +18,6 @@ import {
   parseStoreFile,
   startDays,
   storeOffers,
-  type CardFilter,
   type Offer,
   type OfferFilter,
 } from "../src/offers";
@@ -250,24 +248,14 @@ describe("browsing", () => {
     expect(isMultiBuy(first)).toBe(false);
   });
 
-  it("filters by what the Kaufland Card does for an offer", () => {
-    const [first, second, third] = offers();
-    if (!first || !second || !third) throw new Error("fixture too small");
-    const list: Offer[] = [
-      { ...first, price: "1.29", cardPrice: "1.11" },
-      { ...second, cardPrice: "0.99" },
-      { ...third, price: "2.00" },
-    ];
-    delete list[1]?.price; // only cheaper with the card
-    delete list[2]?.cardPrice;
-    const keys = (card: CardFilter) =>
-      filterOffers(list, { ...ALL, card }, "2026-11-01")
-        .map((o) => o.key)
-        .sort();
-    expect(keys("all")).toHaveLength(3);
-    expect(keys("card")).toEqual([first.key, second.key].sort());
-    expect(keys("open")).toEqual([first.key, third.key].sort());
-    expect(cardCounts(list, null, "2026-11-01")).toEqual({ all: 3, card: 2, open: 2 });
+  it("filters offers with a price for card holders", () => {
+    const withCard = offers()
+      .filter((o) => o.cardPrice !== undefined)
+      .map((o) => o.key);
+    const found = filterOffers(offers(), { ...ALL, card: true }, SATURDAY).map((o) => o.key);
+    expect(found.length).toBeGreaterThan(0);
+    expect(found.length).toBeLessThan(filterOffers(offers(), ALL, SATURDAY).length);
+    expect(found.every((key) => withCard.includes(key))).toBe(true);
   });
 
   it("reads the pack from Kaufland's message in data without one", () => {

@@ -17,8 +17,6 @@ import { h, replaceChildren } from "./dom";
 import { formatKm } from "./geo";
 import { icon, type IconName } from "./icons";
 import {
-  CARD_FILTERS,
-  cardCounts,
   departmentCounts,
   groupCounts,
   filterOffers,
@@ -31,7 +29,6 @@ import {
   offerWeeks,
   startDays,
   storeOffers,
-  type CardFilter,
   type Offer,
   type OfferCatalog,
   type OfferFilter,
@@ -110,11 +107,6 @@ export function pageCountText(pages: number): string {
 const ALL_DEPARTMENTS = "";
 const ALL_GROUPS = "";
 const ALL_DAYS = "";
-const CARD_LABELS: Record<CardFilter, string> = {
-  all: "Alle",
-  card: "Card-Preis",
-  open: "Ohne Card",
-};
 
 function storage(): Storage | null {
   try {
@@ -142,6 +134,40 @@ function banner(symbol: IconName, extra = ""): { box: HTMLDivElement; text: HTML
 }
 
 /** Radio buttons in the outlined pill used by the other tabs. */
+/** An outlined box with a labelled switch, like the other filter fields. */
+function switchField(
+  legend: string,
+  label: string,
+  onChange: (on: boolean) => void,
+): HTMLFieldSetElement {
+  const input = h("input", {
+    type: "checkbox",
+    role: "switch",
+    class: "switch__input",
+    on: {
+      change: () => {
+        onChange(input.checked);
+      },
+    },
+  });
+  return h(
+    "fieldset",
+    { class: "outlined switch-field" },
+    h("legend", { class: "outlined__label" }, legend),
+    h(
+      "label",
+      { class: "switch" },
+      input,
+      h("span", { class: "switch__label" }, label),
+      h(
+        "span",
+        { class: "switch__track", "aria-hidden": "true" },
+        h("span", { class: "switch__thumb" }),
+      ),
+    ),
+  );
+}
+
 function segmented<T extends string>(
   legend: string,
   name: string,
@@ -278,11 +304,6 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     shown = PAGE_SIZE;
     renderOffers();
   });
-  const cardSwitch = segmented<CardFilter>("Kaufland Card", "zettel-card", (value) => {
-    filter.card = value;
-    shown = PAGE_SIZE;
-    renderOffers();
-  });
   const sortSwitch = segmented<OfferSort>("Sortierung", "zettel-sort", (value) => {
     filter.sort = value;
     shown = PAGE_SIZE;
@@ -310,35 +331,18 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     shown = PAGE_SIZE;
     renderOffers();
   });
-  const multiInput = h("input", {
-    type: "checkbox",
-    role: "switch",
-    class: "switch__input",
-    id: "zettel-multibuy",
-    on: {
-      change: () => {
-        filter.multiBuy = multiInput.checked;
-        shown = PAGE_SIZE;
-        renderOffers();
-      },
-    },
+  const refilter = (): void => {
+    shown = PAGE_SIZE;
+    renderOffers();
+  };
+  const cardSwitch = switchField("Kaufland Card", "Nur Angebote mit Card-Preis", (on) => {
+    filter.card = on;
+    refilter();
   });
-  const multiSwitch = h(
-    "fieldset",
-    { class: "outlined switch-field" },
-    h("legend", { class: "outlined__label" }, "Mehrkauf"),
-    h(
-      "label",
-      { class: "switch" },
-      multiInput,
-      h("span", { class: "switch__label" }, "Nur Mehrkauf-Angebote"),
-      h(
-        "span",
-        { class: "switch__track", "aria-hidden": "true" },
-        h("span", { class: "switch__thumb" }),
-      ),
-    ),
-  );
+  const multiSwitch = switchField("Mehrkauf", "Nur Mehrkauf-Angebote", (on) => {
+    filter.multiBuy = on;
+    refilter();
+  });
   const offersStatus = banner("sell");
   const offersAge = banner("schedule");
   const offerGrid = h("ol", { class: "zoffers", "aria-label": "Angebote der Filiale" });
@@ -382,7 +386,7 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         ),
         sortSwitch.field,
       ),
-      h("div", { class: "zfilters__row" }, cardSwitch.field, multiSwitch),
+      h("div", { class: "zfilters__row" }, cardSwitch, multiSwitch),
       groupField,
     ),
     h("div", { class: "status-bar" }, offersStatus.box, offersAge.box),
@@ -682,18 +686,6 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         })),
       ],
       filter.start ?? ALL_DAYS,
-    );
-    const cards = cardCounts(offers, filter.week, day);
-    // Nothing to choose when no offer has a card price.
-    if (cards.card === 0) filter.card = "all";
-    cardSwitch.field.hidden = cards.card === 0;
-    cardSwitch.set(
-      CARD_FILTERS.map((value) => ({
-        value,
-        label: CARD_LABELS[value],
-        ...(value !== "all" && { detail: String(cards[value]) }),
-      })),
-      filter.card ?? "all",
     );
     sortSwitch.set(
       OFFER_SORTS.map((value) => ({ value, label: SORT_LABELS[value] })),

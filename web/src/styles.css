@@ -3035,8 +3035,7 @@ button.segment:disabled {
 }
 
 @container (max-width: 339px) {
-  .segment:has(input[name="zettel-start"]) .segment__detail,
-  .segment:has(input[name="zettel-card"]) .segment__detail {
+  .segment:has(input[name="zettel-start"]) .segment__detail {
     display: none;
   }
 }
