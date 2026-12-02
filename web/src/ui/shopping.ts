@@ -8,7 +8,7 @@ import { formatDay, isoWeek, weekdayShort } from "../dates";
 import { discountPercent } from "../deals";
 import { h, type Child } from "../dom";
 import { icon, type IconName } from "../icons";
-import { NO_DEPARTMENT, type Offer } from "../offers";
+import { isMultiBuy, NO_DEPARTMENT, type Offer } from "../offers";
 import {
   MAX_NOTE,
   MAX_QUANTITY,
@@ -40,12 +40,33 @@ export function germanDecimals(text: string): string {
   return text.replace(/(\d)\.(\d{2})(?!\d)/g, "$1,$2");
 }
 
-/** "Preis für 3 Stück (entspr. pro Beutel 1,34)" */
-export function multiBuyText(multiBuy: readonly string[]): string | null {
+/**
+ * What the price of a multi-buy offer is for:
+ * "Preis für 3 Stück (entspr. pro Beutel 1,34)" in Kaufland's words,
+ * "Preis für 12 Stück (entspr. pro Stück 0,67, laut Prospekt)" with the leaflet's quantity,
+ * or a warning when the quantity is unknown. Other messages of Kaufland are passed on as they are.
+ */
+export function multiBuyText(
+  offer: Pick<Offer, "multiBuy" | "pack" | "packUnknown">,
+): string | null {
+  const { multiBuy, pack } = offer;
   const [quantity, ...rest] = multiBuy;
-  if (!quantity) return null;
-  const detail = rest.length ? ` (${germanDecimals(rest.join(", "))})` : "";
-  return `Preis für ${quantity}${detail}`;
+  if (quantity && (pack?.source === "kaufland" || /^\d/.test(quantity))) {
+    const detail = rest.length ? ` (${germanDecimals(rest.join(", "))})` : "";
+    return `Preis für ${quantity}${detail}`;
+  }
+  const message = quantity ? germanDecimals(multiBuy.join(" ")) : null;
+  if (pack) {
+    const each = pack.each ? `entspr. pro Stück ${germanDecimals(pack.each)}, ` : "";
+    return `Preis für ${String(pack.count)} Stück (${each}laut Prospekt)`;
+  }
+  if (offer.packUnknown) return "Preis für mehrere Stück (Anzahl nicht angegeben)";
+  return message;
+}
+
+/** "12 für": goes before the total price of a multi-buy offer. */
+export function packPrefix(offer: Pick<Offer, "pack">): string | null {
+  return offer.pack ? `${String(offer.pack.count)}\u00a0für` : null;
 }
 
 export function departmentIcon(department: string): IconName {
@@ -80,6 +101,7 @@ function prices(offer: Offer, className: string, withDiscount = true): HTMLDivEl
   const discount = withDiscount ? discountPercent(offer.price, offer.oldPrice) : null;
   const { price, oldPrice, cardPrice } = offer;
   const { deposit } = splitDeposit(offer.description);
+  const pack = packPrefix(offer);
   return h(
     "div",
     { class: `${className}__prices` },
@@ -87,7 +109,12 @@ function prices(offer: Offer, className: string, withDiscount = true): HTMLDivEl
       h(
         "span",
         { class: `${className}__regular` },
-        h("span", { class: `${className}__price` }, formatPrice(price)),
+        h(
+          "span",
+          { class: `${className}__price` },
+          pack !== null && h("span", { class: "pack-prefix" }, `${pack} `),
+          formatPrice(price),
+        ),
         deposit !== undefined &&
           h("span", { class: `${className}__deposit` }, `+\u00a0${formatPrice(deposit)} Pfand`),
         oldPrice !== undefined &&
@@ -189,20 +216,27 @@ function unitFact(fact: UnitFact, className: string): HTMLLIElement {
     { class: `${className}__unit` },
     h(
       "span",
-      { class: "unit-fact__label", ...(fact.card && { title: "mit Kaufland Card" }) },
-      fact.card && icon("credit_card"),
-      fact.card && h("span", { class: "visually-hidden" }, card),
+      { class: "unit-fact__label" },
       // "1 kg" and "1 l" never break; "pro Anwendung" may.
       fact.label.length <= 6 ? fact.label.replaceAll(" ", "\u00a0") : fact.label,
     ),
-    h("span", { class: "unit-fact__value" }, fact.value),
+    // With the card: the icon before the amount on the card colour, like the card price.
+    fact.card
+      ? h(
+          "span",
+          { class: "unit-fact__value unit-fact__value--card", title: "mit Kaufland Card" },
+          icon("credit_card"),
+          h("span", { class: "visually-hidden" }, card),
+          fact.value,
+        )
+      : h("span", { class: "unit-fact__value" }, fact.value),
   );
 }
 
 /** Unit facts and the multi-buy condition: the small print, apart from the description. */
 function conditions(offer: Offer, className: string): Child[] {
   const facts = unitFacts(offer);
-  const multiBuy = multiBuyText(offer.multiBuy);
+  const multiBuy = multiBuyText(offer);
   return [
     facts.length > 0 &&
       h("ul", { class: `${className}__units` }, ...facts.map((fact) => unitFact(fact, className))),
@@ -234,19 +268,21 @@ export function renderOfferTile(
   const { name } = offerNames(offer);
   const discount = discountPercent(offer.price, offer.oldPrice);
   const late = lateStart(offer, today);
+  const multi = isMultiBuy(offer);
   const label = onList ? `${name} vom Zettel nehmen` : `${name} auf den Zettel setzen`;
   const [from, to] = salesText(offer).split(" – ");
   return h(
     "li",
     { class: `zoffer${onList ? " zoffer--picked" : ""}`, "data-key": offer.key },
     h("div", { class: "zoffer__media" }, tilePicture(offer)),
-    (discount !== null || late !== null) &&
+    (discount !== null || late !== null || multi) &&
       h(
         "p",
         { class: "zoffer__badges" },
         discount !== null &&
           h("span", { class: "zoffer__discount" }, `−${String(discount)}\u00a0%`),
         late !== null && h("span", { class: "zoffer__late" }, `ab ${late}.`),
+        multi && h("span", { class: "zoffer__multi" }, "Mehrkauf"),
       ),
     // Direct children: each one sits in its own row of the list's grid (see `.zoffer`).
     ...head(offer, "zoffer"),

@@ -390,11 +390,26 @@ def catalog_lines(offers: dict[str, Any] | None) -> list[str]:
     if not counts:
         return ["Offer catalog: no store with offers"]
     overrides = sum(len(s.get("overrides", ())) for s in offers["stores"].values())
-    return [
-        f"Offer catalog: {len(offers['catalog']['products'])} offers in {len(counts)} stores",
+    products = offers["catalog"]["products"]
+    packs = [p["pack"] for p in products.values() if "pack" in p]
+    unknown = [p for p in products.values() if p.get("pack_unknown")]
+    conflicts = [p for p in products.values() if "conflict" in p.get("pack", ())]
+    out = [
+        f"Offer catalog: {len(products)} offers in {len(counts)} stores",
         f"  per store: {counts[0]} to {counts[-1]}, median {counts[len(counts) // 2]}; "
         f"{overrides} offers differ from the catalog",
+        f"  multi-buy offers: {sum(1 for p in packs if p['source'] == 'kaufland')} with Kaufland's "
+        f"quantity, {sum(1 for p in packs if p['source'] == 'leaflet')} with the leaflet's, "
+        f"{len(unknown)} without a quantity",
     ]
+    for p in unknown:
+        out.append(f"    no quantity: {p['kl_nr']} {p['title']} {p.get('subtitle', '')}".rstrip())
+    for p in conflicts:
+        out.append(
+            f"    quantity differs: {p['kl_nr']} {p['title']}: Kaufland {p['pack']['count']}, "
+            f"leaflet {p['pack']['conflict']}"
+        )
+    return out
 
 
 def render_report(

@@ -2,16 +2,26 @@
 
 from __future__ import annotations
 
+import datetime as dt
 import logging
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 
 from kef_scraper.fetch import MAX_WORKERS, Fetcher, FetchError
 from kef_scraper.models import Leaflet, Offer, ScanResult, Store, StoreRef, StoreResult, Tile
+from kef_scraper.multibuy import message_pack, pack_counts, parse_pack_lines
 from kef_scraper.offers import is_card, is_card_like, is_extra_offer, parse_offers
-from kef_scraper.parse import ParseError, is_extra, is_standard, parse_store_page, to_leaflet
-from kef_scraper.pdfcheck import PdfCheck, check_pdf
+from kef_scraper.parse import (
+    ParseError,
+    is_extra,
+    is_standard,
+    is_weekly,
+    parse_store_page,
+    to_leaflet,
+)
+from kef_scraper.pdfcheck import PdfCheck, PdfCheckError, check_pdf, pdf_text
 
 log = logging.getLogger(__name__)
 
@@ -31,6 +41,7 @@ def _leaflets(fetcher: Fetcher, ref: StoreRef) -> StoreResult:
             raise ParseError("no leaflet tiles found")
         leaflets: dict[tuple[str, str], Leaflet] = {}
         unusual: list[Tile] = []
+        weekly = tuple(t for t in tiles if is_weekly(t))
         for tile in tiles:
             if is_extra(tile):
                 leaflet = to_leaflet(tile)
@@ -41,7 +52,7 @@ def _leaflets(fetcher: Fetcher, ref: StoreRef) -> StoreResult:
         log.warning("%s: %s", store.id, e)
         return StoreResult(store=store, error=str(e))
     ordered = sorted(leaflets.values(), key=lambda lf: (lf.valid_from, lf.cluster))
-    return StoreResult(store=store, leaflets=tuple(ordered), unusual=tuple(unusual))
+    return StoreResult(store=store, leaflets=tuple(ordered), unusual=tuple(unusual), weekly=weekly)
 
 
 def _with_offers(
@@ -172,3 +183,91 @@ def _check_each(
         if checks[cluster].error:  # unreadable PDF: a second download would not help
             log.warning("PDF %s: %s", cluster, checks[cluster].error)
     return failed
+
+
+PACK_PDF_LIMIT = 4  # weekly leaflets read per scan (~20 MB each); most stores have their own
+
+
+def _week_offers(result: StoreResult, tile: Tile) -> list[Offer]:
+    """The store's offers shown during the week of a weekly leaflet."""
+    try:
+        start = dt.date.fromisoformat(tile.start or "")
+    except ValueError:
+        return []
+    end = start + dt.timedelta(days=6)
+    return [o for o in result.offers if o.shown_from <= end and o.shown_to >= start]
+
+
+def read_packs(
+    fetcher: Fetcher,
+    result: ScanResult,
+    *,
+    delay: float = PDF_DELAY_S,
+    limit: int = PACK_PDF_LIMIT,
+) -> dict[Offer, int]:
+    """Quantities of multi-buy offers from the weekly leaflets (see `multibuy.py`).
+
+    Reads one leaflet per week (the one most stores share), then leaflets of stores with
+    multi-buy offers that no leaflet read so far could have named, `limit` PDFs at most. Offers
+    are the same objects in every store, so one leaflet settles an offer for all of them.
+    """
+    stores = [r for r in result.results if r.offers and r.weekly]
+    packs: dict[Offer, int] = {}
+    tried: set[Offer] = set()
+    read: set[str] = set()
+
+    def open_offers(r: StoreResult, tile: Tile) -> int:
+        return sum(
+            1
+            for o in _week_offers(r, tile)
+            if o.multi_buy_section
+            and o not in packs
+            and o not in tried
+            and message_pack(o.multi_buy) is None
+        )
+
+    def next_leaflet() -> tuple[StoreResult, Tile, str] | None:
+        shared: dict[str, Counter[str]] = {}
+        owner: dict[str, tuple[StoreResult, Tile, str]] = {}
+        for r in stores:
+            for t in r.weekly:
+                if t.pdf and t.start:
+                    shared.setdefault(t.start, Counter())[t.pdf] += 1
+                    owner.setdefault(t.pdf, (r, t, t.pdf))
+        for start in sorted(shared):  # first one leaflet of every week
+            if not read & set(shared[start]):
+                return owner[shared[start].most_common(1)[0][0]]
+        best = max(
+            (
+                (open_offers(r, t), r, t, t.pdf)
+                for r in stores
+                for t in r.weekly
+                if t.pdf and t.pdf not in read
+            ),
+            key=lambda c: c[0],
+            default=None,
+        )
+        return (best[1], best[2], best[3]) if best and best[0] else None
+
+    while len(read) < limit and (chosen := next_leaflet()):
+        store_result, tile, pdf = chosen
+        if read:
+            time.sleep(delay)
+        read.add(pdf)
+        offers = _week_offers(store_result, tile)
+        try:
+            lines = parse_pack_lines(pdf_text(fetcher.pdf(pdf)))
+        except (FetchError, PdfCheckError) as e:
+            log.warning("leaflet of %s: %s", store_result.store.id, e)
+            continue
+        found = pack_counts(lines, offers)
+        log.info(
+            "leaflet of %s (from %s): %d multi-buy lines, %d offers identified",
+            store_result.store.id,
+            tile.start,
+            len(lines),
+            len(found),
+        )
+        packs |= found
+        tried.update(offers)
+    return packs

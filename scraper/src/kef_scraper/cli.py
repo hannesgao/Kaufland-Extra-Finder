@@ -8,6 +8,7 @@ import json
 import logging
 import sys
 from collections.abc import Sequence
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -44,6 +45,7 @@ from kef_scraper.scan import (
     PDF_RETRY_DELAY_S,
     PDF_RETRY_PAUSE_S,
     check_pdfs,
+    read_packs,
     scan,
 )
 
@@ -203,6 +205,8 @@ def main(
         list_errors=tuple(list_errors),
         with_offers=args.offers,
     )
+    if args.offers and not args.skip_pdf_check:
+        result = replace(result, packs=read_packs(fetcher, result, delay=args.pdf_delay))
     now = now or dt.datetime.now(TZ)
     pdf_cache = read_pdf_checks(previous_dir / "pdf_checks.json")
     if args.skip_pdf_check:

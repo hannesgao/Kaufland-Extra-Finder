@@ -7,7 +7,7 @@
  */
 
 import type { IsoDate } from "./data";
-import { compareDepartments, departmentOf, NO_DEPARTMENT, type Offer } from "./offers";
+import { compareDepartments, departmentOf, NO_DEPARTMENT, parsePack, type Offer } from "./offers";
 
 export const STORAGE_KEY = "kef.einkaufszettel.v1";
 export const MAX_ITEMS = 200;
@@ -89,6 +89,7 @@ function storedOffer(raw: unknown): Offer | undefined {
     thumbnail2x: imageUrl(raw.thumbnail2x),
     department: text(raw.department, 80),
   };
+  const pack = parsePack(raw.pack);
   const strings = (value: unknown) =>
     Array.isArray(value) ? value.filter((v): v is string => typeof v === "string") : [];
   return {
@@ -97,6 +98,8 @@ function storedOffer(raw: unknown): Offer | undefined {
     title: typeof raw.title === "string" ? raw.title : "",
     subtitle: typeof raw.subtitle === "string" ? raw.subtitle : "",
     multiBuy: strings(raw.multiBuy),
+    ...(pack !== undefined && { pack }),
+    ...(pack === undefined && raw.packUnknown === true && { packUnknown: true as const }),
     salesFrom,
     salesTo,
     sections: strings(raw.sections),

@@ -134,6 +134,40 @@ function banner(symbol: IconName, extra = ""): { box: HTMLDivElement; text: HTML
 }
 
 /** Radio buttons in the outlined pill used by the other tabs. */
+/** An outlined box with a labelled switch, like the other filter fields. */
+function switchField(
+  legend: string,
+  label: string,
+  onChange: (on: boolean) => void,
+): HTMLFieldSetElement {
+  const input = h("input", {
+    type: "checkbox",
+    role: "switch",
+    class: "switch__input",
+    on: {
+      change: () => {
+        onChange(input.checked);
+      },
+    },
+  });
+  return h(
+    "fieldset",
+    { class: "outlined switch-field" },
+    h("legend", { class: "outlined__label" }, legend),
+    h(
+      "label",
+      { class: "switch" },
+      input,
+      h("span", { class: "switch__label" }, label),
+      h(
+        "span",
+        { class: "switch__track", "aria-hidden": "true" },
+        h("span", { class: "switch__thumb" }),
+      ),
+    ),
+  );
+}
+
 function segmented<T extends string>(
   legend: string,
   name: string,
@@ -297,6 +331,18 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     shown = PAGE_SIZE;
     renderOffers();
   });
+  const refilter = (): void => {
+    shown = PAGE_SIZE;
+    renderOffers();
+  };
+  const cardSwitch = switchField("Kaufland Card", "Nur Angebote mit Card-Preis", (on) => {
+    filter.card = on;
+    refilter();
+  });
+  const multiSwitch = switchField("Mehrkauf", "Nur Mehrkauf-Angebote", (on) => {
+    filter.multiBuy = on;
+    refilter();
+  });
   const offersStatus = banner("sell");
   const offersAge = banner("schedule");
   const offerGrid = h("ol", { class: "zoffers", "aria-label": "Angebote der Filiale" });
@@ -340,6 +386,7 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         ),
         sortSwitch.field,
       ),
+      h("div", { class: "zfilters__row" }, cardSwitch, multiSwitch),
       groupField,
     ),
     h("div", { class: "status-bar" }, offersStatus.box, offersAge.box),

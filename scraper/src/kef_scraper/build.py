@@ -8,6 +8,7 @@ from collections.abc import Iterable, Mapping
 from typing import Any
 
 from kef_scraper.models import Leaflet, Offer, ScanResult, SpecialDay, Store
+from kef_scraper.multibuy import each_price, message_pack
 from kef_scraper.offers import EXTRA_SECTION
 from kef_scraper.pdfcheck import PdfCheck, matches_store, offer_in_pdf
 
@@ -377,7 +378,25 @@ def build_deals(
 OFFERS_SCHEMA_VERSION = 1
 
 
-def _listed_offer(offer: Offer) -> dict[str, Any]:
+def _pack(offer: Offer, leaflet_count: int | None) -> dict[str, Any] | None:
+    """How many pieces the price of a multi-buy offer is for, and the price of one.
+
+    Kaufland's own message wins over the leaflet; `conflict` holds a different leaflet quantity.
+    """
+    message = message_pack(offer.multi_buy)
+    count, each, source = (*message, "kaufland") if message else (leaflet_count, None, "leaflet")
+    if count is None:
+        return None
+    each = each or (each_price(offer.price, count) if offer.price else None)
+    out: dict[str, Any] = {"count": count, "source": source}
+    if each:
+        out["each"] = each
+    if message and leaflet_count is not None and leaflet_count != count:
+        out["conflict"] = leaflet_count
+    return out
+
+
+def _listed_offer(offer: Offer, leaflet_count: int | None = None) -> dict[str, Any]:
     out = _card_offer(offer)
     del out["category"], out["week"]  # the week follows from the sale dates
     out |= {
@@ -390,6 +409,12 @@ def _listed_offer(offer: Offer) -> dict[str, Any]:
     }
     if offer.multi_buy:
         out["multi_buy"] = list(offer.multi_buy)
+    pack = _pack(offer, leaflet_count)
+    if pack:
+        out["pack"] = pack
+    elif offer.multi_buy_section:
+        # The price is for several pieces, and neither Kaufland nor the leaflet says how many.
+        out["pack_unknown"] = True
     out["sections"] = list(offer.sections)
     return {k: v for k, v in out.items() if v is not None}
 
@@ -415,7 +440,7 @@ def build_offers(result: ScanResult, generated_at: dt.datetime) -> dict[str, Any
     for r in scanned:
         for o in r.offers:
             if o not in records:
-                records[o] = _listed_offer(o)
+                records[o] = _listed_offer(o, result.packs.get(o))
             counts = tally.setdefault(offer_key(o), {})
             counts[o] = counts.get(o, 0) + 1
     # Most common variant; ties go to the first one seen, in store order.

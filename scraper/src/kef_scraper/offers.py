@@ -29,6 +29,8 @@ IMAGE_RENDITION_2X = "322"
 # Display name of the category with the offers of a store's Extra leaflet. Every store has a few
 # offers in it (bakery); stores named in an Extra PDF had about 35 (2026-10-06 and 2026-11-12).
 EXTRA_SECTION = "Extra-Angebote"
+# In the internal names of the multi-buy categories, e.g. "740_MultiBuy", "767_MultiBuy2".
+MULTI_BUY_CATEGORY = "MultiBuy"
 
 # Trading-card offers are those whose title or subtitle contains one of these brands AND says that
 # it is a card product, and that are not an accessory (accents and case ignored):
@@ -190,6 +192,8 @@ def parse_offers(html: str) -> list[Offer] | None:
                 first = offers.setdefault(key, offer)
                 if section and section not in first.sections:
                     first = replace(first, sections=(*first.sections, section))
+                if MULTI_BUY_CATEGORY in name and not first.multi_buy_section:
+                    first = replace(first, multi_buy_section=True)
                 if main and section and first.department is None:
                     first = replace(first, department=section)
                 offers[key] = first
