@@ -216,13 +216,20 @@ function unitFact(fact: UnitFact, className: string): HTMLLIElement {
     { class: `${className}__unit` },
     h(
       "span",
-      { class: "unit-fact__label", ...(fact.card && { title: "mit Kaufland Card" }) },
-      fact.card && icon("credit_card"),
-      fact.card && h("span", { class: "visually-hidden" }, card),
+      { class: "unit-fact__label" },
       // "1 kg" and "1 l" never break; "pro Anwendung" may.
       fact.label.length <= 6 ? fact.label.replaceAll(" ", "\u00a0") : fact.label,
     ),
-    h("span", { class: "unit-fact__value" }, fact.value),
+    // With the card: the icon before the amount on the card colour, like the card price.
+    fact.card
+      ? h(
+          "span",
+          { class: "unit-fact__value unit-fact__value--card", title: "mit Kaufland Card" },
+          icon("credit_card"),
+          h("span", { class: "visually-hidden" }, card),
+          fact.value,
+        )
+      : h("span", { class: "unit-fact__value" }, fact.value),
   );
 }
 

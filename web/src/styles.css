@@ -3419,11 +3419,22 @@ button.segment:disabled {
   white-space: nowrap;
 }
 
-.unit-fact__label .icon {
+/* A base price with the Kaufland Card: icon, then the amount, on the colour of the card price. */
+.unit-fact__value--card {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 6px;
+  border-radius: var(--shape-sm);
+  background: var(--md-tertiary-container);
+  color: var(--md-on-tertiary-container);
+  font-weight: 600;
+}
+
+.unit-fact__value--card .icon {
   flex: none;
   width: 14px;
   height: 14px;
-  color: var(--md-tertiary);
 }
 
 /* On a tile a long label ("pro Anwendung") may wrap, and so may a price range on the narrowest
