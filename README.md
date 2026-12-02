@@ -48,7 +48,7 @@ Please don't run full scans locally; they run on a schedule in GitHub Actions.
 | `--workers N`      | 4       | Concurrent requests, 1–4.                                                                                                |
 | `--delay S`        | 0.25    | Pause before each request.                                                                                               |
 | `--summary FILE`   | –       | Append a Markdown report (e.g. `$GITHUB_STEP_SUMMARY`).                                                                  |
-| `--skip-pdf-check` | off     | Don't download new Extra PDFs for the PDF check (see below).                                                             |
+| `--skip-pdf-check` | off     | Don't download new Extra PDFs for the PDF check, nor weekly leaflets for multi-buy quantities (see below).               |
 | `--offers`         | off     | Also read every store's offer overview and write `cards.json`, `deals.json` and `offers/` (see below).                   |
 
 Exit codes: `0` success, `1` error (store list unavailable, unknown store id, …),
@@ -260,6 +260,16 @@ them are the same in most stores, so they are stored once:
   `missing` plus its `added`; `overrides` holds the fields in which one of its offers differs from
   the catalog, mostly prices (`null`: the store's offer has no such field).
 
+**Multi-buy offers.** The price of an offer like "12 for 8.00" is the total. Kaufland's offer data
+names the quantity in a message (`multi_buy`) that is often missing: for the offers that start on
+Thursday until that Thursday, in some weeks for all of them. The weekly leaflet prints it as a
+line like "12 x je 1-l-Packg. (1 l = 0.67)", with the offer's `unit` and `base_price`. With
+`--offers`, the scraper therefore downloads the weekly leaflet most stores share (about 20 MB;
+one per leaflet week, four PDFs per run at most) and writes `pack` for every offer it identifies
+that way or from Kaufland's message (`multibuy.py`). Kaufland's message wins; a different
+quantity in the leaflet is reported. The price per piece is rounded up to the cent, as Kaufland
+does.
+
 ```jsonc
 // offers/catalog.json
 {
@@ -278,7 +288,10 @@ them are the same in most stores, so they are stored once:
       "base_price": "(1 kg = 10.38)",
       "card_price": "2.22", // with the Kaufland Card
       "card_base_price": "(1 kg = 9.25)",
-      "multi_buy": ["3 Stück", "entspr. pro Packg. 1.34"], // price applies from this quantity
+      "multi_buy": ["3 Stück", "entspr. pro Packg. 1.34"], // Kaufland's message, if there is one
+      // multi-buy offers: pieces the price is for, price of one, and who names the quantity
+      "pack": { "count": 3, "each": "1.34", "source": "kaufland" }, // or "leaflet"
+      // "pack_unknown": true  — in a multi-buy category, but nobody names the quantity
       "sales_from": "2026-11-09", // days the price applies ("Ab Do." offers start on Thursday)
       "sales_to": "2026-11-14",
       "shown_from": "2026-11-08", // days the offer is on the website
