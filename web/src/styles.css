@@ -3213,8 +3213,21 @@ button.segment:disabled {
   line-height: 24px;
 }
 
-.zoffer__late:first-child {
+.zoffer__late:first-child,
+.zoffer__multi:first-child {
   border-radius: var(--shape-md) 0 var(--shape-md) 0;
+}
+
+/* Multi-buy offer: the price is for several pieces. */
+.zoffer__multi {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 0 var(--shape-md) var(--shape-md) 0;
+  background: #1f6b3a; /* on the white picture in both schemes */
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 24px;
 }
 
 .zoffer__discount {

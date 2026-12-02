@@ -297,6 +297,35 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     shown = PAGE_SIZE;
     renderOffers();
   });
+  const multiInput = h("input", {
+    type: "checkbox",
+    role: "switch",
+    class: "switch__input",
+    id: "zettel-multibuy",
+    on: {
+      change: () => {
+        filter.multiBuy = multiInput.checked;
+        shown = PAGE_SIZE;
+        renderOffers();
+      },
+    },
+  });
+  const multiSwitch = h(
+    "fieldset",
+    { class: "outlined switch-field" },
+    h("legend", { class: "outlined__label" }, "Mehrkauf"),
+    h(
+      "label",
+      { class: "switch" },
+      multiInput,
+      h("span", { class: "switch__label" }, "Nur Mehrkauf-Angebote"),
+      h(
+        "span",
+        { class: "switch__track", "aria-hidden": "true" },
+        h("span", { class: "switch__thumb" }),
+      ),
+    ),
+  );
   const offersStatus = banner("sell");
   const offersAge = banner("schedule");
   const offerGrid = h("ol", { class: "zoffers", "aria-label": "Angebote der Filiale" });
@@ -340,6 +369,7 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         ),
         sortSwitch.field,
       ),
+      h("div", { class: "zfilters__row" }, multiSwitch),
       groupField,
     ),
     h("div", { class: "status-bar" }, offersStatus.box, offersAge.box),

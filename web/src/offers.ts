@@ -50,6 +50,18 @@ export function parsePack(value: unknown): Pack | undefined {
   return { count, source, ...(price !== undefined && { each: price }) };
 }
 
+/**
+ * The pack that Kaufland's message describes, for data written before `pack` existed:
+ * ["3 Stück", "entspr. pro Packg. 1.34"] or ["2 + 1 gratis", "entspr. pro Stück 6.00"].
+ */
+export function messagePack(multiBuy: readonly string[]): Pack | undefined {
+  const pieces = /^(\d+) Stück$/.exec(multiBuy[0] ?? "");
+  const free = /^(\d+) \+ (\d+) gratis$/.exec(multiBuy[0] ?? "");
+  const count = pieces ? Number(pieces[1]) : free ? Number(free[1]) + Number(free[2]) : 0;
+  const each = /entspr\. pro .*?(\d+\.\d{2})/.exec(multiBuy.slice(1).join(" "))?.[1];
+  return parsePack({ count, each, source: "kaufland" });
+}
+
 export interface Offer {
   /** "<article number>|<first day shown>" */
   key: string;
@@ -204,7 +216,8 @@ export function parseOffer(key: string, record: Json, override?: Json): Offer {
   const thumbnail2x = optUrl(raw, "thumbnail_2x", where);
   const department = optStr(raw, "department", where);
   const sales = raw.sales_from !== undefined && raw.sales_to !== undefined;
-  const pack = parsePack(raw.pack);
+  const multiBuy = raw.multi_buy === undefined ? [] : strings(raw, "multi_buy", where);
+  const pack = parsePack(raw.pack) ?? messagePack(multiBuy);
   return {
     key,
     klNr: str(raw, "kl_nr", where),
@@ -217,7 +230,7 @@ export function parseOffer(key: string, record: Json, override?: Json): Offer {
     ...(basePrice !== undefined && { basePrice }),
     ...(cardPrice !== undefined && { cardPrice }),
     ...(cardBasePrice !== undefined && { cardBasePrice }),
-    multiBuy: raw.multi_buy === undefined ? [] : strings(raw, "multi_buy", where),
+    multiBuy,
     ...(pack !== undefined && { pack }),
     ...(pack === undefined && raw.pack_unknown === true && { packUnknown: true as const }),
     salesFrom: isoDate(raw, sales ? "sales_from" : "shown_from", where),
@@ -415,6 +428,13 @@ export interface OfferFilter {
   /** Only offers whose price applies from this day on, e.g. those new on Thursday; null for all. */
   start: IsoDate | null;
   sort: OfferSort;
+  /** Only multi-buy offers ("12 für 8,00 €"). */
+  multiBuy?: boolean;
+}
+
+/** The price is the total for several pieces, whether or not their number is known. */
+export function isMultiBuy(offer: Pick<Offer, "pack" | "packUnknown">): boolean {
+  return offer.pack !== undefined || offer.packUnknown === true;
 }
 
 export function offerName(offer: { title: string; subtitle: string }): string {
@@ -440,6 +460,7 @@ function matching(offers: readonly Offer[], filter: OfferFilter, today: IsoDate)
     if (offer.salesTo < today) return false;
     if (filter.week !== null && mondayOf(offer.salesFrom) !== filter.week) return false;
     if (filter.start !== null && offer.salesFrom !== filter.start) return false;
+    if (filter.multiBuy && !isMultiBuy(offer)) return false;
     if (!words.length) return true;
     const text = normalize(`${offer.title} ${offer.subtitle} ${offer.description ?? ""}`);
     return words.every((word) => text.includes(word));

@@ -8,7 +8,7 @@ import { formatDay, isoWeek, weekdayShort } from "../dates";
 import { discountPercent } from "../deals";
 import { h, type Child } from "../dom";
 import { icon, type IconName } from "../icons";
-import { NO_DEPARTMENT, type Offer } from "../offers";
+import { isMultiBuy, NO_DEPARTMENT, type Offer } from "../offers";
 import {
   MAX_NOTE,
   MAX_QUANTITY,
@@ -261,19 +261,21 @@ export function renderOfferTile(
   const { name } = offerNames(offer);
   const discount = discountPercent(offer.price, offer.oldPrice);
   const late = lateStart(offer, today);
+  const multi = isMultiBuy(offer);
   const label = onList ? `${name} vom Zettel nehmen` : `${name} auf den Zettel setzen`;
   const [from, to] = salesText(offer).split(" – ");
   return h(
     "li",
     { class: `zoffer${onList ? " zoffer--picked" : ""}`, "data-key": offer.key },
     h("div", { class: "zoffer__media" }, tilePicture(offer)),
-    (discount !== null || late !== null) &&
+    (discount !== null || late !== null || multi) &&
       h(
         "p",
         { class: "zoffer__badges" },
         discount !== null &&
           h("span", { class: "zoffer__discount" }, `−${String(discount)}\u00a0%`),
         late !== null && h("span", { class: "zoffer__late" }, `ab ${late}.`),
+        multi && h("span", { class: "zoffer__multi" }, "Mehrkauf"),
       ),
     // Direct children: each one sits in its own row of the list's grid (see `.zoffer`).
     ...head(offer, "zoffer"),

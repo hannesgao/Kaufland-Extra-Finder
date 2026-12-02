@@ -7,6 +7,8 @@ import {
   filterOffers,
   groupCounts,
   findStores,
+  isMultiBuy,
+  messagePack,
   nearestStores,
   NO_DEPARTMENT,
   offerWeeks,
@@ -16,6 +18,7 @@ import {
   parseStoreFile,
   startDays,
   storeOffers,
+  type Offer,
   type OfferFilter,
 } from "../src/offers";
 import { PLZ_KARLSRUHE } from "./helpers";
@@ -230,6 +233,30 @@ describe("browsing", () => {
     expect(keys({ query: "MULLER milch" })).toEqual([MILK]);
     expect(keys({ query: "geschnitten" })).toEqual([BREAD]); // the description counts
     expect(keys({}, "2026-11-15")).toEqual([NEXT]);
+  });
+
+  it("filters multi-buy offers, with or without a known quantity", () => {
+    const [first, second, ...rest] = offers().filter((o) => o.pack === undefined);
+    if (!first || !second) throw new Error("fixture too small");
+    const list: Offer[] = [
+      { ...first, pack: { count: 12, each: "0.67", source: "leaflet" } },
+      { ...second, packUnknown: true },
+      ...rest,
+    ];
+    const found = filterOffers(list, { ...ALL, multiBuy: true }, SATURDAY).map((o) => o.key);
+    expect(found.sort()).toEqual([first.key, second.key].sort());
+    expect(isMultiBuy(first)).toBe(false);
+  });
+
+  it("reads the pack from Kaufland's message in data without one", () => {
+    expect(offers().find((o) => o.key === NEXT)?.pack).toEqual({
+      count: 3,
+      each: "1.34",
+      source: "kaufland",
+    });
+    expect(messagePack(["2 + 1 gratis", "entspr. pro Stück 6.00"])?.count).toBe(3);
+    expect(messagePack(["LIMITIERT:", "max. 4 Stück zum Aktionspreis 10.99"])).toBeUndefined();
+    expect(messagePack([])).toBeUndefined();
   });
 
   it("filters by a group of the department and counts the groups", () => {
