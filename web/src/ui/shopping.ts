@@ -40,12 +40,33 @@ export function germanDecimals(text: string): string {
   return text.replace(/(\d)\.(\d{2})(?!\d)/g, "$1,$2");
 }
 
-/** "Preis für 3 Stück (entspr. pro Beutel 1,34)" */
-export function multiBuyText(multiBuy: readonly string[]): string | null {
+/**
+ * What the price of a multi-buy offer is for:
+ * "Preis für 3 Stück (entspr. pro Beutel 1,34)" in Kaufland's words,
+ * "Preis für 12 Stück (entspr. pro Stück 0,67, laut Prospekt)" with the leaflet's quantity,
+ * or a warning when the quantity is unknown. Other messages of Kaufland are passed on as they are.
+ */
+export function multiBuyText(
+  offer: Pick<Offer, "multiBuy" | "pack" | "packUnknown">,
+): string | null {
+  const { multiBuy, pack } = offer;
   const [quantity, ...rest] = multiBuy;
-  if (!quantity) return null;
-  const detail = rest.length ? ` (${germanDecimals(rest.join(", "))})` : "";
-  return `Preis für ${quantity}${detail}`;
+  if (quantity && (pack?.source === "kaufland" || /^\d/.test(quantity))) {
+    const detail = rest.length ? ` (${germanDecimals(rest.join(", "))})` : "";
+    return `Preis für ${quantity}${detail}`;
+  }
+  const message = quantity ? germanDecimals(multiBuy.join(" ")) : null;
+  if (pack) {
+    const each = pack.each ? `entspr. pro Stück ${germanDecimals(pack.each)}, ` : "";
+    return `Preis für ${String(pack.count)} Stück (${each}laut Prospekt)`;
+  }
+  if (offer.packUnknown) return "Preis für mehrere Stück (Anzahl nicht angegeben)";
+  return message;
+}
+
+/** "12 für": goes before the total price of a multi-buy offer. */
+export function packPrefix(offer: Pick<Offer, "pack">): string | null {
+  return offer.pack ? `${String(offer.pack.count)}\u00a0für` : null;
 }
 
 export function departmentIcon(department: string): IconName {
@@ -80,6 +101,7 @@ function prices(offer: Offer, className: string, withDiscount = true): HTMLDivEl
   const discount = withDiscount ? discountPercent(offer.price, offer.oldPrice) : null;
   const { price, oldPrice, cardPrice } = offer;
   const { deposit } = splitDeposit(offer.description);
+  const pack = packPrefix(offer);
   return h(
     "div",
     { class: `${className}__prices` },
@@ -87,7 +109,12 @@ function prices(offer: Offer, className: string, withDiscount = true): HTMLDivEl
       h(
         "span",
         { class: `${className}__regular` },
-        h("span", { class: `${className}__price` }, formatPrice(price)),
+        h(
+          "span",
+          { class: `${className}__price` },
+          pack !== null && h("span", { class: "pack-prefix" }, `${pack} `),
+          formatPrice(price),
+        ),
         deposit !== undefined &&
           h("span", { class: `${className}__deposit` }, `+\u00a0${formatPrice(deposit)} Pfand`),
         oldPrice !== undefined &&
@@ -202,7 +229,7 @@ function unitFact(fact: UnitFact, className: string): HTMLLIElement {
 /** Unit facts and the multi-buy condition: the small print, apart from the description. */
 function conditions(offer: Offer, className: string): Child[] {
   const facts = unitFacts(offer);
-  const multiBuy = multiBuyText(offer.multiBuy);
+  const multiBuy = multiBuyText(offer);
   return [
     facts.length > 0 &&
       h("ul", { class: `${className}__units` }, ...facts.map((fact) => unitFact(fact, className))),

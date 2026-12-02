@@ -62,6 +62,11 @@ def _page_texts(pdf: bytes, *, first_only: bool = False) -> list[str]:
         raise PdfCheckError(f"unreadable PDF: {e}") from e
 
 
+def pdf_text(pdf: bytes) -> str:
+    """The text of all pages as the PDF stores it. Raises PdfCheckError for an unreadable PDF."""
+    return "\n".join(_page_texts(pdf))
+
+
 def extract_store_line(pdf: bytes) -> str:
     """The whole store block after "NUR IN", on one line, e.g. "GÖ-WESTSTADT, … • GÖ-GRONE, …"."""
     return _store_line(_page_texts(pdf, first_only=True))

@@ -29,6 +29,27 @@ import { normalize } from "./text";
 
 export { normalize };
 
+/** A multi-buy offer: the price is the total for `count` pieces. */
+export interface Pack {
+  count: number;
+  /** Price of one piece, e.g. "0.67". */
+  each?: string;
+  /** Who names the quantity: Kaufland's offer data or the weekly leaflet. */
+  source: "kaufland" | "leaflet";
+}
+
+/** A `pack` from the offer data or the stored list; anything else is dropped. */
+export function parsePack(value: unknown): Pack | undefined {
+  if (typeof value !== "object" || value === null) return undefined;
+  const { count, each, source } = value as Record<string, unknown>;
+  if (typeof count !== "number" || !Number.isInteger(count) || count < 2 || count > 99) {
+    return undefined;
+  }
+  if (source !== "kaufland" && source !== "leaflet") return undefined;
+  const price = typeof each === "string" && /^\d{1,4}\.\d{2}$/.test(each) ? each : undefined;
+  return { count, source, ...(price !== undefined && { each: price }) };
+}
+
 export interface Offer {
   /** "<article number>|<first day shown>" */
   key: string;
@@ -48,6 +69,10 @@ export interface Offer {
   cardBasePrice?: string;
   /** ["3 Stück", "entspr. pro Packg. 1.34"]: the price applies from this quantity. */
   multiBuy: string[];
+  /** How many pieces the price is for, from Kaufland's message or the leaflet. */
+  pack?: Pack;
+  /** A multi-buy offer whose quantity nobody names: the price is for several pieces. */
+  packUnknown?: true;
   /** Days the price applies. */
   salesFrom: IsoDate;
   salesTo: IsoDate;
@@ -179,6 +204,7 @@ export function parseOffer(key: string, record: Json, override?: Json): Offer {
   const thumbnail2x = optUrl(raw, "thumbnail_2x", where);
   const department = optStr(raw, "department", where);
   const sales = raw.sales_from !== undefined && raw.sales_to !== undefined;
+  const pack = parsePack(raw.pack);
   return {
     key,
     klNr: str(raw, "kl_nr", where),
@@ -192,6 +218,8 @@ export function parseOffer(key: string, record: Json, override?: Json): Offer {
     ...(cardPrice !== undefined && { cardPrice }),
     ...(cardBasePrice !== undefined && { cardBasePrice }),
     multiBuy: raw.multi_buy === undefined ? [] : strings(raw, "multi_buy", where),
+    ...(pack !== undefined && { pack }),
+    ...(pack === undefined && raw.pack_unknown === true && { packUnknown: true as const }),
     salesFrom: isoDate(raw, sales ? "sales_from" : "shown_from", where),
     salesTo: isoDate(raw, sales ? "sales_to" : "shown_to", where),
     ...(thumbnail !== undefined && { thumbnail }),

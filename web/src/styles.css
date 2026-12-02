@@ -3454,6 +3454,12 @@ button.segment:disabled {
   line-height: 1.75rem;
 }
 
+/* "12 für" before the total of a multi-buy offer: part of the price, but lighter. */
+.pack-prefix {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
 .zoffer__old {
   grid-area: 2 / 1;
   color: var(--md-on-surface-variant);

@@ -147,7 +147,7 @@ function facts(item: ListItem, { today, showLate }: Context): Facts {
       label: `${fact.card ? "Mit Karte: " : ""}${fact.label ?? ""}`.trim(),
       value: fact.value,
     })),
-    multiBuy: multiBuyText(offer.multiBuy) ?? "",
+    multiBuy: multiBuyText(offer) ?? "",
     when: offer.salesTo < today ? `Abgelaufen: ${salesText(offer)}` : salesText(offer),
     late: late === null ? "" : `erst ab ${late}.`,
     department: departmentOf(offer),

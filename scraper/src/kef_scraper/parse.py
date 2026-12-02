@@ -180,6 +180,11 @@ def is_extra(tile: Tile) -> bool:
     return sub.startswith("Hyper") or "extra" in (tile.title or "").lower()
 
 
+def is_weekly(tile: Tile) -> bool:
+    """The weekly leaflet ("Prospekt") of this or the coming week, with a PDF to read."""
+    return bool(tile.subcategory and tile.subcategory.startswith("KDZ") and tile.pdf and tile.start)
+
+
 def is_standard(tile: Tile) -> bool:
     return tile.subcategory in STANDARD_SUBCATEGORIES
 

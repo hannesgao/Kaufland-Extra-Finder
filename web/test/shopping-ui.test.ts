@@ -6,6 +6,7 @@ import {
   germanDecimals,
   lateStart,
   multiBuyText,
+  packPrefix,
   packText,
   splitDeposit,
   tripText,
@@ -33,10 +34,31 @@ describe("small print", () => {
   });
 
   it("names what a multi-buy price is for", () => {
-    expect(multiBuyText(["3 Stück", "entspr. pro Beutel 1.34"])).toBe(
+    expect(multiBuyText({ multiBuy: ["3 Stück", "entspr. pro Beutel 1.34"] })).toBe(
       "Preis für 3 Stück (entspr. pro Beutel 1,34)",
     );
-    expect(multiBuyText([])).toBeNull();
+    expect(multiBuyText({ multiBuy: [] })).toBeNull();
+  });
+
+  it("names the leaflet's quantity when Kaufland's data has none", () => {
+    const pack = { count: 12, each: "0.67", source: "leaflet" } as const;
+    expect(multiBuyText({ multiBuy: [], pack })).toBe(
+      "Preis für 12 Stück (entspr. pro Stück 0,67, laut Prospekt)",
+    );
+    expect(packPrefix({ pack })).toBe("12\u00a0für");
+    expect(packPrefix({})).toBeNull();
+  });
+
+  it("warns when nobody names the quantity", () => {
+    expect(multiBuyText({ multiBuy: [], packUnknown: true })).toBe(
+      "Preis für mehrere Stück (Anzahl nicht angegeben)",
+    );
+  });
+
+  it("passes other messages on as they are", () => {
+    expect(multiBuyText({ multiBuy: ["LIMITIERT:", "max. 4 Stück zum Aktionspreis 10.99"] })).toBe(
+      "LIMITIERT: max. 4 Stück zum Aktionspreis 10,99",
+    );
   });
 });
 

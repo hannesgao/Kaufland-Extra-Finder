@@ -94,6 +94,9 @@ class Offer:
     card_price: str | None = None  # with the Kaufland Card, e.g. "2.22" (Kaufland's "*" removed)
     card_base_price: str | None = None  # e.g. "(1 kg = 9.25)"
     multi_buy: tuple[str, ...] = ()  # e.g. ("3 Stück", "entspr. pro Beutel 1.34")
+    # Listed in a multi-buy category ("Mehr kaufen. Mehr sparen."): `price` is the total for
+    # several pieces, whether or not `multi_buy` says how many.
+    multi_buy_section: bool = False
 
 
 @dataclass(frozen=True, slots=True)
@@ -101,6 +104,7 @@ class StoreResult:
     store: Store
     leaflets: tuple[Leaflet, ...] = ()
     unusual: tuple[Tile, ...] = ()
+    weekly: tuple[Tile, ...] = ()  # the weekly leaflets (`KDZ…`), which print multi-buy quantities
     error: str | None = None
     # Offer overview (only with `--offers`): matched trading-card offers, offers that look like
     # trading cards but match no keyword, whether the page had no offer data at all (a closed
@@ -121,6 +125,8 @@ class ScanResult:
     # Store pages in the sitemap whose address could not be read (they never reach `results`).
     list_errors: tuple[str, ...] = ()
     duration_s: float = 0.0
+    # Quantities of multi-buy offers as printed in the weekly leaflets (see `multibuy.py`).
+    packs: dict[Offer, int] = field(default_factory=dict)
     failures: tuple[StoreResult, ...] = field(init=False)
 
     def __post_init__(self) -> None:
