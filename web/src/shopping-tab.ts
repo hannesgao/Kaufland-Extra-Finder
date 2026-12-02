@@ -17,6 +17,8 @@ import { h, replaceChildren } from "./dom";
 import { formatKm } from "./geo";
 import { icon, type IconName } from "./icons";
 import {
+  CARD_FILTERS,
+  cardCounts,
   departmentCounts,
   groupCounts,
   filterOffers,
@@ -29,6 +31,7 @@ import {
   offerWeeks,
   startDays,
   storeOffers,
+  type CardFilter,
   type Offer,
   type OfferCatalog,
   type OfferFilter,
@@ -107,6 +110,11 @@ export function pageCountText(pages: number): string {
 const ALL_DEPARTMENTS = "";
 const ALL_GROUPS = "";
 const ALL_DAYS = "";
+const CARD_LABELS: Record<CardFilter, string> = {
+  all: "Alle",
+  card: "Card-Preis",
+  open: "Ohne Card",
+};
 
 function storage(): Storage | null {
   try {
@@ -270,6 +278,11 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     shown = PAGE_SIZE;
     renderOffers();
   });
+  const cardSwitch = segmented<CardFilter>("Kaufland Card", "zettel-card", (value) => {
+    filter.card = value;
+    shown = PAGE_SIZE;
+    renderOffers();
+  });
   const sortSwitch = segmented<OfferSort>("Sortierung", "zettel-sort", (value) => {
     filter.sort = value;
     shown = PAGE_SIZE;
@@ -369,7 +382,7 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         ),
         sortSwitch.field,
       ),
-      h("div", { class: "zfilters__row" }, multiSwitch),
+      h("div", { class: "zfilters__row" }, cardSwitch.field, multiSwitch),
       groupField,
     ),
     h("div", { class: "status-bar" }, offersStatus.box, offersAge.box),
@@ -669,6 +682,18 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
         })),
       ],
       filter.start ?? ALL_DAYS,
+    );
+    const cards = cardCounts(offers, filter.week, day);
+    // Nothing to choose when no offer has a card price.
+    if (cards.card === 0) filter.card = "all";
+    cardSwitch.field.hidden = cards.card === 0;
+    cardSwitch.set(
+      CARD_FILTERS.map((value) => ({
+        value,
+        label: CARD_LABELS[value],
+        ...(value !== "all" && { detail: String(cards[value]) }),
+      })),
+      filter.card ?? "all",
     );
     sortSwitch.set(
       OFFER_SORTS.map((value) => ({ value, label: SORT_LABELS[value] })),
