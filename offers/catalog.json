@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T10:12:06+01:00",
+ "generated_at": "2026-12-02T22:19:57+01:00",
  "common": [
   "00010551|2026-11-29",
   "00010877|2026-11-29",
@@ -112,7 +112,6 @@
   "01109649|2026-11-29",
   "01113127|2026-11-29",
   "01115118|2026-11-29",
-  "01115257|2026-11-28",
   "01116932|2026-11-29",
   "01118154|2026-11-29",
   "01120132|2026-11-29",
@@ -138,7 +137,7 @@
   "01170541|2026-11-29",
   "01174486|2026-11-29",
   "01174532|2026-11-29",
-  "01175387|2026-11-28",
+  "01175387|2026-12-06",
   "01178462|2026-11-29",
   "01178579|2026-11-29",
   "01185923|2026-11-29",
@@ -158,14 +157,11 @@
   "01228420|2026-11-29",
   "01228738|2026-11-29",
   "01231515|2026-11-29",
-  "01237463|2026-11-28",
   "01237899|2026-11-29",
-  "01248736|2026-11-28",
   "01249583|2026-11-29",
   "01250160|2026-11-29",
   "01253315|2026-11-29",
   "01259122|2026-11-29",
-  "01261582|2026-11-28",
   "01263444|2026-11-29",
   "01265701|2026-11-29",
   "01267466|2026-11-29",
@@ -192,14 +188,13 @@
   "01356104|2026-11-29",
   "01357190|2026-11-29",
   "01363283|2026-11-29",
-  "01370326|2026-11-28",
   "01371688|2026-11-29",
   "01376876|2026-11-29",
   "01393008|2026-11-29",
   "01393510|2026-11-29",
   "01394478|2026-11-29",
   "01402349|2026-11-29",
-  "01404934|2026-11-28",
+  "01404934|2026-12-06",
   "01404979|2026-11-29",
   "01406576|2026-11-29",
   "01409266|2026-11-29",
@@ -215,19 +210,18 @@
   "01458099|2026-11-29",
   "01460763|2026-11-29",
   "01463007|2026-11-29",
-  "01463493|2026-11-28",
+  "01463493|2026-12-06",
   "01464600|2026-11-29",
   "01464606|2026-11-29",
   "01467214|2026-11-29",
   "01468670|2026-11-29",
   "01468838|2026-11-29",
   "01478007|2026-11-29",
-  "01481158|2026-11-28",
   "01481760|2026-11-29",
   "01482630|2026-11-29",
   "01486160|2026-11-29",
   "01486453|2026-11-29",
-  "01495010|2026-11-28",
+  "01495010|2026-12-06",
   "01495686|2026-11-29",
   "01502515|2026-11-29",
   "01503950|2026-11-29",
@@ -255,8 +249,8 @@
   "01537722|2026-11-29",
   "01540592|2026-11-29",
   "01540624|2026-11-29",
-  "01544140|2026-11-28",
-  "01544143|2026-11-28",
+  "01544140|2026-12-06",
+  "01544143|2026-12-06",
   "01545494|2026-11-29",
   "01601467|2026-11-29",
   "01702042|2026-11-29",
@@ -343,8 +337,7 @@
   "09900277_09900638|2026-11-29",
   "09904582|2026-11-29",
   "20058816|2026-11-29",
-  "20254323|2026-11-28",
-  "20603572|2026-11-28",
+  "20603572|2026-12-06",
   "20606196|2026-11-29",
   "20606339|2026-11-29",
   "20606948|2026-11-29",
@@ -379,37 +372,32 @@
   "20713391|2026-11-29",
   "20714741|2026-11-29",
   "20717570|2026-11-29",
-  "20718613|2026-11-28",
-  "20718624|2026-11-28",
   "20733622|2026-11-29",
-  "20735545|2026-11-28",
   "20736685|2026-11-29",
   "20736935|2026-11-29",
   "20738636|2026-11-29",
   "20745200|2026-11-29",
-  "20746679|2026-11-28",
-  "20746688|2026-11-28",
-  "20746689|2026-11-28",
+  "20746679|2026-12-06",
+  "20746688|2026-12-06",
+  "20746689|2026-12-06",
   "20751438|2026-11-29",
   "20752756|2026-11-29",
   "20754559|2026-11-29",
-  "20755826|2026-11-28",
   "20759418|2026-11-29",
-  "20759756|2026-11-28",
-  "20760309|2026-11-28",
-  "20760312|2026-11-28",
+  "20759756|2026-12-06",
+  "20760309|2026-12-06",
+  "20760312|2026-12-06",
   "20762122|2026-11-29",
-  "20763446|2026-11-28",
+  "20763446|2026-12-06",
   "20772583|2026-11-29",
   "20773339|2026-11-29",
   "20774671|2026-11-29",
-  "20775099|2026-11-28",
   "20779324|2026-11-29",
-  "20779864|2026-11-28",
+  "20779864|2026-12-06",
   "20781232|2026-11-29",
-  "20781591|2026-11-28",
+  "20781591|2026-12-06",
   "20786091|2026-11-29",
-  "20786665|2026-11-28",
+  "20786665|2026-12-06",
   "20787108|2026-11-29",
   "20795226|2026-11-29",
   "20798700|2026-11-29",
@@ -422,26 +410,18 @@
   "20825850|2026-11-29",
   "20826161|2026-11-29",
   "20826315|2026-11-29",
-  "20829686|2026-11-28",
+  "20829686|2026-12-06",
   "20830223|2026-11-29",
-  "20830762|2026-11-28",
-  "20830767|2026-11-28",
-  "20830772|2026-11-28",
+  "20830762|2026-12-06",
+  "20830767|2026-12-06",
+  "20830772|2026-12-06",
   "20832103|2026-11-29",
   "20835364|2026-11-29",
   "20841247|2026-11-29",
   "20843002|2026-11-29",
-  "20845337|2026-11-28",
-  "20846393|2026-11-28",
+  "20845337|2026-12-06",
   "20846398|2026-11-28",
-  "20847598|2026-11-28",
-  "20848051|2026-11-28",
-  "20848132|2026-11-28",
-  "20848134|2026-11-28",
-  "20848136|2026-11-28",
-  "20848138|2026-11-28",
   "20862698|2026-11-29",
-  "20865524|2026-11-28",
   "20869904|2026-11-29",
   "20869909|2026-11-29",
   "20869910|2026-11-29",
@@ -452,16 +432,11 @@
   "20872090|2026-11-29",
   "20872548|2026-11-29",
   "20872549|2026-11-29",
-  "20872644|2026-11-28",
   "20873178|2026-11-29",
   "20873710|2026-11-29",
   "20874928|2026-11-29",
-  "20875023|2026-11-28",
   "20876220|2026-11-29",
-  "20884968|2026-11-28",
-  "20884969|2026-11-28",
-  "20884972|2026-11-28",
-  "20885007|2026-11-28",
+  "20885007|2026-12-06",
   "20886553|2026-11-29",
   "20887216|2026-11-29",
   "20891938|2026-11-29",
@@ -469,15 +444,14 @@
   "20899686|2026-11-29",
   "20900910|2026-11-29",
   "20905855|2026-11-29",
-  "20907503|2026-11-28",
-  "20907506|2026-11-28",
-  "20907507|2026-11-28",
+  "20907503|2026-12-06",
+  "20907506|2026-12-06",
+  "20907507|2026-12-06",
   "20907766|2026-11-29",
   "20909926|2026-11-29",
   "20912585|2026-11-29",
   "20916719|2026-11-29",
-  "20920006|2026-11-28",
-  "20920029|2026-11-28",
+  "20920029|2026-12-06",
   "20921705|2026-11-29",
   "20923089|2026-11-29",
   "20923565|2026-11-29",
@@ -496,17 +470,16 @@
   "20930944|2026-11-29",
   "20931916|2026-11-29",
   "20936543|2026-11-29",
-  "20937216|2026-11-28",
   "20937531|2026-11-29",
   "20937533|2026-11-29",
   "20937534|2026-11-29",
-  "20937649|2026-11-28",
-  "20938268|2026-11-28",
-  "20938270|2026-11-28",
-  "20938271|2026-11-28",
-  "20938272|2026-11-28",
-  "20938273|2026-11-28",
-  "20938274|2026-11-28",
+  "20937649|2026-12-06",
+  "20938268|2026-12-06",
+  "20938270|2026-12-06",
+  "20938271|2026-12-06",
+  "20938272|2026-12-06",
+  "20938273|2026-12-06",
+  "20938274|2026-12-06",
   "20938542|2026-11-29",
   "20938543|2026-11-29",
   "20938545|2026-11-29",
@@ -517,14 +490,13 @@
   "20938558|2026-11-29",
   "20938560|2026-11-29",
   "20940793|2026-11-29",
-  "20940908|2026-11-28",
+  "20940908|2026-12-06",
   "20941380|2026-11-29",
-  "20942454|2026-11-28",
-  "20942748|2026-11-28",
-  "20942762|2026-11-28",
-  "20942763|2026-11-28",
-  "20942764|2026-11-28",
-  "20942765|2026-11-28",
+  "20942748|2026-12-06",
+  "20942762|2026-12-06",
+  "20942763|2026-12-06",
+  "20942764|2026-12-06",
+  "20942765|2026-12-06",
   "20943004|2026-11-29",
   "20943758|2026-11-29",
   "20944026|2026-11-29",
@@ -532,23 +504,17 @@
   "20949207|2026-11-29",
   "20949879|2026-11-29",
   "20949886|2026-11-29",
-  "20950440|2026-11-28",
-  "20950444|2026-11-28",
-  "20950446|2026-11-28",
+  "20950440|2026-12-06",
+  "20950444|2026-12-06",
+  "20950446|2026-12-06",
   "20955080|2026-11-29",
-  "20955089|2026-11-28",
-  "20955093|2026-11-28",
-  "20955094|2026-11-28",
-  "20955096|2026-11-28",
-  "20955097|2026-11-28",
   "20955222|2026-11-29",
-  "20956713|2026-11-28",
-  "20956724|2026-11-28",
-  "20956727|2026-11-28",
+  "20956713|2026-12-06",
+  "20956724|2026-12-06",
+  "20956727|2026-12-06",
   "20959168|2026-11-29",
   "20959642|2026-11-29",
-  "20960336|2026-11-28",
-  "20961012|2026-11-28",
+  "20960336|2026-12-06",
   "20961052|2026-11-29",
   "20961800|2026-11-29",
   "20961801|2026-11-29",
@@ -559,31 +525,20 @@
   "20961809|2026-11-29",
   "20961810|2026-11-29",
   "20961811|2026-11-29",
-  "20963337|2026-11-28",
   "20964478|2026-11-29",
   "20964480|2026-11-29",
-  "20964918|2026-11-28",
   "20964919|2026-11-29",
   "20964921|2026-11-29",
   "20965356|2026-11-29",
   "20965458|2026-11-29",
   "20965459|2026-11-29",
-  "20965786|2026-11-28",
-  "20965787|2026-11-28",
   "20965940|2026-11-29",
-  "20966531|2026-11-28",
-  "20966550|2026-11-28",
-  "20966553|2026-11-28",
-  "20966909|2026-11-28",
-  "20967073|2026-11-28",
   "20967411|2026-11-29",
   "20967842|2026-11-29",
   "20967843|2026-11-29",
   "20967864|2026-11-29",
   "20968411|2026-11-29",
-  "20968845|2026-11-28",
-  "20971883|2026-11-28",
-  "20971975|2026-11-28",
+  "20968845|2026-12-06",
   "20972111|2026-11-29",
   "20972120|2026-11-29",
   "20972121|2026-11-29",
@@ -592,32 +547,25 @@
   "20973251|2026-11-29",
   "20973351|2026-11-29",
   "20973462|2026-11-29",
-  "20974059|2026-11-28",
   "20977372|2026-11-29",
   "20977692|2026-11-29",
-  "20977758|2026-11-28",
   "20979642|2026-11-29",
-  "20980080|2026-11-28",
+  "20980080|2026-12-06",
   "20980161|2026-11-29",
-  "20980656|2026-11-28",
-  "20981484|2026-11-28",
+  "20981484|2026-12-06",
   "20981613|2026-11-29",
-  "20982783|2026-11-28",
   "20982795|2026-11-29",
   "20983133|2026-11-29",
   "20983140|2026-11-29",
-  "20984850|2026-11-28",
   "20985357|2026-11-29",
-  "20985520|2026-11-28",
   "20986275|2026-11-29",
-  "20986509|2026-11-28",
-  "20987762|2026-11-28",
+  "20986509|2026-12-06",
   "20988025|2026-11-29",
   "20989683|2026-11-29",
   "20992119|2026-11-29",
-  "21001007|2026-11-28",
-  "21001008|2026-11-28",
-  "21001010|2026-11-28",
+  "21001007|2026-12-06",
+  "21001008|2026-12-06",
+  "21001010|2026-12-06",
   "21004336|2026-11-29",
   "9905522|2026-11-29"
  ],
@@ -632,8 +580,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050001939869_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050001939869_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050001939869_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050001939869_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "4.99",
    "description": "grob zerlegt u gekühlt, 39 - 47 kg Bitte vorbestellen und einen Bestellvorlauf von 3 Tagen beachten!",
    "department": "Fleisch, Geflügel, Wurst",
@@ -781,8 +729,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528119405_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528119405_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE00011940_23P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE00011940_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "3.79",
    "base_price": "(1 kg = 5.98)",
    "description": "vom Schwein, pfannenfertig geschnitten, gekühlt",
@@ -1407,8 +1355,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528142465_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528142465_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528142465_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528142465_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "4.49",
    "base_price": "(1 kg = 6.66)",
    "description": "vom Schwein und Rind, gekühlt",
@@ -1446,8 +1394,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528143806_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528143806_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528143806_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528143806_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "base_price": "(1 kg = 5.98)",
    "description": "aus dem Schweinelachs, zart, gekühlt",
@@ -1465,8 +1413,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528143875_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528143875_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4306528143875_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4306528143875_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "5.39",
    "base_price": "(1 kg = 5.82)",
    "description": "aus der Oberschale vom Schwein, gekühlt",
@@ -1558,16 +1506,14 @@
    "unit": "je 100 g",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050007155348_DE_V_6753?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050007155348_DE_V_6753?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.69",
    "description": "in Scheiben, für die Zubereitung im Schmortopf",
-   "department": "Fleisch, Geflügel, Wurst",
    "sections": [
-    "Fleisch, Geflügel, Wurst",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "00014511|2026-11-29": {
@@ -1733,8 +1679,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458_23P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE00051458-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "15.59",
    "description": "vom Jungbullen, ohne Knochen, gekühlt",
    "department": "Fleisch, Geflügel, Wurst",
@@ -2226,14 +2172,14 @@
    "unit": "je Stück",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00371617?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00371617?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "3.99",
    "description": "»Extra Sweet«, Kl. I",
    "sections": [
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "00371664|2026-11-29": {
@@ -2591,17 +2537,15 @@
    "unit": "je 225 - 250-g-Becher",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00412320?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00412320?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "0.99",
    "base_price": "(1 kg = 1.56 - 1.74)",
    "description": "Fruchtjoghurt, 3,5 % Fett im Milchanteil, oder Joghurt-Drink, versch. Sorten, gekühlt",
-   "department": "Molkereiprodukte, Fette",
    "sections": [
-    "Molkereiprodukte, Fette",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "00414219|2026-11-29": {
@@ -2696,8 +2640,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00479014?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00479014?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/40255675_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/40255675_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "0.99",
    "base_price": "(1 kg = 2.20 - 2.75)",
    "description": "versch. Sorten, gekühlt",
@@ -2780,8 +2724,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00508606?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00508606?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3228023980070_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3228023980070_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "3.29",
    "base_price": "(1 kg = 12.45)",
    "description": "aus Kuhmilch, La Brique oder Carré Gourmet, 55 - 60 % Fett i. Tr., gekühlt",
@@ -2882,8 +2826,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4250241204231_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4250241204231_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4250241204231_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4250241204231_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "base_price": "(1 kg = 5.85)",
    "description": "vegan, mit Mais, Karotten und Erbsen, tiefgefroren",
@@ -3008,8 +2952,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00854683?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00854683?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5762385038218_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5762385038218_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 11.92)",
    "description": "in Scheiben, gekühlt",
@@ -3408,16 +3352,14 @@
    "unit": "je 100 g",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00952298FRi?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00952298FRi?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.59",
    "description": "Schmelzkäsezubereitung, zart-cremig, mit feinem Walnussgeschmack, 55 % Fett i. Tr.",
-   "department": "Molkereiprodukte, Fette",
    "sections": [
-    "Molkereiprodukte, Fette",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "00952299|2026-11-29": {
@@ -3512,8 +3454,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5099873027264_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5099873027264_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5099873027264_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5099873027264_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "39.99",
    "base_price": "(1 l = 42.85)",
    "card_price": "27.99",
@@ -3598,8 +3540,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006431706005_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4006431706005_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006431706005-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4006431706005-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.49",
    "base_price": "(1 kg = 21.13)",
    "description": "luftgetrocknet, mit nussiger Note, gekühlt",
@@ -4095,6 +4037,11 @@
    "base_price": "(1 kg = 4.39 - 5.27)",
    "description": "Butterkekse mit Cremefüllung, versch. Sorten",
    "department": "Kaffee, Tee, Süßwaren, Knabberartikel",
+   "pack": {
+    "count": 3,
+    "source": "leaflet",
+    "each": "1.00"
+   },
    "sections": [
     "Kaffee, Tee, Süßwaren, Knabberartikel",
     "Sogar die Preise sind süß"
@@ -4150,8 +4097,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4337185482441_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4337185482441_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01058041_P_150417?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01058041_P_150417?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 7.45)",
    "description": "Harzer Käse oder Handkäse mit Edelschimmel, weniger als 1 % Fett, gekühlt",
@@ -4214,6 +4161,11 @@
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01065725_P_149521?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "9.48",
    "description": "3,5 % Fett",
+   "pack": {
+    "count": 12,
+    "source": "leaflet",
+    "each": "0.67"
+   },
    "sections": [
     "Ab Do.: Mehr kaufen. Mehr sparen.",
     "Ab Do.: Unsere Knüller"
@@ -4552,8 +4504,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4008982644058_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4008982644058_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01113127?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01113127?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "9.99",
    "base_price": "(1 l = 10.66)",
    "description": "versch. Sorten",
@@ -4581,21 +4533,6 @@
    "sections": [
     "Molkereiprodukte, Fette",
     "Unsere große Frische-Auswahl"
-   ]
-  },
-  "01115257|2026-11-28": {
-   "kl_nr": "01115257",
-   "title": "ONE FOR ALL",
-   "subtitle": "TV-Wandhalterung »WM 2452«",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> Für Bildschirme von 24 bis 65 Zoll (61 - 165 cm) > Dreh-/Neigungswinkel max. 180°/15° > VESA 75 x 75 bis 400 x 400 mm > Tragkraft max. 50 kg",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01116932|2026-11-29": {
@@ -5034,8 +4971,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7310960053293_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7310960053293_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7310960053293_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7310960053293_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "9.99",
    "description": "fertig gebraten, tiefgefroren",
    "department": "Tiefkühlkost",
@@ -5206,14 +5143,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "01175387|2026-11-28": {
+  "01175387|2026-12-06": {
    "kl_nr": "01175387",
    "title": "SODASTREAM",
    "subtitle": "Glaskaraffen",
    "price": "12.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8718309250942_DE_CU_2325-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -5353,8 +5290,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5050456011742_DE_V_1147-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5050456011742_DE_V_1147-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5050456011742_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5050456011742_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "9.95",
    "description": "Eau de Toilette (15 ml) und Bodylotion (50 ml)",
    "sections": [
@@ -5516,9 +5453,7 @@
    "old_price": "4.99",
    "base_price": "(1 kg = 9.98)",
    "description": "aus dem Hähnchenbrustfilet, mariniert, versch. Sorten, gekühlt",
-   "department": "Fleisch, Geflügel, Wurst",
    "sections": [
-    "Fleisch, Geflügel, Wurst",
     "Unsere Frische-Highlights"
    ]
   },
@@ -5608,17 +5543,15 @@
    "unit": "je 100-g-Packg.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01223688?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01223688?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 14.90)",
    "description": "Honig- oder Metzgerschinken, gekühlt",
-   "department": "Fleisch, Geflügel, Wurst",
    "sections": [
-    "Fleisch, Geflügel, Wurst",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "01228420|2026-11-29": {
@@ -5671,8 +5604,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3616306723382_DE_V_3521-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3616306723382_DE_V_3521-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3616306723382_DE_P-2?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3616306723382_DE_P-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "4.99",
    "description": "Deo-Body-Spray (150 ml) und 3-in-1-Duschgel (250 ml)",
    "sections": [
@@ -5700,23 +5633,6 @@
     "Neues aus deinem Kaufland Neckarsulm"
    ]
   },
-  "01237463|2026-11-28": {
-   "kl_nr": "01237463",
-   "title": "MEDIARANGE",
-   "subtitle": "microSDHC-Speicherkarte »MR959«",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260283113552_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260283113552_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Speicherkapazität 32 GB > Geschwindigkeitsklasse 10 > Inkl. SD-Karten-Adapter",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01237899|2026-11-29": {
    "kl_nr": "01237899",
    "title": "HELA",
@@ -5735,24 +5651,6 @@
    "department": "Feinkost, Konserven",
    "sections": [
     "Feinkost, Konserven"
-   ]
-  },
-  "01248736|2026-11-28": {
-   "kl_nr": "01248736",
-   "title": "HYCELL",
-   "subtitle": "Mini-LED-Taschenlampe",
-   "price": "2.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01248736_P_913293?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01248736_P_913293?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 5.99",
-   "description": "> Stufenlose Fokussierung > Leuchtweite bis zu 110 m > Leuchtdauer bis 14 h > Inkl. Batterien",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01249583|2026-11-29": {
@@ -5837,24 +5735,6 @@
     "Ab Mo.: Unsere Knüller"
    ]
   },
-  "01261582|2026-11-28": {
-   "kl_nr": "01261582",
-   "title": "KAUFLAND MOBIL",
-   "subtitle": "Starterpaket",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01261582?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01261582?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "9.99",
-   "description": "> Mit neuer SIM-Karte > Inkl. 10 € Startguthaben > Informationen und Aktivierung: kaufland-mobil.de",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01263444|2026-11-29": {
    "kl_nr": "01263444",
    "title": "K-CLASSIC",
@@ -5865,8 +5745,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01263444_P_766668?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01263444_P_766668?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4337185853722_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4337185853722_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.29",
    "base_price": "Abtropfgewicht 125 g (1 kg = 7.92)",
    "description": "45 % Fett i. Tr., gekühlt",
@@ -5884,16 +5764,14 @@
    "unit": "je 100 g",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4009239519754_DE_V_0449-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4009239519754_DE_V_0449-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "3.69",
    "description": "geräuchertes Mittelstück",
-   "department": "Fisch",
    "sections": [
-    "Fisch",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "01265701|2026-11-29": {
@@ -6133,8 +6011,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4008429130434_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4008429130434_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4008429130434_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4008429130434_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "12.99",
    "base_price": "(1 l = 0.56)",
    "description": "langanhaltende Geruchsbindung, nicht klumpend",
@@ -6467,8 +6345,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026-2?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/FR_OuG_Mango_1_2026-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.79",
    "description": "»Kent« oder »Keitt«  Kl. I",
    "department": "Obst, Gemüse, Pflanzen",
@@ -6497,24 +6375,6 @@
     "Ab Mo.: Unsere Knüller"
    ]
   },
-  "01370326|2026-11-28": {
-   "kl_nr": "01370326",
-   "title": "DENVER",
-   "subtitle": "DVD-Player »DVH-7787«",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01370326a?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01370326a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 59.95",
-   "description": "> Bildschirmformate 4:3 und 16:9 > Auflösung bis Full-HD über HDMI > Stereo-Dolby-Digital-Surround-Wandler > Anschlüsse: HDMI, SCART und USB > Größe ca. B 23 x H 4,5 x T 21 cm > Inkl. Fernbedienung",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01371688|2026-11-29": {
    "kl_nr": "01371688",
    "title": "K-PURLAND",
@@ -6530,9 +6390,7 @@
    "old_price": "4.99",
    "base_price": "(1 kg = 9.98)",
    "description": "aus dem Hähnchenbrustfilet, mariniert, versch. Sorten, gekühlt",
-   "department": "Fleisch, Geflügel, Wurst",
    "sections": [
-    "Fleisch, Geflügel, Wurst",
     "Unsere Frische-Highlights"
    ]
   },
@@ -6646,8 +6504,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/9000331607924_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/9000331607924_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/9000331607924_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/9000331607924_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "4.99",
    "base_price": "(1 kg = 7.48 - 9.97)",
    "card_price": "2.79",
@@ -6660,18 +6518,18 @@
     "Sogar die Preise sind süß"
    ]
   },
-  "01404934|2026-11-28": {
+  "01404934|2026-12-06": {
    "kl_nr": "01404934",
    "title": "PRINCESS",
    "subtitle": "XL-Sandwich-Maker »132612«",
    "price": "14.99",
    "unit": "je Princess",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8712836961609_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8712836961609_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01404934_V_422773?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01404934_V_422773?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Backfläche ca. 23 x 23 cm > Mit Antihaftbeschichtung > Kühlbleibende Griffe > Automatische Temperaturregelung > Backampel > Einfache Reinigung > 1.500 W",
    "sections": [
     "Nächste Woche"
@@ -6808,17 +6666,15 @@
    "unit": "je 0,7-l-Fl.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01424785?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01424785?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "37.99",
    "base_price": "(1 l = 38.56)",
    "description": "philipp. Rum, in amerik. Bourbonfässern gereift, typisch süßes Geschmacksprofil mit Untertönen von Honig, 40 Vol. %",
-   "department": "Getränke, Spirituosen",
    "sections": [
-    "Getränke, Spirituosen",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "01425453|2026-11-29": {
@@ -6831,8 +6687,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4048517701818_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4048517701818_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4048517701818_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4048517701818_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "card_price": "1.59",
    "description": "versch. Sorten Klassik, Mild, Plus oder »100 %«-Orangensaft (+ 0.25 Pfand)",
@@ -6933,8 +6789,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5740800880796_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5740800880796_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE01243987-P-1-2?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE01243987-P-1-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "base_price": "(1 l = 1.20)",
    "description": "Erfrischungsgetränk",
    "department": "Getränke, Spirituosen",
@@ -7186,6 +7042,27 @@
     "Ab Do.: Unsere Knüller"
    ]
   },
+  "01462853|2026-11-29": {
+   "kl_nr": "01462853",
+   "title": "BERLINER KINDL",
+   "subtitle": "Jubiläums-Pilsener",
+   "price": "8.99",
+   "unit": "je Ka. 20 x 0,5-l-Fl.",
+   "shown_from": "2026-11-29",
+   "shown_to": "2026-12-05",
+   "sales_from": "2026-11-30",
+   "sales_to": "2026-12-05",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4100080100938_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4100080100938_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "old_price": "15.79",
+   "base_price": "(1 l = 0.90)",
+   "description": "Premium (+ 3.10 Pfand)",
+   "department": "Getränke, Spirituosen",
+   "sections": [
+    "Getränke, Spirituosen",
+    "Exklusive Eröffnungsangebote"
+   ]
+  },
   "01462967|2026-11-29": {
    "kl_nr": "01462967",
    "title": "JEVER",
@@ -7227,14 +7104,14 @@
     "Getränke, Spirituosen"
    ]
   },
-  "01463493|2026-11-28": {
+  "01463493|2026-12-06": {
    "kl_nr": "01463493",
    "title": "TEFAL",
    "subtitle": "Topfset »Duetto+«",
    "price": "69.99",
    "unit": "je 4-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01463493_P_575091?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -7375,8 +7252,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5740600510909_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5740600510909_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE01243987-P-1-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE01243987-P-1-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "19.99",
    "base_price": "(1 l = 1.50)",
    "description": "(+ 3.10 Pfand)",
@@ -7438,17 +7315,15 @@
    "unit": "je 110-g-Packg.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4062139006038_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4062139006038_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 9.00)",
    "description": "Nacho-Cheese-, Sweet-Chili-Pepper-, Paprika-Geschmack oder Taco Style",
-   "department": "Kaffee, Tee, Süßwaren, Knabberartikel",
    "sections": [
-    "Kaffee, Tee, Süßwaren, Knabberartikel",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "01480868|2026-11-29": {
@@ -7459,34 +7334,15 @@
    "unit": "je 200-g-Becher",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01480868?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01480868?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.59",
    "base_price": "(1 kg = 8.45)",
    "description": "feine Spitzenqualität, gekühlt",
-   "department": "Feinkost, Konserven",
    "sections": [
-    "Feinkost, Konserven",
-    "Neues aus deinem Kaufland Neckarsulm"
-   ]
-  },
-  "01481158|2026-11-28": {
-   "kl_nr": "01481158",
-   "title": "TOM TAILOR",
-   "subtitle": "Herren-Socken",
-   "price": "12.99",
-   "unit": "je 7 Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367389450_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367389450_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Mit hohem Baumwollanteil > Größen 39/42 - 43/46",
-   "sections": [
-    "Nächste Woche"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "01481760|2026-11-29": {
@@ -7559,8 +7415,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01482933?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01482933?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE1348751-P-1-3?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE1348751-P-1-3?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 5.56)",
    "description": "Mischung aus 4 versch. Sorten",
@@ -7628,14 +7484,14 @@
     "Das Beste für besondere Momente"
    ]
   },
-  "01495010|2026-11-28": {
+  "01495010|2026-12-06": {
    "kl_nr": "01495010",
    "title": "TEFAL",
    "subtitle": "Intelligenter Kontaktgrill OptiGrill+ XL »GC7228«",
    "price": "139.00",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495010_P_608302?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -7661,6 +7517,11 @@
    "old_price": "7.16",
    "base_price": "(1 kg = 7.50 - 9.00)",
    "description": "versch. Sorten",
+   "pack": {
+    "count": 4,
+    "source": "leaflet",
+    "each": "1.35"
+   },
    "sections": [
     "Ab Do.: Mehr kaufen. Mehr sparen.",
     "Ab Do.: Unsere Knüller"
@@ -8108,6 +7969,11 @@
    "base_price": "(1 kg = 2.39)",
    "description": "versch. Sorten",
    "department": "Grundnahrungsmittel",
+   "pack": {
+    "count": 3,
+    "source": "leaflet",
+    "each": "1.00"
+   },
    "sections": [
     "Grundnahrungsmittel",
     "Die besten Angebote für deine Familie",
@@ -8314,14 +8180,14 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "01544140|2026-11-28": {
+  "01544140|2026-12-06": {
    "kl_nr": "01544140",
    "title": "BRITA",
    "subtitle": "Wasserfilter-Kartuschen »MAXTRA PRO PURE PERFORM.«",
    "price": "27.99",
    "unit": "je 6-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE01544140-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -8332,14 +8198,14 @@
     "Nächste Woche"
    ]
   },
-  "01544143|2026-11-28": {
+  "01544143|2026-12-06": {
    "kl_nr": "01544143",
    "title": "BRITA",
    "subtitle": "Wasserflter-Kartuschen MAXTRA PRO EXTRA KALKSCHUTZ",
    "price": "29.99",
    "unit": "je 6-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE01544143-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -9334,17 +9200,15 @@
    "unit": "je Ka. 20 x 0,5-l-Fl.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4007606200328_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4007606200328_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "18.99",
    "base_price": "(1 l = 1.20)",
    "description": "in der Bügelflasche (+ 4.50 Pfand)",
-   "department": "Getränke, Spirituosen",
    "sections": [
-    "Getränke, Spirituosen",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "02377901|2026-11-29": {
@@ -9538,8 +9402,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/02506046?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/02506046?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4014400929010_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4014400929010_DE_P_?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.49",
    "base_price": "(1 kg = 9.95)",
    "description": "Original",
@@ -9641,8 +9505,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/02617402?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/02617402?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4008400740621_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4008400740621_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "base_price": "(1 kg = 52.86 - 63.43)",
    "card_price": "1.99",
@@ -9864,17 +9728,15 @@
    "unit": "je 75-g-Packg.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7622300476175_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7622300476175_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.19",
    "base_price": "(1 kg = 17.20)",
    "description": "umhüllt mit feiner Schokolade, versch. Sorten",
-   "department": "Kaffee, Tee, Süßwaren, Knabberartikel",
    "sections": [
-    "Kaffee, Tee, Süßwaren, Knabberartikel",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "02801957|2026-11-29": {
@@ -9956,6 +9818,11 @@
    "old_price": "4.44",
    "base_price": "(1 kg = 7.50 - 10.00)",
    "description": "versch. Sorten",
+   "pack": {
+    "count": 4,
+    "source": "leaflet",
+    "each": "0.75"
+   },
    "sections": [
     "Ab Do.: Mehr kaufen. Mehr sparen.",
     "Ab Do.: Unsere Knüller"
@@ -10596,35 +10463,18 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "20254323|2026-11-28": {
-   "kl_nr": "20254323",
-   "title": "MEDIARANGE",
-   "subtitle": "microSDXC-Karte »MR955«",
-   "price": "6.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20254323-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20254323-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Geschwindigkeitsklasse 10 > Kapazität 64 GB > Inkl. SD-Karten-Adapter",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20603572|2026-11-28": {
+  "20603572|2026-12-06": {
    "kl_nr": "20603572",
    "title": "BRITA",
    "subtitle": "Tischwasserfilter »Marella«",
    "price": "19.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20603572_internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20603572_internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20603572_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20603572_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 31.39",
    "description": "> Aus Kunststoff > Gesamtvolumen ca. 2,4 l > Gefiltertes Wasser ca. 1,4 l > Mit Filterwechselanzeige > Ohne Deckel spülmaschinengeeignet > Höhe ca. 27 cm > Inkl. 3 Filterkartuschen »MAXTRA PRO«",
    "sections": [
@@ -10779,8 +10629,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050007314585_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050007314585_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE1252430-P-2?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE1252430-P-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "description": "Hinterschinken, mild geräuchert, würzig-herzhaft, mit feiner Wacholdernote, aus eigener Herstellung",
    "department": "Fleisch, Geflügel, Wurst",
@@ -11132,14 +10982,14 @@
    "unit": "je 1-kg-Netz",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00398818FRf?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00398818FRf?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "description": "Kl. I",
    "sections": [
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20671783|2026-11-29": {
@@ -11169,13 +11019,13 @@
    "unit": "je 1-kg-Netz",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4067776109241_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4067776109241_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "Kl. I",
    "sections": [
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20674562|2026-11-29": {
@@ -11555,7 +11405,6 @@
    "kl_nr": "20707933",
    "title": "JACOBS Krönung oder Origins",
    "subtitle": "oder CAFÉ HAG Kaffee",
-   "price": "5.99",
    "unit": "je 450 - 500-g-Packg.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
@@ -11563,8 +11412,7 @@
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8711000708651_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8711000708651_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "9.99",
-   "base_price": "(1 kg = 11.98 - 13.32)",
+   "base_price": "(1 kg = 19.98 - 22.20)",
    "card_price": "4.99",
    "card_base_price": "(1 kg = 9.98 - 11.09)",
    "description": "Origins Brazil & Columbia, versch. Sorten Krönung oder Café Hag klassisch-mild entkoffeiniert",
@@ -11605,8 +11453,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050007897576_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050007897576_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050007897576_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050007897576_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "vom Schwein, grobe Bratwurst mit Kräutern und Fenchelsamen",
    "department": "Fleisch, Geflügel, Wurst",
    "sections": [
@@ -11677,42 +11525,6 @@
     "Getränke, Spirituosen",
     "Die besten Angebote für deine Familie",
     "Ab Mo.: Jetzt sparen mit Kaufland Card XTRA"
-   ]
-  },
-  "20718613|2026-11-28": {
-   "kl_nr": "20718613",
-   "title": "SMART GAMES",
-   "subtitle": "Knobelspiel »IQ Fit«",
-   "price": "8.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5414301515975_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5414301515975_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 12.99",
-   "description": "> Gehirntraining mit jeder Menge Spielspaß > Löse 2-dimensionale Aufgaben > Mit 3-dimensionalen Spielsteinen > 120 Aufgaben in versch. Schwierigkeitsstufen > Für Kinder ab 6 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20718624|2026-11-28": {
-   "kl_nr": "20718624",
-   "title": "SMART GAMES",
-   "subtitle": "Knobelspiel »IQ Puzzler PRO«",
-   "price": "8.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5414301518587_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5414301518587_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 12.99",
-   "description": "> Gehirntraining auf verschiedenen Ebenen > 3 Spielmodi und insgesamt 120 Aufgaben > Spielbrett mit Deckel zur Aufbewahrung > 12 farbenfrohe Puzzleteile > Für Kinder ab 6 Jahren",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20720469|2026-11-29": {
@@ -11810,24 +11622,6 @@
    "description": "naturbelassen",
    "sections": [
     "Ab Do.: Unsere Knüller"
-   ]
-  },
-  "20735545|2026-11-28": {
-   "kl_nr": "20735545",
-   "title": "CLEMENTONI",
-   "subtitle": "Interaktiver Globus",
-   "price": "49.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20735545_V_1184990?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20735545_V_1184990?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 99.99",
-   "description": "> Richte den Stift auf den Globus > Finde alles über einen ausgewählten Ort heraus > Über 500 Fragen in 3 Schwierigkeitsgraden > 13 Spielmodi (Kontinente, Nationen, Fläche etc.) > Für Kinder ab 7 Jahren",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20736106|2026-11-29": {
@@ -12103,14 +11897,14 @@
     "Exklusive Eröffnungsangebote"
    ]
   },
-  "20746679|2026-11-28": {
+  "20746679|2026-12-06": {
    "kl_nr": "20746679",
    "title": "BESTRON",
    "subtitle": "Mini-Waffeleisen »Schneemann«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20746679_V_1183815?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12120,33 +11914,35 @@
     "Nächste Woche"
    ]
   },
-  "20746688|2026-11-28": {
+  "20746688|2026-12-06": {
    "kl_nr": "20746688",
    "title": "BESTRON",
    "subtitle": "Mini-Waffeleisen »Rentier«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20746688_V_1183819?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20746688_V_1183819?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Für Brüssler Waffeln mit Rentier-Motiv > Hitzebeständiges Gehäuse > Antihaftbeschichtete Platten (ca. Ø 11,5 cm) > Betriebs- und Bereitschaftsanzeige > Mit wärmeisoliertem Griff und Antirutschfüßen > Platzsparende, senkrechte Aufbewahrung > 550 W",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20746689|2026-11-28": {
+  "20746689|2026-12-06": {
    "kl_nr": "20746689",
    "title": "BESTRON",
    "subtitle": "Mini-Waffeleisen »Schneeflocken«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20746689_V_1183822?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20746689_V_1183822?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8712184063512_DE_V_5834-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8712184063512_DE_V_5834-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 24.99",
    "description": "> Für Brüssler Waffeln mit Schneeflocken-Motiv > Hitzebeständiges Gehäuse > Antihaftbeschichtete Platten (ca. Ø 11,5 cm) > Betriebs- und Bereitschaftsanzeige > Mit wärmeisoliertem Griff und Antirutschfüßen > Platzsparende, senkrechte Aufbewahrung > 550 W",
    "sections": [
@@ -12313,24 +12109,6 @@
     "Das Beste für besondere Momente"
    ]
   },
-  "20755826|2026-11-28": {
-   "kl_nr": "20755826",
-   "title": "SMART GAMES",
-   "subtitle": "Knobelspiel »IQ Link«",
-   "price": "8.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5414301516620_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5414301516620_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 12.99",
-   "description": "> Kannst du die fehlende Verbindung finden? > Alle Puzzleteile müssen in das Spielfeld > Es gibt 36 Puzzleteile für 24 freie Plätze > Mit 120 Herausforderungen und Lösungen > Für Kinder ab 8 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20757915|2026-11-29": {
    "kl_nr": "20757915",
    "title": "K-CLASSIC",
@@ -12339,17 +12117,15 @@
    "unit": "je 400-g-Packg.",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20757915_P_1297931?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20757915_P_1297931?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20757915-P-9066001856702?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20757915-P-9066001856702?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "3.69",
    "base_price": "(1 kg = 5.98)",
    "description": "Hartkäse, am Stück, 45 % Fett i. Tr., gekühlt",
-   "department": "Molkereiprodukte, Fette",
    "sections": [
-    "Molkereiprodukte, Fette",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20758431|2026-11-29": {
@@ -12389,18 +12165,18 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "20759756|2026-11-28": {
+  "20759756|2026-12-06": {
    "kl_nr": "20759756",
    "title": "TEFAL",
    "subtitle": "Backschale für OptiGrill+ XL »XA7278«",
    "price": "39.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3168437245863_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3168437245863_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3168437245863_DE_V_9732-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3168437245863_DE_V_9732-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Zum Backen, Erwärmen, Aufwärmen oder Überbacken > Alu-Druckguss-Form > Fassungsvermögen ca. 2 l > Mit Antihaftbeschichtung > Hitzebeständige und wärmeisolierte Grifffe > Spülmaschinenfest > Kompatibel mit »OptiGrill XL«-Modellen > Größe ca. B 24 x H 15 x T 54 cm",
    "sections": [
     "Nächste Woche"
@@ -12444,29 +12220,31 @@
     "Elektro, Büro, Medien"
    ]
   },
-  "20760309|2026-11-28": {
+  "20760309|2026-12-06": {
    "kl_nr": "20760309",
    "title": "AIR UP",
    "subtitle": "Geschmack-Pods",
    "price": "8.99",
    "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20760309_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20760309_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Fruchtig duftende Pods > Zum Einsetzen in Air-up-Trinkflaschen > Mit natürlichen Inhaltsstoffen > Keine künstlichen Aromen > Ohne Zucker und Kalorien > Je Pod ca. 5 l Geschmack > Versch. Geschmackssorten",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20760312|2026-11-28": {
+  "20760312|2026-12-06": {
    "kl_nr": "20760312",
    "title": "AIR UP",
    "subtitle": "Geschmack-Pods »Waldbeere«",
    "price": "7.99",
    "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20760312-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12518,14 +12296,14 @@
     "Ab Do.: Unsere Knüller"
    ]
   },
-  "20763446|2026-11-28": {
+  "20763446|2026-12-06": {
    "kl_nr": "20763446",
    "title": "LEGO NINJAGO",
    "subtitle": "»Lloyds Walddrache« Bau- und Spielset 71829",
    "price": "14.99",
    "unit": "je 128-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20763446_P_1350139?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12593,24 +12371,6 @@
     "Sogar die Preise sind süß"
    ]
   },
-  "20775099|2026-11-28": {
-   "kl_nr": "20775099",
-   "title": "ARMANI",
-   "subtitle": "Herren-Retroshorts",
-   "price": "24.99",
-   "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20775099_P_1307038?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20775099_P_1307038?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 50.00",
-   "description": "> Aus Baumwolle und Elastan > Größen M - XXL",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20779324|2026-11-29": {
    "kl_nr": "20779324",
    "title": "LAPHROAIG",
@@ -12631,14 +12391,14 @@
     "Das Beste für besondere Momente"
    ]
   },
-  "20779864|2026-11-28": {
+  "20779864|2026-12-06": {
    "kl_nr": "20779864",
    "title": "BOSCH",
    "subtitle": "Kapselkaffeemaschine Tassimo Style »TAS112E«",
    "price": "29.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20779864_P_1307120?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12669,18 +12429,18 @@
     "Sogar die Preise sind süß"
    ]
   },
-  "20781591|2026-11-28": {
+  "20781591|2026-12-06": {
    "kl_nr": "20781591",
    "title": "SODASTREAM",
    "subtitle": "Wassersprudler »Crystal 3.0«",
    "price": "79.99",
    "unit": "je 5-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7290116748535_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7290116748535_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7290116748535_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7290116748535_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Mit 3 Glaskaraffen je ca. 0,8 l > Mit Quick-Connect-CO2-Zylinder für ca. 60 l",
    "sections": [
     "Nächste Woche"
@@ -12706,16 +12466,18 @@
     "Kaffee, Tee, Süßwaren, Knabberartikel"
    ]
   },
-  "20786665|2026-11-28": {
+  "20786665|2026-12-06": {
    "kl_nr": "20786665",
    "title": "KESPER",
    "subtitle": "Multi-Glasschneideplatten",
    "price": "7.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4000270375361_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4000270375361_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 19.99",
    "description": "> Aus gehärtetem ESG-Sicherheitsglas > Zum Abdecken von Kochfeldern und Arbeitsplatten > Mit 4 Füßen > Größe je ca. 50 x 29 cm",
    "sections": [
@@ -12774,7 +12536,7 @@
    "unit": "je 4-kg-Netz",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01526350a?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01526350a?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
@@ -12782,7 +12544,7 @@
    "base_price": "(1 kg = 1.25)",
    "description": "Sorte laut Auszeichnung, Kl. I",
    "sections": [
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20790335|2026-11-29": {
@@ -12793,7 +12555,7 @@
    "unit": "je 1,5-kg-Beutel",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/9010525217525_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/9010525217525_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
@@ -12801,7 +12563,7 @@
    "base_price": "(1 kg = 2.66)",
    "description": "Jutebeutel mit Tafeläpfeln, Erdnüssen, Walnüssen und Clementinen",
    "sections": [
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20793009|2026-11-29": {
@@ -13142,18 +12904,18 @@
     "Sogar die Preise sind süß"
    ]
   },
-  "20829686|2026-11-28": {
+  "20829686|2026-12-06": {
    "kl_nr": "20829686",
    "title": "BOSCH",
    "subtitle": "Kapselkaffeemaschine Tassimo Style »TAS117E«",
    "price": "29.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4242005472017_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4242005472017_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4242005472017_DE_V_9665-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4242005472017_DE_V_9665-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Auswahl von über 70 Getränkespezialitäten > One-Touch-Bedienung > Manuelle Getränkestärke-Anpassung > Sofort einsatzbereit nach dem Einschalten > Höhenverstellbares, entnehmbares Tassenpodest > Abnehmbarer Wassertank ca. 0,7 l > Automatisches Reinigungs-/Entkalkungsprogramm > 1.400 W",
    "sections": [
     "Nächste Woche"
@@ -13180,48 +12942,52 @@
     "Die besten Angebote für deine Familie"
    ]
   },
-  "20830762|2026-11-28": {
+  "20830762|2026-12-06": {
    "kl_nr": "20830762",
    "title": "ADIDAS",
    "subtitle": "Herren-T-Shirt",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367609053_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367609053_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367609053_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367609053_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Größen M - XXL",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20830767|2026-11-28": {
+  "20830767|2026-12-06": {
    "kl_nr": "20830767",
    "title": "ADIDAS",
    "subtitle": "Sweathoodie",
    "price": "24.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20830767_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20830767_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Polyester > Größen S - XXL",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20830772|2026-11-28": {
+  "20830772|2026-12-06": {
    "kl_nr": "20830772",
    "title": "ADIDAS",
    "subtitle": "Sweathose",
    "price": "24.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20830772_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20830772_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Polyester > Größen S - XXL",
    "sections": [
     "Nächste Woche"
@@ -13396,8 +13162,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20845298_23P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20845298_23P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20845298-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20845298-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "base_price": "(entspr. z. B. für eine 2-kg-Packg. 23.98)",
    "description": "vom Jungbullen, gekühlt",
    "department": "Fleisch, Geflügel, Wurst",
@@ -13405,18 +13171,18 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20845337|2026-11-28": {
+  "20845337|2026-12-06": {
    "kl_nr": "20845337",
    "title": "ADIDAS",
    "subtitle": "Beanie",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367618475_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367618475_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367618475_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367618475_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 25.00",
    "description": "> Aus Polyester > Einheitsgröße",
    "sections": [
@@ -13461,23 +13227,6 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20846393|2026-11-28": {
-   "kl_nr": "20846393",
-   "title": "CARRERA",
-   "subtitle": "RC-Fußball-Set »Bundesliga«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/9003150149194_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/9003150149194_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Spielfeld mit 22 Bandenelementen und 2 Toren > 2 Mini-RC-Fahrzeugen > Mit Ball und Controller > Für Kinder ab 6 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20846398|2026-11-28": {
    "kl_nr": "20846398",
    "title": "JAKKS",
@@ -13488,6 +13237,8 @@
    "shown_to": "2026-12-04",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/192995238732_DE_V_3174-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/192995238732_DE_V_3174-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 19.99",
    "description": "> Versch. Ausführungen > Größe ca. 35 cm > Für Kinder ab 3 Jahren",
    "sections": [
@@ -13513,107 +13264,6 @@
     "Elektro, Büro, Medien"
    ]
   },
-  "20847598|2026-11-28": {
-   "kl_nr": "20847598",
-   "title": "ARMANI",
-   "subtitle": "Herren-T-Shirts",
-   "price": "34.99",
-   "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "old_price": "UVP 60.00",
-   "description": "> Aus Baumwolle und Elastan > Größen M - XXL",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20848051|2026-11-28": {
-   "kl_nr": "20848051",
-   "title": "GRUNDIG",
-   "subtitle": "3-in-1-Ladekabel »36009«",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20848051_P_1609584?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20848051_P_1609584?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Ausziehbares Ladekabel (bis 1,2 m) > USB-A auf USB-C/Micro-USB/Lightning",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20848132|2026-11-28": {
-   "kl_nr": "20848132",
-   "title": "GRUNDIG",
-   "subtitle": "Daten- und Ladekabel USB-C auf Lightning",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20848132_P_1609585?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20848132_P_1609585?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Länge ca. 1 m",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20848134|2026-11-28": {
-   "kl_nr": "20848134",
-   "title": "GRUNDIG",
-   "subtitle": "Daten- und Ladekabel USB-A auf Lightning",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20848134_P_1609587?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20848134_P_1609587?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Länge ca. 1 m",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20848136|2026-11-28": {
-   "kl_nr": "20848136",
-   "title": "GRUNDIG",
-   "subtitle": "Daten- und Ladekabel USB-A auf USB-C",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8711252334196_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8711252334196_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Länge ca. 1 m",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20848138|2026-11-28": {
-   "kl_nr": "20848138",
-   "title": "GRUNDIG",
-   "subtitle": "Daten- und Ladekabel USB-C auf USB-C",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8711252334639_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8711252334639_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Länge ca. 1 m",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20850090|2026-11-29": {
    "kl_nr": "20850090",
    "title": "GRÄFKE",
@@ -13622,16 +13272,14 @@
    "unit": "je 100 g",
    "shown_from": "2026-11-29",
    "shown_to": "2026-12-05",
-   "sales_from": "2026-11-30",
+   "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4005855916106_DE_V_1308?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4005855916106_DE_V_1308?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.19",
    "description": "im Ring",
-   "department": "Fleisch, Geflügel, Wurst",
    "sections": [
-    "Fleisch, Geflügel, Wurst",
-    "Neues aus deinem Kaufland Neckarsulm"
+    "Ab Do.: Neues aus deinem Kaufland Neckarsulm"
    ]
   },
   "20853837|2026-11-29": {
@@ -13734,23 +13382,6 @@
     "Ab Mo.: Jetzt sparen mit Kaufland Card XTRA"
    ]
   },
-  "20865524|2026-11-28": {
-   "kl_nr": "20865524",
-   "title": "DENVER",
-   "subtitle": "Tragbarer Monitor »PMO-15604K«",
-   "price": "69.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20865524_internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20865524_internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Ideal als Erweiterung für Notebook/Smartphone > IPS-Panel mit 15,6 Zoll > Full-HD-Auflösung > Integrierte Lautsprecher > Anschlüsse: HDMI, 2 x USB-C, AUX, Kopfhörer > Magnetische Schutzhülle als Ständer nutzbar > Energieeffizienzklasse B (Spektrum A bis G) > Inkl. HDMI- und USB-C-Kabel",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20865667|2026-11-29": {
    "kl_nr": "20865667",
    "title": "K-CLASSIC",
@@ -13761,8 +13392,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4003655070301_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4003655070301_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20865667-P-4003655070318-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20865667-P-4003655070318-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "2.99",
    "base_price": "(1 kg = 6.83 - 7.97)",
    "description": "mit Preiselbeer- bzw. Tomaten-Paprika-Dip, gekühlt",
@@ -13836,8 +13467,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627486241_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627486241_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627486241_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627486241_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus verzinktem Stahl > Größe je ca. 40 x 40 mm",
    "sections": [
     "Alles für deine Werkstatt"
@@ -13874,8 +13505,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627486128_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627486128_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627486128_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627486128_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Größe je 4 x 45 mm > Inkl. Box aus recyceltem, RCS-zertifiziertem PP",
    "sections": [
     "Alles für deine Werkstatt"
@@ -13993,23 +13624,6 @@
     "Clevere Helfer für deinen gesunden Alltag"
    ]
   },
-  "20872644|2026-11-28": {
-   "kl_nr": "20872644",
-   "title": "VALE",
-   "subtitle": "Android-Tablet »V10E W-4128«",
-   "price": "84.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4262361724018_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4262361724018_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> IPS-Display 10,1 Zoll (ca. 25,6 cm) > Hauptkamera 5 MP, Frontkamera 2 MP > Speicher 128 GB (per microSD-Karte erweiterbar) > Arbeitsspeicher 4 GB > Betriebssystem Android 16 > Akku mit 5.000 mAh > Energieeffizienzklasse C (Spektrum A bis G) > Netzteil nicht im Lieferumfang enthalten",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20873178|2026-11-29": {
    "kl_nr": "20873178",
    "title": "K-CLASSIC",
@@ -14073,23 +13687,6 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "20875023|2026-11-28": {
-   "kl_nr": "20875023",
-   "title": "GIGASET",
-   "subtitle": "DECT-Telefon-Trio »A270A«",
-   "price": "54.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4250366850474_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4250366850474_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Beleuchtetes Grafikdisplay > Bis zu 80 Telefonbucheinträge > Freisprechfunktion > Anrufbeantworter bis 25 min > Gesprächszeit/Standby ca. 18/200 h > Strahlungsarm - ECO Dect",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20876220|2026-11-29": {
    "kl_nr": "20876220",
    "title": "K-PURLAND",
@@ -14109,73 +13706,18 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20884968|2026-11-28": {
-   "kl_nr": "20884968",
-   "title": "LEGO SPEED CHAMPIONS",
-   "subtitle": "»Bugatti Vision GT« Bau- und Spielset 77253",
-   "price": "19.99",
-   "unit": "je 284-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018068182_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018068182_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 27.99",
-   "card_price": "17.99",
-   "description": "> Bugatti-Sportwagen mit authentischen Details > Mit Rennfahrer-Spielfigur im Bugatti-Outfit > Für Kinder ab 9 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20884969|2026-11-28": {
-   "kl_nr": "20884969",
-   "title": "LEGO SPEED CHAMPIONS",
-   "subtitle": "»Ferrari SF90 XX Stradale« Bau- und Spielset 77254",
-   "price": "19.99",
-   "unit": "je 339-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018068205_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018068205_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 27.99",
-   "card_price": "17.99",
-   "description": "> Ferrari-Sportwagen mit authentischen Details > Mit Rennfahrer-Spielfigur im Ferrari-Outfit > Für Kinder ab 9 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20884972|2026-11-28": {
-   "kl_nr": "20884972",
-   "title": "LEGO SPEED CHAMPIONS",
-   "subtitle": "»McLaren W1« Bau- und Spielset 77257",
-   "unit": "je 287-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018068243_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018068243_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "card_price": "17.99",
-   "description": "> McLaren-Sportwagen mit authentischen Details > Mit Rennfahrer-Spielfigur im McLaren-Outfit > Für Kinder ab 9 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20885007|2026-11-28": {
+  "20885007|2026-12-06": {
    "kl_nr": "20885007",
    "title": "LEGO NINJAGO",
    "subtitle": "»Duell m. Jays Drachen-Mech« Spielset 71853",
    "price": "12.99",
    "unit": "je 107-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018055236_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018055236_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018055236_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018055236_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 19.99",
    "description": "> Bewegliche Figuren mit aufklappbarem Cockpit > Mit Mini-Figuren Ninja Jay und Mutationsmonster > Für Kinder ab 4 Jahren",
    "sections": [
@@ -14496,52 +14038,52 @@
     "Unsere Frische-Highlights"
    ]
   },
-  "20907503|2026-11-28": {
+  "20907503|2026-12-06": {
    "kl_nr": "20907503",
    "title": "ADIDAS",
    "subtitle": "Sneakersocken",
    "price": "7.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle, Polyester, Elastan und Polyamid > Größe 37/39 - 43/45",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20907506|2026-11-28": {
+  "20907506|2026-12-06": {
    "kl_nr": "20907506",
    "title": "ADIDAS",
    "subtitle": "Tennissocken",
    "price": "7.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657405_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657405_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657405_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657405_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle, Polyester, Elastan und Polyamid > Größe 37/39 - 43/45",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20907507|2026-11-28": {
+  "20907507|2026-12-06": {
    "kl_nr": "20907507",
    "title": "ADIDAS",
    "subtitle": "Herren-Boxershorts",
    "price": "19.99",
    "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657627_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657627_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367657627_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367657627_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Elastan > Größen M - XXL",
    "sections": [
     "Nächste Woche"
@@ -14670,7 +14212,8 @@
    "description": "> Aus recyceltem 18/8-Edelstahl > Doppelwandige Vakuumisolierung > Hält bis zu 7 h warm und 11 h kalt > FlowState™-3-Positionen-Schraubdeckel > Spülmaschinengeeignet > Fassungsvemögen ca. 1,18 l > Größe ca. Ø 10 x 31 cm > Passend für fast jeden Autogetränkehalter",
    "department": "Heim, Haus",
    "sections": [
-    "Heim, Haus"
+    "Heim, Haus",
+    "Exklusive Eröffnungsangebote"
    ]
   },
   "20914323|2026-11-29": {
@@ -14732,33 +14275,14 @@
     "Unsere große Frische-Auswahl"
    ]
   },
-  "20920006|2026-11-28": {
-   "kl_nr": "20920006",
-   "title": "LEGO SPEED CHAMPIONS",
-   "subtitle": "»Ford Mustang Hoonicorn V1« Bau- und Spielset 77262",
-   "price": "19.99",
-   "unit": "je 345-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018068410_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5702018068410_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 27.99",
-   "card_price": "17.99",
-   "description": "> Sportwagen mit authentischen Details > Mit Rennfahrer-Minifigur Ken Block > Für Kinder ab 9 Jahren",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20920029|2026-11-28": {
+  "20920029|2026-12-06": {
    "kl_nr": "20920029",
    "title": "LEGO NINJAGO",
    "subtitle": "»Zilvar auf Drache Grimtak« Bauset 71863",
    "price": "14.99",
    "unit": "je 232-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5702018055717_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15094,6 +14618,11 @@
    "base_price": "(pro Anwendung = 0.09 - 0.16)",
    "description": "versch. Sorten",
    "department": "Drogerie, Tiernahrung",
+   "pack": {
+    "count": 2,
+    "source": "leaflet",
+    "each": "5.50"
+   },
    "sections": [
     "Drogerie, Tiernahrung",
     "Ab Mo.: Unsere Knüller",
@@ -15274,8 +14803,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8410740919074_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.75",
    "base_price": "(1 kg = 13.90)",
    "description": "versch. Sorten",
@@ -15283,24 +14812,6 @@
    "sections": [
     "Kaffee, Tee, Süßwaren, Knabberartikel",
     "Das Beste für besondere Momente"
-   ]
-  },
-  "20937216|2026-11-28": {
-   "kl_nr": "20937216",
-   "title": "DENVER",
-   "subtitle": "Powerbank »PQC-20008«",
-   "price": "12.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751093050_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706751093050_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 24.95",
-   "description": "> Ideal zum Laden von Smartphones und Tablets > Akkukapazität 20.000 mAh > Unterstützt Schnellladung mit bis zu 22,5 W > Mit LED-Batterieanzeige > Eingänge: microUSB und USB-C > Ausgänge: USB-C und 2 x USB-A",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20937531|2026-11-29": {
@@ -15360,99 +14871,99 @@
     "Weihnachtszeit mit THE GRINCH"
    ]
   },
-  "20937649|2026-11-28": {
+  "20937649|2026-12-06": {
    "kl_nr": "20937649",
    "title": "",
    "subtitle": "Bettwäsche-Set »Lego Ninjago«",
    "price": "17.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5056197207222_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5056197207222_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5056197207222_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5056197207222_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Größe ca. 135 x 200/80 x 80 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20938268|2026-11-28": {
+  "20938268|2026-12-06": {
    "kl_nr": "20938268",
    "title": "",
    "subtitle": "Kinder-Sweathose »Frozen«",
    "price": "5.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141909_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141909_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141909_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141909_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Innenseite angeraut > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20938270|2026-11-28": {
+  "20938270|2026-12-06": {
    "kl_nr": "20938270",
    "title": "",
    "subtitle": "Kinder-Langarmshirt »Frozen«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141879_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141879_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141879_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141879_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20938271|2026-11-28": {
+  "20938271|2026-12-06": {
    "kl_nr": "20938271",
    "title": "",
    "subtitle": "Kinder-Pyjama »Frozen«",
    "price": "7.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141930_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141930_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141930_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141930_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20938272|2026-11-28": {
+  "20938272|2026-12-06": {
    "kl_nr": "20938272",
    "title": "",
    "subtitle": "Kinder-Slips »Frozen«",
    "price": "4.99",
    "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141992_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141992_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141992_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073141992_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Elastan > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20938273|2026-11-28": {
+  "20938273|2026-12-06": {
    "kl_nr": "20938273",
    "title": "",
    "subtitle": "Kinder-Unterhemden »Frozen«",
    "price": "4.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073141961_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15462,18 +14973,18 @@
     "Nächste Woche"
    ]
   },
-  "20938274|2026-11-28": {
+  "20938274|2026-12-06": {
    "kl_nr": "20938274",
    "title": "",
    "subtitle": "Kinder-Socken »Frozen«",
    "price": "2.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073142029_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073142029_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4040073142029_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4040073142029_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle, Polyester und Elastan > Größen 27/30 - 35/38",
    "sections": [
     "Nächste Woche"
@@ -15675,16 +15186,18 @@
     "Weihnachtszeit mit THE GRINCH"
    ]
   },
-  "20940908|2026-11-28": {
+  "20940908|2026-12-06": {
    "kl_nr": "20940908",
    "title": "",
    "subtitle": "Bettwäsche-Set »Frozen«",
    "price": "17.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4070396009723_DE_V_6404-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4070396009723_DE_V_6404-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle > Größe ca. 135 x 200/80 x 80 cm",
    "sections": [
     "Nächste Woche"
@@ -15711,94 +15224,86 @@
     "Unsere Weihnachtsspielwaren"
    ]
   },
-  "20942454|2026-11-28": {
-   "kl_nr": "20942454",
-   "title": "OSRAM",
-   "subtitle": "»SMART+ Macaron« BT-Lautsprecher mit Licht",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "old_price": "UVP 24.95",
-   "description": "> Musikstreaming über Apps wie Spotify > Mit bewegungsbasierter RGB-Beleuchtung > Musik steuern durch Drehen, Umdrehen, Klopfen > Farbe, Effekte und Musik per App steuerbar > Alarmmodus: Wecker mit Licht und Sound > Vorinstallierte Klänge wie White Noise > 2 Geräte koppelbar für Stereo-Sound > Mit Handgelenkschlaufe und Schlüsselring-Öse > USB-C-Ladeanschluss > Versch. Farben > Größe ca. Ø 66 x 40 mm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20942748|2026-11-28": {
+  "20942748|2026-12-06": {
    "kl_nr": "20942748",
    "title": "",
    "subtitle": "Kinder-Socken »Lego Ninjago«",
    "price": "2.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588502_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588502_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588502_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588502_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle, Polyester und Elastan > Größen 27/30 - 35/38",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20942762|2026-11-28": {
+  "20942762|2026-12-06": {
    "kl_nr": "20942762",
    "title": "",
    "subtitle": "Kinder-Sweatpullover »Lego Ninjago«",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588250_DE_V_9142-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588250_DE_V_9142-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Polyester > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20942763|2026-11-28": {
+  "20942763|2026-12-06": {
    "kl_nr": "20942763",
    "title": "",
    "subtitle": "Kinder-Pyjama »Lego Ninjago«",
    "price": "7.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588328_DE_V_4440-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588328_DE_V_4440-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle und Polyester > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20942764|2026-11-28": {
+  "20942764|2026-12-06": {
    "kl_nr": "20942764",
    "title": "",
    "subtitle": "Kinder-Retroboxer »Lego Ninjago«",
    "price": "4.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588366_DE_V_5093-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588366_DE_V_5093-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle (teilweise Polyester) und Elastan > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20942765|2026-11-28": {
+  "20942765|2026-12-06": {
    "kl_nr": "20942765",
    "title": "",
    "subtitle": "Kinder-Unterhemden »Lego Ninjago«",
    "price": "4.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706323588465_DE_V_6390-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706323588465_DE_V_6390-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Baumwolle (teilweise Polyester) und Elastan > Größen 110/116 - 134/140",
    "sections": [
     "Nächste Woche"
@@ -15953,54 +15458,54 @@
     "Winterliche Wohlfühlmomente für dein Zuhause"
    ]
   },
-  "20950440|2026-11-28": {
+  "20950440|2026-12-06": {
    "kl_nr": "20950440",
    "title": "ADIDAS",
    "subtitle": "Rucksack",
    "price": "19.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367678028_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367678028_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20950440-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20950440-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 40.00",
    "description": "> Aus Polyester > Größe ca. B 31 x H 50 x T 18 cm (ca. 28 l)",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20950444|2026-11-28": {
+  "20950444|2026-12-06": {
    "kl_nr": "20950444",
    "title": "ADIDAS",
    "subtitle": "Herren-Winterjacke",
    "price": "44.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367678103_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367678103_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367678103_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367678103_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 85.00",
    "description": "> Aus Polyester > Größen M - XXL",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20950446|2026-11-28": {
+  "20950446|2026-12-06": {
    "kl_nr": "20950446",
    "title": "ADIDAS",
    "subtitle": "Handschuhe",
    "price": "12.99",
    "unit": "je Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367678141_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367678141_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367678141_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367678141_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 20.00",
    "description": "> Aus Polyacryl, Polyester und Elastan > Größen S - L",
    "sections": [
@@ -16048,96 +15553,6 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "20955089|2026-11-28": {
-   "kl_nr": "20955089",
-   "title": "CALVIN KLEIN",
-   "subtitle": "Herren-Retroshorts",
-   "price": "24.99",
-   "unit": "je 3-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367679452_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367679452_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 44.99",
-   "description": "> Aus Baumwolle und Elastan > Größen M - XXL",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20955093|2026-11-28": {
-   "kl_nr": "20955093",
-   "title": "TOMMY HILFIGER",
-   "subtitle": "Damen-Geldbörse",
-   "price": "39.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367679711_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367679711_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 69.90",
-   "description": "> Aus PU-Material > Mit umlaufendem Reißverschluss",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20955094|2026-11-28": {
-   "kl_nr": "20955094",
-   "title": "CALVIN KLEIN",
-   "subtitle": "Herren-Ledergürtel",
-   "price": "34.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367679735_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367679735_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 59.90",
-   "description": "> Größe 95 - 115 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20955096|2026-11-28": {
-   "kl_nr": "20955096",
-   "title": "CALVIN KLEIN",
-   "subtitle": "Damen-Ledergürtel",
-   "price": "34.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367679773_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367679773_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 59.90",
-   "description": "> Größe 80 - 100 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20955097|2026-11-28": {
-   "kl_nr": "20955097",
-   "title": "CALVIN KLEIN",
-   "subtitle": "Damen-Geldbörse",
-   "price": "39.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367679797_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367679797_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 69.90",
-   "description": "> Aus PU-Material > Mit umlaufendem Reißverschluss",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20955222|2026-11-29": {
    "kl_nr": "20955222",
    "title": "TOMMY HILFIGER",
@@ -16157,46 +15572,52 @@
     "Ab Mo.: Jetzt sparen mit Kaufland Card XTRA"
    ]
   },
-  "20956713|2026-11-28": {
+  "20956713|2026-12-06": {
    "kl_nr": "20956713",
    "title": "ELO",
    "subtitle": "Bratpfanne Ø 20 cm",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus geschmiedetem Aluminium > Mit Antihaftversiegelung ELODUR® Select > Langer, handlicher Edelstahl-Hohlgriff > Für alle Herdarten und Backofen (bis 240 °C) > Spülmaschinengeeignet > Griff in Silber, Mattgold oder Kupfer > Größe ca. Ø 20 x 4,3 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20956724|2026-11-28": {
+  "20956724|2026-12-06": {
    "kl_nr": "20956724",
    "title": "ELO",
    "subtitle": "Bratpfanne Ø 24 cm",
    "price": "12.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus geschmiedetem Aluminium > Mit Antihaftversiegelung ELODUR® Select > Langer, handlicher Edelstahl-Hohlgriff > Für alle Herdarten und Backofen (bis 240 °C) > Spülmaschinengeeignet > Griff in Silber, Mattgold oder Kupfer > Größe ca. Ø 24 x 4,5 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20956727|2026-11-28": {
+  "20956727|2026-12-06": {
    "kl_nr": "20956727",
    "title": "ELO",
    "subtitle": "Bratpfanne Ø 28 cm",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet-2?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20956727_Internet-2?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus geschmiedetem Aluminium > Mit Antihaftversiegelung ELODUR® Select > Langer, handlicher Edelstahl-Hohlgriff > Für alle Herdarten und Backofen (bis 240 °C) > Spülmaschinengeeignet > Griff in Silber, Mattgold oder Kupfer > Größe ca. Ø 28 x 5,3 cm",
    "sections": [
     "Nächste Woche"
@@ -16261,33 +15682,19 @@
     "Weihnachtszeit mit THE GRINCH"
    ]
   },
-  "20960336|2026-11-28": {
+  "20960336|2026-12-06": {
    "kl_nr": "20960336",
    "title": "BRAUN",
    "subtitle": "Heißluftfritteuse »MultiFry 5« (HF 5034l BK)",
    "price": "69.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8021098004611_DE_V_6576-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8021098004611_DE_V_6576-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> RealAir-Technologie für gleichmäßiges Garen > Korb mit Antihaft-Keramikoberfläche (ohne PFAS) > Fassungsvermögen ca. 6 l > 8 automatische Programme > Temperaturbereich von 80 bis 200 °C > Timer bis zu 60 min > Mit intuitiver LED-Touch-Steuerung > Korb spülmaschinengeeignet > Größe B/T 27 x H 32 cm > 1.700 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20961012|2026-11-28": {
-   "kl_nr": "20961012",
-   "title": "HISENSE",
-   "subtitle": "QLED-TV »55Q7S«",
-   "price": "333.00",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "old_price": "UVP 799.00",
-   "description": "> Bildschirm ca. 139 cm (55 Zoll) > UHD-Auflösung 3.840 x 2.160 px > AI 4K Upscaler und AI Smooth Motion > Quantum Dot Color für höchste Farbbrillanz > VIDAA Betriebssystem mit Sprachassistenten > Game Mode Plus (mit ALLM) > Triple-Tuner DVB-T2/-C/-S2 > LAN, WLAN, Bluetooth, AirPlay > 3 x HDMI 2.1, 2 x USB, CI+ > VESA-Standard 200 x 400 mm > Energieeffizienzklasse E (Spektrum A bis G)",
    "sections": [
     "Nächste Woche"
    ]
@@ -16468,22 +15875,24 @@
     "Winterliche Wohlfühlmomente für dein Zuhause"
    ]
   },
-  "20963337|2026-11-28": {
-   "kl_nr": "20963337",
-   "title": "RAVENSBURGER",
-   "subtitle": "Kugelbahn »GraviTrax micro«",
-   "price": "12.99",
+  "20962076|2026-11-29": {
+   "kl_nr": "20962076",
+   "title": "COOCAA",
+   "subtitle": "QLED-Smart-TV 32 Zoll »32CRQH40Z«",
+   "price": "99.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4005555200222_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4005555200222_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 19.99",
-   "description": "> Kompaktes Format für unterwegs > Innovatives System mit Klemmbausteinen > Für stabile, mehrdimensionale Konstruktionen > Elemente intuitiv in 6 Richtungen verbindbar > Für kreative Strecken mit Brücken u. v. m. > Alle GraviTrax-micro-Sets sind kombinierbar > Versch. Ausführungen > Für Kinder ab 8 Jahren",
+   "shown_from": "2026-11-29",
+   "shown_to": "2026-12-05",
+   "sales_from": "2026-11-30",
+   "sales_to": "2026-12-05",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4057313026971_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4057313026971_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "old_price": "UVP 199.00",
+   "description": "> Frameless Design > Bildschirm ca. 80 cm (32 Zoll) > QLED-Panel: intensivere Farben, mehr Helligkeit > HD-Auflösung 1.366 x 768 px > Betriebssystem RokuTV mit Smarthome-Integration > 3 x HDMI, 2 x USB, AUX, CI+, LAN, WiFi > Optisches S/PDIF, DVB-T2/-C/-S2, Apple AirPlay > VESA-Standard 200 x 100 mm > Energieeffizienzklasse E (Spektrum A bis G)",
+   "department": "Elektro, Büro, Medien",
    "sections": [
-    "Nächste Woche"
+    "Elektro, Büro, Medien",
+    "Exklusive Eröffnungsangebote"
    ]
   },
   "20964478|2026-11-29": {
@@ -16526,22 +15935,6 @@
     "Elektro, Büro, Medien",
     "Bekleidung, Auto, Freizeit, Spiel",
     "Unsere Weihnachtsspielwaren"
-   ]
-  },
-  "20964918|2026-11-28": {
-   "kl_nr": "20964918",
-   "title": "SQUISHMALLOWS",
-   "subtitle": "Plüschtier »Weihnachten«",
-   "price": "5.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "old_price": "UVP 9.99",
-   "description": "> Triff deinen neuen Weihnachts-Squish-Bestie! > Jeder mit einzigartigem Namen und Persönlichkeit > Der perfekte Kuschelbegleiter > Versch. Ausführungen > Größe ca. 19 cm",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20964919|2026-11-29": {
@@ -16632,46 +16025,12 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628204998_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628204998_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628204998_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628204998_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "base_price": "(1 l = 12.88)",
    "description": "> Ideal für den Sanitärbereich (Duschkabinen etc.) > Für Anschluss-, Dehnungs- und Eckfugen > Mit Langzeit-Schimmelschutz > Dauerhaft wasserdicht und elastisch > UV- und witterungsbeständig > Lösemittelfrei, sauer vernetzend > Für innen und außen",
    "sections": [
     "Alles für deine Werkstatt"
-   ]
-  },
-  "20965786|2026-11-28": {
-   "kl_nr": "20965786",
-   "title": "TRONIC®",
-   "subtitle": "Akkus AAA",
-   "price": "6.99",
-   "unit": "je 8-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628146779_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628146779_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Mignon-NiMH-Akkus 1,2 V/1.000 mAh > Vorgeladen - sofort einsatzbereit",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20965787|2026-11-28": {
-   "kl_nr": "20965787",
-   "title": "TRONIC®",
-   "subtitle": "Akkus AA",
-   "price": "6.99",
-   "unit": "je 8-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628146762_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628146762_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Mignon-NiMH-Akkus 1,2 V/2.500 mAh > Vorgeladen - sofort einsatzbereit",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20965940|2026-11-29": {
@@ -16693,51 +16052,6 @@
     "Süßes zum Nikolaus"
    ]
   },
-  "20966531|2026-11-28": {
-   "kl_nr": "20966531",
-   "title": "FONTASTIC",
-   "subtitle": "Ladegerät 20 W",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> USB-C > Schnelladefunktion (Power Delivery) > Ausgangsleistung max. 20 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20966550|2026-11-28": {
-   "kl_nr": "20966550",
-   "title": "FONTASTIC",
-   "subtitle": "Ladegerät 35 W",
-   "price": "5.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> USB-A und USB-C > Schnelladefunktion (Power Delivery) > Gleichzeitiges Laden möglich > Ausgangsleistung max. 35 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20966553|2026-11-28": {
-   "kl_nr": "20966553",
-   "title": "FONTASTIC",
-   "subtitle": "Ladegerät 65 W",
-   "price": "7.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> USB-A und USB-C > Schnelladefunktion (Power Delivery) > Gleichzeitiges Laden möglich > Ausgangsleistung max. 65 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20966588|2026-11-29": {
    "kl_nr": "20966588",
    "title": "TONIES",
@@ -16755,37 +16069,6 @@
    "department": "Elektro, Büro, Medien",
    "sections": [
     "Elektro, Büro, Medien"
-   ]
-  },
-  "20966909|2026-11-28": {
-   "kl_nr": "20966909",
-   "title": "FONTASTIC",
-   "subtitle": "Smart-Armband »VELIC«",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "old_price": "UVP 39.99",
-   "description": "> Minimal-LED-Display mit Touch-Taste > Misst Schritte > Sensor für Herzfrequenz und Sauerstoffsättigung > Tracking von Schlaf oder Sportarten > Gesamtübersicht über kostenlose App > Kompatibel mit Android und iOS > Betriebsdauer bis zu 5 Tage > Metall-Armband",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20967073|2026-11-28": {
-   "kl_nr": "20967073",
-   "title": "CARRERA",
-   "subtitle": "LED-Beauty-Maske »34144«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> Für kosmetische Hautpflege > Flexible, ideale Passform > Clear-Skin-, Balance-, Glow- und Hydra-Modus > 4 Kombis (Clear Care, Calming, Youth und Beauty) > Timerfunktion 5/10/15 min > Akkulaufzeit bis zu 3 h > Inkl. Bediencontroller und Augenschutzeinsätze",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20967411|2026-11-29": {
@@ -16979,16 +16262,18 @@
     "Süßes zum Nikolaus"
    ]
   },
-  "20968845|2026-11-28": {
+  "20968845|2026-12-06": {
    "kl_nr": "20968845",
    "title": "",
    "subtitle": "Geflügelbräter",
    "price": "14.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20968845-P_V_3971?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20968845-P_V_3971?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus Borosilikatglas > Mit Deckel > Spülmaschinengeeignet > Fassungsvermögen ca. 8 l > Größe ca. B 36 x H 16 x T 27 cm",
    "sections": [
     "Nächste Woche"
@@ -17011,40 +16296,6 @@
    "department": "Molkereiprodukte, Fette",
    "sections": [
     "Molkereiprodukte, Fette"
-   ]
-  },
-  "20971883|2026-11-28": {
-   "kl_nr": "20971883",
-   "title": "LUPILU®",
-   "subtitle": "Puppenwiege",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627984686_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627984686_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Holz > Fördert spielerisch die Kreativität und Fantasie > Detailreich bedruckt, mit Wippfunktion > Herzförmige Ausfräsung > Größe ca. B 49 x H/T 35 cm > Für Kinder ab 3 Jahren > Inkl. Bettdecke und Kissen",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20971975|2026-11-28": {
-   "kl_nr": "20971975",
-   "title": "LUPILU®",
-   "subtitle": "Puppenwagen",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627984693_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627984693_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Holz > Fördert spielerisch die Kreativität und Fantasie > Detailreich bedruckt, mit Schiebegriff > Gummierte Laufräder > Größe ca. B 26 x H 40 x T 43 cm > Für Kinder ab 18 Monaten > Inkl. Decke > 3 Jahre Garantie",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20972111|2026-11-29": {
@@ -17200,23 +16451,6 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "20974059|2026-11-28": {
-   "kl_nr": "20974059",
-   "title": "MEDIARANGE",
-   "subtitle": "2-in-1-USB-Stick »MR937«",
-   "price": "6.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20974059-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20974059-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aluminiumgehäuse > Kapazität 64 GB > USB-A und USB-C > USB 3.2Gen1",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20974110|2026-11-29": {
    "kl_nr": "20974110",
    "title": "Hirschbraten/-gulasch",
@@ -17263,8 +16497,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-12-03",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20977372-P-4260000730123?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20977372-P-4260000730123?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260000730123_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260000730123_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "base_price": "(1 kg = 19.96)",
    "description": "mit weißer Haut, aufgetaut, gekühlt",
    "sections": [
@@ -17292,22 +16526,6 @@
     "Bekleidung, Auto, Freizeit, Spiel",
     "Unsere Weihnachtsspielwaren",
     "Ab Mo.: Jetzt sparen mit Kaufland Card XTRA"
-   ]
-  },
-  "20977758|2026-11-28": {
-   "kl_nr": "20977758",
-   "title": "CRELANDO®",
-   "subtitle": "Premium-Malkoffer",
-   "price": "39.99",
-   "unit": "je 174-teilig",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "card_price": "29.99",
-   "description": "> 36 leuchtstarke Aquarell-, Acryl- und Ölfarben > 130 hochwertige Bunt-, Filz- und Ölpastellstifte > je 2 Flach- und Rundpinsel, > 2 Bleistifte, Spitzer und Radierer > Koffer ca. B 45 x H 11 x T 32 cm",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20979642|2026-11-29": {
@@ -17353,18 +16571,18 @@
     "Exklusive Eröffnungsangebote"
    ]
   },
-  "20980080|2026-11-28": {
+  "20980080|2026-12-06": {
    "kl_nr": "20980080",
    "title": "SILVERCREST®",
    "subtitle": "Raclette-Grill »SRGS 1400«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627982071_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627982071_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627982071_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627982071_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Mit heißem Stein und doppelseitiger Grillplatte > Naturstein-Platte mit Saftauffangrinne > Wendegrillplatte antihaftbeschichtet > Temperatur einstellbar > Heizelement und Hitzereflektor aus Edelstahl > Anti-Rutsch-Füße > Mit je 8 Pfännchen und Spateln > Platte, Spatel, Pfännchen spülmaschinengeeignet > Leistungsaufnahme 1.400 W > 3 Jahre Garantie",
    "sections": [
     "Nächste Woche"
@@ -17380,8 +16598,8 @@
    "shown_to": "2026-12-05",
    "sales_from": "2026-11-30",
    "sales_to": "2026-12-05",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017100334757_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017100334757_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017100334757_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017100334757_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.49",
    "base_price": "(1 kg = 6.42 - 8.33)",
    "description": "Kaffee-Gebäck oder Schoko-Ringe",
@@ -17389,23 +16607,6 @@
    "sections": [
     "Kaffee, Tee, Süßwaren, Knabberartikel",
     "Sogar die Preise sind süß"
-   ]
-  },
-  "20980656|2026-11-28": {
-   "kl_nr": "20980656",
-   "title": "ESMARA®",
-   "subtitle": "Damen-Hausschuhe",
-   "price": "3.99",
-   "unit": "je Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628150615_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628150615_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Textilmaterial > Mit gepolsterter Decksohle > TPR-Laufsohle > Größen 36/37 - 40/41",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20981048|2026-11-29": {
@@ -17428,16 +16629,18 @@
     "Neues aus deinem Kaufland Neckarsulm"
    ]
   },
-  "20981484|2026-11-28": {
+  "20981484|2026-12-06": {
    "kl_nr": "20981484",
    "title": "HAMA",
    "subtitle": "Smartwatch »6010«",
    "price": "24.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20981484_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20981484_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 79.00",
    "description": "> Sensor für Herzfrequenz und Blutsauerstoffgehalt > Schrittzähler, Schlafanalyse und Zyklusprotokoll > Tracking von über 100 versch. Sportarten > Mit Silikonarmband > Versch. Farben > Akkulaufzeit bis zu 7 Tage > Anzeige von Smartphonebenachrichtigungen > Telefonieren über Bluetooth > Mit GPS-Funktion > Staub- und wasserdicht (IP68) > Kompatibel mit iOS und Android",
    "sections": [
@@ -17463,23 +16666,6 @@
     "Elektro, Büro, Medien",
     "Bekleidung, Auto, Freizeit, Spiel",
     "Unsere Weihnachtsspielwaren"
-   ]
-  },
-  "20982783|2026-11-28": {
-   "kl_nr": "20982783",
-   "title": "ESMARA MEN®",
-   "subtitle": "Herren-Hausschuhe",
-   "price": "3.99",
-   "unit": "je Paar",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628147820_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628147820_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Textilmaterial > Mit gepolsterter Decksohle > TPR-Laufsohle > Größen 40/41 - 44/45",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20982795|2026-11-29": {
@@ -17537,20 +16723,6 @@
     "Das Beste für besondere Momente"
    ]
   },
-  "20984850|2026-11-28": {
-   "kl_nr": "20984850",
-   "title": "CRIVIT®",
-   "subtitle": "Elektronische Dartscheibe",
-   "price": "19.99",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "description": "> Für bis zu 16 Spieler im Teammodus > 27 Spiele mit über 500 Varianten > 4 LED-Displays > Bedienfeld mit integrierter Spieleübersicht > Cyber-Match-Funktion mit 5 Leistungsstufen > Automatische Punktewertung und weitere Extras > Soundeffekte über integrierten Lautsprecher > Abschaltautomatik bei Nichtnutzung > Catchring für Fehlwürfe > Integrierte Halterung für 12 Darts > Zur Wandmontage oder mit Standfüßen > Größe ca. 42 x 52 cm > Inkl. 12 Pfeile, 100 Spitzen und Abwurflinie > 3 Jahre Garantie",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20985357|2026-11-29": {
    "kl_nr": "20985357",
    "title": "LINDT",
@@ -17569,23 +16741,6 @@
    "department": "Kaffee, Tee, Süßwaren, Knabberartikel",
    "sections": [
     "Kaffee, Tee, Süßwaren, Knabberartikel"
-   ]
-  },
-  "20985520|2026-11-28": {
-   "kl_nr": "20985520",
-   "title": "MEDIARANGE",
-   "subtitle": "USB-Stick »MR917«",
-   "price": "6.99",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20985520-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20985520-P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aluminiumgehäuse mit Schiebemechanismus > Kapazität 64 GB > USB 3.2Gen1",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20986275|2026-11-29": {
@@ -17608,38 +16763,20 @@
     "Getränke, Spirituosen"
    ]
   },
-  "20986509|2026-11-28": {
+  "20986509|2026-12-06": {
    "kl_nr": "20986509",
    "title": "SODASTREAM",
    "subtitle": "Glaskaraffen »Crystal« 950 ml",
    "price": "17.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7290119793976_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 27.99",
    "description": "> Für Wassersprudler »Crystal« > Fassungsvermögen je ca. 0,95 l > Spülmaschinenfest",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20987762|2026-11-28": {
-   "kl_nr": "20987762",
-   "title": "VALE",
-   "subtitle": "Notebook 15,6 Zoll »V15D-6500Y-8512D«",
-   "price": "299.00",
-   "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
-   "sales_from": "2026-12-07",
-   "sales_to": "2026-12-12",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4262361725947_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4262361725947_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 479.00",
-   "description": "> Full-HD-IPS-Display ca. 39 cm (15,6 Zoll) > Prozessor Intel® Pentium® Gold 6500Y > Takt bis zu 3,40 GHz (Dual Core) > Intel UHD Graphics 615 > SSD-Festplatte 512 GB > Arbeitsspeicher 8 GB > Betriebssystem Windows 11 Home > Webcam 1,9 MP > HDMI, 3 x USB-A, 1x USB-C 3.1, microSD-Slot, AUX > Akkukapazität 5.000 mAh > Gewicht ca. 1,6 kg > Netzteil nicht im Lieferumfang enthalten",
    "sections": [
     "Nächste Woche"
    ]
@@ -17810,48 +16947,54 @@
     "Finde deinen Weihnachtsbaum"
    ]
   },
-  "21001007|2026-11-28": {
+  "21001007|2026-12-06": {
    "kl_nr": "21001007",
    "title": "AIR UP",
    "subtitle": "Trinkflasche »Click« 800 ml",
    "price": "34.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4262554362133_DE_V_9999-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4262554362133_DE_V_9999-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "card_price": "27.99",
    "description": "> Innovatives Trinksystem mit Duft-Pods > Patentierte Scentaste™-Technologie > Kombiniert reines Wasser mit Lieblingsgeschmack > Duft wird im Gehirn als Geschmack wahrgenommen > Ergibt Trinkgenuss ohne Zucker, Kalorien etc. > Korpus aus bruchsicherem Tritan > Mundstück aus lebensmittelechtem Silikon > Deckel aus robustem ABS-Kunststoff > Klick-&-Trink-Mechanismus »EasyOpen« > Auslaufsicher und schultaschentauglich > Versch. Farben > Fassungsvermögen ca. 800 ml > Größe ca. 28 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "21001008|2026-11-28": {
+  "21001008|2026-12-06": {
    "kl_nr": "21001008",
    "title": "AIR UP",
    "subtitle": "Trinkflasche »Twist Pro« 600 ml",
    "price": "34.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/21001008_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/21001008_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "card_price": "27.99",
    "description": "> Innovatives Trinksystem mit Duft-Pods > Patentierte Scentaste™-Technologie > Kombiniert reines Wasser mit Lieblingsgeschmack > Duft wird im Gehirn als Geschmack wahrgenommen > Ergibt Trinkgenuss ohne Zucker, Kalorien etc. > Korpus aus bruchsicherem Tritan > Mundstück aus lebensmittelechtem Silikon > Deckel aus robustem ABS-Kunststoff > Klick-&-Trink-Mechanismus »EasyOpen« > Auslaufsicher und schultaschentauglich > Spülmaschinengeeignet > Versch. Farben > Fassungsvermögen ca. 600 ml > Größe ca. 26 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "21001010|2026-11-28": {
+  "21001010|2026-12-06": {
    "kl_nr": "21001010",
    "title": "AIR UP",
    "subtitle": "Trinkflasche »Click«",
    "price": "29.99",
    "unit": "je",
-   "shown_from": "2026-11-28",
-   "shown_to": "2026-12-04",
+   "shown_from": "2026-12-06",
+   "shown_to": "2026-12-12",
    "sales_from": "2026-12-07",
    "sales_to": "2026-12-12",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/21001010_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/21001010_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "card_price": "23.99",
    "description": "> Innovatives Trinksystem mit Duft-Pods > Patentierte Scentaste™-Technologie > Kombiniert reines Wasser mit Lieblingsgeschmack > Duft wird im Gehirn als Geschmack wahrgenommen > Ergibt Trinkgenuss ohne Zucker, Kalorien etc. > Korpus aus bruchsicherem Tritan > Mundstück aus lebensmittelechtem Silikon > Deckel aus robustem ABS-Kunststoff > Klick-&-Trink-Mechanismus »EasyOpen« > Auslaufsicher und schultaschentauglich > Versch. Farben > Fassungsvermögen ca. 600 ml > Größe ca. 25 cm",
    "sections": [
