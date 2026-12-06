@@ -3551,8 +3551,8 @@ button.segment:disabled {
   height: 16px;
 }
 
-/* No room for the words on a tile: the icon and the title say it, the words stay for readers. */
-.zoffer__cardlabel {
+/* No room for "nur" on a tile: the title says it, the word stays for screen readers. */
+.zoffer__cardonly {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -3561,7 +3561,7 @@ button.segment:disabled {
   white-space: nowrap;
 }
 
-.zitem__cardlabel {
+.zitem__cardonly {
   font-size: 0.75rem;
   font-weight: 500;
 }

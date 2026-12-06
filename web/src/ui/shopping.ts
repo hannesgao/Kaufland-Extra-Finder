@@ -133,12 +133,9 @@ function prices(offer: Offer, className: string, withDiscount = true): HTMLDivEl
           title: price === undefined ? "Preis nur mit Kaufland Card" : "Preis mit Kaufland Card",
         },
         icon("credit_card"),
-        h(
-          "span",
-          { class: `${className}__cardlabel` },
-          price === undefined ? "nur mit Kaufland Card" : "mit Kaufland Card",
-        ),
-        " ",
+        // The icon and the title say whose price it is; the words stay for screen readers.
+        price === undefined && h("span", { class: `${className}__cardonly` }, "nur"),
+        h("span", { class: "visually-hidden" }, " mit Kaufland Card "),
         formatPrice(cardPrice),
       ),
     discount !== null &&
