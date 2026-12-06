@@ -169,3 +169,12 @@ def test_pdf_too_large(monkeypatch: pytest.MonkeyPatch) -> None:
     Stub(monkeypatch, _response(200, "%PDF-1.4"))
     with pytest.raises(FetchError, match="larger than 4 bytes"):
         _fetcher().pdf("https://assets.leaflets.schwarz/x.pdf")
+
+
+def test_pdf_limit_can_be_raised(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr("kef_scraper.fetch.MAX_PDF_BYTES", 4)
+    Stub(monkeypatch, _response(200, "%PDF-1.4"), _response(200, "%PDF-1.4"))
+    url = "https://assets.leaflets.schwarz/x.pdf"
+    assert _fetcher().pdf(url, max_bytes=8) == b"%PDF-1.4"
+    with pytest.raises(FetchError, match="larger than 7 bytes"):
+        _fetcher().pdf(url, max_bytes=7)

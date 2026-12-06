@@ -123,6 +123,7 @@ class FakeFetcher:
         self._offer_default = offer_default
         self.requested: list[str] = []
         self.pdf_requests: list[str] = []
+        self.pdf_limits: dict[str, int | None] = {}
         self.offer_requests: list[str] = []
 
     def preflight(self) -> None:
@@ -154,8 +155,9 @@ class FakeFetcher:
             raise page
         return page
 
-    def pdf(self, url: str) -> bytes:
+    def pdf(self, url: str, *, max_bytes: int | None = None) -> bytes:
         self.pdf_requests.append(url)
+        self.pdf_limits[url] = max_bytes
         pdf = self._pdfs.get(url)
         if pdf is None:
             raise FetchError(f"no PDF fixture for {url}")

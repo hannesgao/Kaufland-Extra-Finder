@@ -263,12 +263,13 @@ them are the same in most stores, so they are stored once:
 **Multi-buy offers.** The price of an offer like "12 for 8.00" is the total. Kaufland's offer data
 names the quantity in a message (`multi_buy`) that is often missing: for the offers that start on
 Thursday until that Thursday, in some weeks for all of them. The weekly leaflet prints it as a
-line like "12 x je 1-l-Packg. (1 l = 0.67)", with the offer's `unit` and `base_price`. With
-`--offers`, the scraper therefore downloads the weekly leaflet most stores share (about 20 MB;
-one per leaflet week, four PDFs per run at most) and writes `pack` for every offer it identifies
-that way or from Kaufland's message (`multibuy.py`). Kaufland's message wins; a different
-quantity in the leaflet is reported. The price per piece is rounded up to the cent, as Kaufland
-does.
+line like "12 x je 1-l-Packg. (1 l = 0.67)", with the offer's `unit` and `base_price`; for an
+offer without a base price the line has only the unit ("3 x je Stück") and counts for offers of
+a multi-buy category only. With `--offers`, the scraper therefore downloads the weekly leaflet
+most stores share (about 20 MB, before Christmas up to 100 MB; one per leaflet week, four PDFs
+per run at most) and writes `pack` for every offer it identifies that way or from Kaufland's
+message (`multibuy.py`). Kaufland's message wins; a different quantity in the leaflet is
+reported. The price per piece is rounded up to the cent, as Kaufland does.
 
 ```jsonc
 // offers/catalog.json

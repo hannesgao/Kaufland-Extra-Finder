@@ -24,6 +24,8 @@ USER_AGENT = (
 )
 MAX_WORKERS = 4
 MAX_PDF_BYTES = 50_000_000  # Extra PDFs are ~6 MB
+# Weekly leaflets are ~20 MB, before Christmas far more (06.12.2026: 99 MB).
+MAX_WEEKLY_PDF_BYTES = 250_000_000
 PDF_TIMEOUT_S = 120.0
 PDF_BACKOFF_S = 10.0  # the PDF CDN needs longer to recover from a 503 than the store pages
 _RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
@@ -45,7 +47,7 @@ class Fetcher(Protocol):
 
     def offers_page(self, store_id: str) -> str: ...
 
-    def pdf(self, url: str) -> bytes: ...
+    def pdf(self, url: str, *, max_bytes: int | None = None) -> bytes: ...
 
 
 class HttpFetcher:
@@ -110,10 +112,12 @@ class HttpFetcher:
         resp = self._get(f"{self.base_url}{OFFERS_PATH}", cookies={"x-aem-variant": store_id})
         return resp.text
 
-    def pdf(self, url: str) -> bytes:
+    def pdf(self, url: str, *, max_bytes: int | None = None) -> bytes:
+        """Download a PDF of at most `max_bytes` (default: `MAX_PDF_BYTES`)."""
+        limit = MAX_PDF_BYTES if max_bytes is None else max_bytes
         resp = self._get(url, timeout=PDF_TIMEOUT_S, backoff=PDF_BACKOFF_S)
-        if len(resp.content) > MAX_PDF_BYTES:
-            raise FetchError(f"{url}: PDF larger than {MAX_PDF_BYTES} bytes")
+        if len(resp.content) > limit:
+            raise FetchError(f"{url}: PDF larger than {limit} bytes")
         return resp.content
 
     def _get(
