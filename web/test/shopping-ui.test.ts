@@ -1,7 +1,11 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { Offer } from "../src/offers";
+import { offerName, parseOfferCatalog, parseStoreFile, storeOffers } from "../src/offers";
+import { formatPrice } from "../src/ui/cards";
 import {
   basePriceFacts,
+  baseQuantity,
   comparisonPrice,
   germanDecimals,
   lateStart,
@@ -113,6 +117,88 @@ describe("unit facts", () => {
       { label: "1 kg", value: "4,03\u00a0€" },
       { label: "1 kg", value: "3,73\u00a0€", card: true },
     ]);
+  });
+
+  it("takes the price as the base price of a pack of 1 kg, 1 l or 100 g", () => {
+    expect(unitFacts({ ...offer, unit: "je 1-l-Fl.", price: "1.59" })).toEqual([
+      { label: "1 l", value: "1,59\u00a0€" },
+    ]);
+    expect(unitFacts({ ...offer, unit: "je 1-kg-Netz", price: "2.49" })).toEqual([
+      { label: "1 kg", value: "2,49\u00a0€" },
+    ]);
+    expect(unitFacts({ ...offer, unit: "je kg", price: "9.99" })).toEqual([
+      { label: "1 kg", value: "9,99\u00a0€" },
+    ]);
+    expect(unitFacts({ ...offer, unit: "je 100 g", price: "1.29" })).toEqual([
+      { label: "100 g", value: "1,29\u00a0€" },
+    ]);
+  });
+
+  it("does the same for the card price", () => {
+    expect(
+      unitFacts({ ...offer, unit: "je 1-l-PET-Fl.", price: "1.79", cardPrice: "1.59" }),
+    ).toEqual([
+      { label: "1 l", value: "1,79\u00a0€" },
+      { label: "1 l", value: "1,59\u00a0€", card: true },
+    ]);
+    expect(unitFacts({ ...offer, unit: "je kg", cardPrice: "7.77" })).toEqual([
+      { label: "1 kg", value: "7,77\u00a0€", card: true },
+    ]);
+  });
+
+  it("keeps Kaufland's base price where there is one", () => {
+    expect(
+      unitFacts({ ...offer, unit: "je 1-kg-Packg.", price: "2.99", basePrice: "(1 kg = 2.50)" }),
+    ).toEqual([{ label: "1 kg", value: "2,50\u00a0€" }]);
+  });
+
+  it("derives no base price from other packs", () => {
+    for (const unit of ["je 1,5-l-Fl.", "je 0,75-l-Fl.", "je 11-kg-Sack", "je 2 x 1-l-Fl."]) {
+      expect(unitFacts({ ...offer, unit, price: "3.99" })).toEqual([]);
+    }
+    for (const unit of ["je 100-g-Tafel", "je Stück", "je", "je 100 g Abtropfgewicht"]) {
+      expect(baseQuantity(unit)).toBeUndefined();
+    }
+    expect(unitFacts({ ...offer, price: "3.99" })).toEqual([]);
+    expect(unitFacts({ ...offer, unit: "je 1-l-Fl." })).toEqual([]);
+  });
+
+  it("takes the price per piece of a multi-buy offer, not the total", () => {
+    const milk = { ...offer, unit: "je 1-l-Packg.", price: "8.00", cardPrice: "7.50" };
+    expect(unitFacts({ ...milk, pack: { count: 12, each: "0.67", source: "leaflet" } })).toEqual([
+      { label: "1 l", value: "0,67\u00a0€" },
+    ]);
+    expect(unitFacts({ ...milk, pack: { count: 12, source: "leaflet" } })).toEqual([]);
+    expect(unitFacts({ ...milk, packUnknown: true })).toEqual([]);
+  });
+
+  it("gives every such offer of the fixture catalog its base price", () => {
+    const dir = new URL("../fixtures/offers/", import.meta.url);
+    const json = (path: string): unknown => JSON.parse(readFileSync(new URL(path, dir), "utf8"));
+    const [store] = readdirSync(new URL("stores/", dir)).sort();
+    const offers = storeOffers(
+      parseOfferCatalog(json("catalog.json")),
+      parseStoreFile(json(`stores/${store ?? ""}`)),
+    );
+    const own = offers.filter((o) => baseQuantity(o.unit) !== undefined && !o.basePrice);
+    expect(own.length).toBeGreaterThan(20);
+    for (const o of own) {
+      const price = o.pack ? o.pack.each : o.price;
+      const expected = price === undefined || o.packUnknown ? [] : [formatPrice(price)];
+      const facts = unitFacts(o).filter((fact) => !fact.card);
+      expect(
+        facts.map((fact) => fact.value),
+        offerName(o),
+      ).toEqual(expected);
+      expect(facts.every((fact) => fact.label === baseQuantity(o.unit))).toBe(true);
+    }
+    // Every other offer keeps exactly what Kaufland states.
+    for (const o of offers.filter((other) => !own.includes(other))) {
+      expect(unitFacts(o), offerName(o)).toEqual([
+        ...basePriceFacts(o.basePrice),
+        ...basePriceFacts(o.cardBasePrice).map((fact) => ({ ...fact, card: true })),
+      ]);
+    }
   });
 
   it("names the pack, unless the unit says nothing", () => {
