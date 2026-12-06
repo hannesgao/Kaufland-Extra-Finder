@@ -3422,6 +3422,7 @@ button.segment:disabled {
 /* A base price with the Kaufland Card: icon, then the amount, on the colour of the card price. */
 .unit-fact__value--card {
   display: inline-flex;
+  justify-self: start; /* as wide as its text, not the column (the tiles set it flush right) */
   align-items: center;
   gap: 4px;
   padding: 0 6px;
@@ -3550,8 +3551,8 @@ button.segment:disabled {
   height: 16px;
 }
 
-/* No room for the words on a tile: the icon and the title say it, the words stay for readers. */
-.zoffer__cardlabel {
+/* No room for "nur" on a tile: the title says it, the word stays for screen readers. */
+.zoffer__cardonly {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -3560,7 +3561,7 @@ button.segment:disabled {
   white-space: nowrap;
 }
 
-.zitem__cardlabel {
+.zitem__cardonly {
   font-size: 0.75rem;
   font-weight: 500;
 }
