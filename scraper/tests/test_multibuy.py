@@ -14,7 +14,14 @@ from conftest import FakeFetcher, make_pdf
 from kef_scraper.build import build_offers
 from kef_scraper.fetch import MAX_WEEKLY_PDF_BYTES, FetchError
 from kef_scraper.models import Offer, ScanResult, Store, StoreResult, Tile
-from kef_scraper.multibuy import PackLine, each_price, message_pack, pack_counts, parse_pack_lines
+from kef_scraper.multibuy import (
+    PackLine,
+    bare_pack_counts,
+    each_price,
+    message_pack,
+    pack_counts,
+    parse_pack_lines,
+)
 from kef_scraper.offers import parse_offers
 from kef_scraper.output import catalog_lines
 from kef_scraper.scan import read_packs
@@ -197,7 +204,53 @@ def _scan(*results: StoreResult, packs: dict[Offer, int] | None = None) -> ScanR
     return ScanResult(results=results, full_scan=False, packs=packs or {})
 
 
+ROLLS = _offer("5", "1.00", "je Stück", multi_buy_section=True)
+PAPER = _offer("6", "5.00", "je Packg. 8 x 130 Blatt", multi_buy_section=True)
+# Lines without a base price, as pypdf returns them; a single roll follows.
+BARE = (
+    "KNÜLLER\n1.29\nnur\n3 x je Stück \nKNÜLLER\n0.49\nje Stück\n"
+    "2 x je Packg.  \n8 x 130 Blatt  HAKLE \n"
+)
+
+
+class TestBarePackCounts:
+    def test_the_unit_names_an_offer_of_a_multi_buy_category(self) -> None:
+        assert bare_pack_counts(BARE, [ROLLS, PAPER, MILK, SAUCE]) == {ROLLS: 3, PAPER: 2}
+
+    def test_not_an_offer_outside_the_multi_buy_categories(self) -> None:
+        assert bare_pack_counts(BARE, [replace(ROLLS, multi_buy_section=False)]) == {}
+
+    def test_not_an_offer_with_a_base_price(self) -> None:
+        assert bare_pack_counts(BARE, [replace(ROLLS, base_price="(1 kg = 4.00)")]) == {}
+
+    def test_a_line_with_a_base_price_is_not_a_bare_line(self) -> None:
+        text = "3 x je Stück\n(1 kg = 2.39)"
+        assert bare_pack_counts(text, [ROLLS]) == {}
+
+    def test_the_longest_unit_takes_the_line(self) -> None:
+        pack = _offer("7", "4.00", "je Packg.", multi_buy_section=True)
+        assert bare_pack_counts(BARE, [pack, PAPER]) == {PAPER: 2}
+
+    def test_more_offers_than_lines_identify_nothing(self) -> None:
+        twin = replace(ROLLS, kl_nr="8")
+        assert bare_pack_counts(BARE, [ROLLS, twin]) == {}
+        assert bare_pack_counts(BARE + BARE, [ROLLS, twin]) == {ROLLS: 3, twin: 3}
+
+    def test_lines_that_disagree_identify_nothing(self) -> None:
+        assert bare_pack_counts(BARE + "4 x je Stück", [ROLLS]) == {}
+
+    def test_part_of_a_number_or_a_single_piece_is_no_quantity(self) -> None:
+        assert bare_pack_counts("1.293 x je Stück", [ROLLS]) == {}
+        assert bare_pack_counts("1.29\n3 x je Stück", [ROLLS]) == {ROLLS: 3}
+        assert bare_pack_counts("1 x je Stück", [ROLLS]) == {}
+
+
 class TestReadPacks:
+    def test_lines_without_a_base_price_count_too(self) -> None:
+        fetcher = FakeFetcher([], {}, pdfs={PDF_A: make_pdf([*LEAFLET, "3 x je Stück", "nur"])})
+        scan = _scan(_result("DE1", PDF_A, MILK, ROLLS))
+        assert read_packs(fetcher, scan, delay=0) == {MILK: 12, ROLLS: 3}
+
     def test_one_leaflet_settles_the_offer_for_every_store(self) -> None:
         fetcher = FakeFetcher([], {}, pdfs={PDF_A: make_pdf(LEAFLET)})
         scan = _scan(_result("DE1", PDF_A, MILK, SAUCE), _result("DE2", PDF_B, MILK, SAUCE))

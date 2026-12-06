@@ -9,6 +9,9 @@ them). The weekly leaflet prints the quantity as a line like
 
 Text in the PDF is not in reading order, so that line cannot be tied to a product name. Its pack
 size and base price are the same strings as `unit` and `base_price` of the offer, though.
+
+Offers without a base price have a line without one ("3 x je Stück", "2 x je Packg. 8 x 130
+Blatt"). Only the unit ties it to an offer, so it counts for offers of a multi-buy category only.
 """
 
 from __future__ import annotations
@@ -31,6 +34,7 @@ _BASE = re.compile(r"\(1(kg|l)=(\d+\.\d\d)\)")
 _PER_BASE_UNIT = {"kg": ("kg", Decimal(1)), "g": ("kg", Decimal(1000)), "l": ("l", Decimal(1))}
 _PER_BASE_UNIT["ml"] = ("l", Decimal(1000))
 _CENT = Decimal("0.01")
+_SPACE = r"\s*"
 
 
 @dataclass(frozen=True, slots=True)
@@ -98,6 +102,36 @@ def pack_counts(lines: Sequence[PackLine], offers: Iterable[Offer]) -> dict[Offe
             fits = [o for o in same_unit if not o.base_price and _adds_up(o, line)]
         if fits and len(fits) <= len(counts):
             out |= dict.fromkeys(fits, line.count)
+    return out
+
+
+def bare_pack_counts(text: str, offers: Iterable[Offer]) -> dict[Offer, int]:
+    """Quantities from leaflet lines without a base price, e.g. "3 x je Stück".
+
+    Such a line names an offer of a multi-buy category that has no base price and exactly the
+    line's unit. Where the units of several offers fit a line ("je Packg." and "je Packg. 8 x 130
+    Blatt"), it is the longest. As in `pack_counts`, lines that fit more offers than there are such
+    lines, or that disagree on the quantity, identify nothing.
+    """
+    by_unit: dict[str, list[Offer]] = {}
+    for offer in offers:
+        if offer.multi_buy_section and offer.unit and offer.price and not offer.base_price:
+            by_unit.setdefault(_squash(offer.unit), []).append(offer)
+    if not by_unit:
+        return {}
+    # The longest unit first: the regex takes the first that fits. Units may wrap anywhere.
+    units = sorted(by_unit, key=len, reverse=True)
+    names = "|".join(f"(?P<u{i}>{_SPACE.join(map(re.escape, u))})" for i, u in enumerate(units))
+    pattern = re.compile(rf"(?<![\d.,])(\d{{1,2}}){_SPACE}x{_SPACE}(?:{names})(?!{_SPACE}\()")
+    counts: dict[str, list[int]] = {}
+    for m in pattern.finditer(text):
+        unit = units[int((m.lastgroup or "u0")[1:])]
+        if int(m.group(1)) > 1:
+            counts.setdefault(unit, []).append(int(m.group(1)))
+    out: dict[Offer, int] = {}
+    for unit, found in counts.items():
+        if len(set(found)) == 1 and len(by_unit[unit]) <= len(found):
+            out |= dict.fromkeys(by_unit[unit], found[0])
     return out
 
 
