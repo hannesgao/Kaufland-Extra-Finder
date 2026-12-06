@@ -12,7 +12,7 @@ import pytest
 
 from conftest import FakeFetcher, make_pdf
 from kef_scraper.build import build_offers
-from kef_scraper.fetch import FetchError
+from kef_scraper.fetch import MAX_WEEKLY_PDF_BYTES, FetchError
 from kef_scraper.models import Offer, ScanResult, Store, StoreResult, Tile
 from kef_scraper.multibuy import PackLine, each_price, message_pack, pack_counts, parse_pack_lines
 from kef_scraper.offers import parse_offers
@@ -203,6 +203,7 @@ class TestReadPacks:
         scan = _scan(_result("DE1", PDF_A, MILK, SAUCE), _result("DE2", PDF_B, MILK, SAUCE))
         assert read_packs(fetcher, scan, delay=0) == {MILK: 12, SAUCE: 3}
         assert fetcher.pdf_requests == [PDF_A]
+        assert fetcher.pdf_limits == {PDF_A: MAX_WEEKLY_PDF_BYTES}  # larger than Extra PDFs
 
     def test_reads_the_leaflet_most_stores_share(self) -> None:
         fetcher = FakeFetcher([], {}, pdfs={PDF_B: make_pdf(LEAFLET)})

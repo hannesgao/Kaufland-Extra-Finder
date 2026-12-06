@@ -26,11 +26,11 @@ NO_PDF_PAUSES = ("--pdf-delay", "0", "--pdf-retry-pause", "0", "--pdf-retry-dela
 class FlakyPdfFetcher(FakeFetcher):
     """Answers the first download of every PDF with a 503, like the CDN when hurried."""
 
-    def pdf(self, url: str) -> bytes:
+    def pdf(self, url: str, *, max_bytes: int | None = None) -> bytes:
         if url not in self.pdf_requests:
             self.pdf_requests.append(url)
             raise FetchError("HTTP 503")
-        return super().pdf(url)
+        return super().pdf(url, max_bytes=max_bytes)
 
 
 def _run(fetcher: FakeFetcher, out: Path, *extra_args: str, now: dt.datetime = MONDAY) -> int:

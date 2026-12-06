@@ -9,7 +9,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 
-from kef_scraper.fetch import MAX_WORKERS, Fetcher, FetchError
+from kef_scraper.fetch import MAX_WEEKLY_PDF_BYTES, MAX_WORKERS, Fetcher, FetchError
 from kef_scraper.models import Leaflet, Offer, ScanResult, Store, StoreRef, StoreResult, Tile
 from kef_scraper.multibuy import message_pack, pack_counts, parse_pack_lines
 from kef_scraper.offers import is_card, is_card_like, is_extra_offer, parse_offers
@@ -256,7 +256,7 @@ def read_packs(
         read.add(pdf)
         offers = _week_offers(store_result, tile)
         try:
-            lines = parse_pack_lines(pdf_text(fetcher.pdf(pdf)))
+            lines = parse_pack_lines(pdf_text(fetcher.pdf(pdf, max_bytes=MAX_WEEKLY_PDF_BYTES)))
         except (FetchError, PdfCheckError) as e:
             log.warning("leaflet of %s: %s", store_result.store.id, e)
             continue
