@@ -194,11 +194,38 @@ export function splitDeposit(description: string | undefined): {
   return { ...(text && { text }), deposit: match[1].replace(",", ".") };
 }
 
+const OWN_BASE = /^je (?:1-(kg|l)-.+|(kg|l)|(100 g))$/;
+
+/**
+ * The quantity a unit like "je 1-l-Fl.", "je kg" or "je 100 g" stands for. Kaufland names no base
+ * price for such offers, because the price is the base price.
+ */
+export function baseQuantity(unit: string | undefined): string | undefined {
+  const match = unit === undefined ? null : OWN_BASE.exec(unit);
+  if (!match) return undefined;
+  const measure = match[1] ?? match[2];
+  return measure ? `1 ${measure}` : match[3];
+}
+
+/**
+ * The base price of an offer Kaufland names none for, in Kaufland's form: "(1 l = 1.39)". Of a
+ * multi-buy offer it is the price of one piece; unknown while nobody names the quantity.
+ */
+function ownBasePrice(offer: Offer, price: string | undefined): string | undefined {
+  const quantity = baseQuantity(offer.unit);
+  if (!quantity || price === undefined || offer.packUnknown) return undefined;
+  return `(${quantity} = ${price})`;
+}
+
 /** What it costs per kilogram, litre or piece: one line per base price. */
 export function unitFacts(offer: Offer): UnitFact[] {
+  const multi = offer.pack !== undefined;
+  const base = offer.basePrice ?? ownBasePrice(offer, multi ? offer.pack?.each : offer.price);
+  // The card price of a multi-buy offer is a total as well, and nobody names its price per piece.
+  const cardBase = offer.cardBasePrice ?? ownBasePrice(offer, multi ? undefined : offer.cardPrice);
   return [
-    ...basePriceFacts(offer.basePrice),
-    ...basePriceFacts(offer.cardBasePrice).map((fact) => ({ ...fact, card: true as const })),
+    ...basePriceFacts(base),
+    ...basePriceFacts(cardBase).map((fact) => ({ ...fact, card: true as const })),
   ];
 }
 
