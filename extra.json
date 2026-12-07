@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T10:56:35+01:00",
+  "generated_at": "2026-12-07T11:17:12+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -205,13 +205,6 @@
       "lng": 13.1892761,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-spandau-1643.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -391,13 +384,6 @@
       "lng": 13.5383818,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-marzahn-1780.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -546,13 +532,6 @@
       "lng": 13.2134715,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-spandau-pichelsw--2043.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1021,13 +1000,6 @@
       "lng": 13.2191487,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-haselhorst-3290.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1102,13 +1074,6 @@
       "lng": 13.4565806,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-storkower-str--3330.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1140,13 +1105,6 @@
       "lng": 13.5867248,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-koepenick-3580.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1178,13 +1136,6 @@
       "lng": 13.4043873,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-pankow-3650.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1321,13 +1272,6 @@
       "lng": 13.476104,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-lichtenberg-4033.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -1963,13 +1907,6 @@
       "lng": 13.4450862,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-heinersdorf-4400.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -2130,13 +2067,6 @@
       "lng": 13.461711,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-h--blankenstein-str-4460.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -2705,6 +2635,13 @@
       "lng": 13.6049207,
       "url": "https://filiale.kaufland.de/service/filiale/wildau-4893.html",
       "leaflets": [],
+      "special_days": [
+        {
+          "date": "2026-12-13",
+          "open": "13:00",
+          "close": "18:00"
+        }
+      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -3149,13 +3086,6 @@
       "lng": 13.5584569,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-biesdorf-6200.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -3311,13 +3241,6 @@
       "lng": 13.5034572,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-alt-hohenschoenhaus--6620.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -3380,13 +3303,6 @@
       "lng": 13.4970425,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-friedrichsfelde-6740.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -3418,13 +3334,6 @@
       "lng": 13.4726729,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-rummelsburg-7370.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
@@ -3777,13 +3686,6 @@
       "lng": 13.1853795,
       "url": "https://filiale.kaufland.de/service/filiale/berlin-wilhelmstadt-8860.html",
       "leaflets": [],
-      "special_days": [
-        {
-          "date": "2026-12-06",
-          "open": "13:00",
-          "close": "18:00"
-        }
-      ],
       "past": [
         {
           "valid_from": "2026-11-15",
