@@ -1,6 +1,6 @@
 [project]
 name = "kef-scraper"
-version = "0.7.1"
+version = "0.7.2"
 description = "Finds Kaufland stores that currently publish an Extra-Angebote leaflet."
 readme = "README.md"
 license = "MIT"
