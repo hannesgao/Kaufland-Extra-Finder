@@ -424,12 +424,12 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
   const splitSwitch = h(
     "fieldset",
     { class: "outlined switch-field" },
-    h("legend", { class: "outlined__label" }, "Seiten"),
+    h("legend", { class: "outlined__label" }, "Abschnitte"),
     h(
       "label",
       { class: "switch" },
       splitInput,
-      h("span", { class: "switch__label" }, "Je Starttag eine eigene Seite"),
+      h("span", { class: "switch__label" }, "Nach Starttag gruppieren"),
       h(
         "span",
         { class: "switch__track", "aria-hidden": "true" },
