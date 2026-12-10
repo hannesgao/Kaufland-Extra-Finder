@@ -144,40 +144,24 @@ describe("sheetSections", () => {
   ];
 
   it("gives every start day a section, in the order of the days", () => {
-    const sections = sheetSections(items, true, SUNDAY);
+    const sections = sheetSections(items, true);
     expect(sections.map((s) => s.heading)).toEqual([
+      "Gültig ab Mo, 09.11.",
       "Gültig ab Mo, 16.11.",
       "Gültig ab Do, 19.11.",
       "Gültig ab Fr, 20.11.",
     ]);
     expect(sections.map((s) => s.items.map((i) => i.id))).toEqual([
-      ["i1", "t1", "i5"], // own entries and ended offers go first
+      ["i5", "t1"], // own entries go first
+      ["i1"],
       ["i2", "i4"],
       ["i3"],
     ]);
   });
 
-  it("puts everything that has started in one section, headed with its latest start", () => {
-    const sections = sheetSections(items, true, "2026-11-19");
-    expect(sections.map((s) => s.heading)).toEqual([
-      "Gültig ab Do, 19.11.",
-      "Gültig ab Fr, 20.11.",
-    ]);
-    expect(sections[0]?.items.map((i) => i.id)).toEqual(["i1", "i2", "i4", "t1", "i5"]);
-  });
-
-  it("names the day in the heading on the day the offers start and after it", () => {
-    const monday = [item(1), text(1, "Brot")];
-    for (const today of ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21"]) {
-      expect(sheetSections(monday, true, today).map((s) => s.heading)).toEqual([
-        "Gültig ab Mo, 16.11.",
-      ]);
-    }
-  });
-
   it("is one section without a heading when the list is not split", () => {
-    expect(sheetSections(items, false, SUNDAY)).toEqual([{ heading: null, items }]);
-    expect(sheetSections([text(1, "Brot")], true, SUNDAY)).toEqual([
+    expect(sheetSections(items, false)).toEqual([{ heading: null, items }]);
+    expect(sheetSections([text(1, "Brot")], true)).toEqual([
       { heading: null, items: [text(1, "Brot")] },
     ]);
   });
@@ -188,16 +172,68 @@ describe("sheet layout", () => {
     expect(sheetPageCount(options([]))).toBe(0);
   });
 
-  it("starts a page for every start day when split", () => {
-    const items = [
-      item(1),
-      item(2, { salesFrom: "2026-11-19" }),
-      item(3, { salesFrom: "2026-11-20" }),
-    ];
-    expect(sheetPageCount(options(items))).toBe(3);
-    expect(sheetPageCount(options(items, { split: false }))).toBe(1);
-    expect(sheetPageCount(options(items, { layout: "liste" }))).toBe(3);
-    expect(sheetPageCount(options(items, { layout: "liste", split: false }))).toBe(1);
+  /** Check boxes of a page of rows: [x, y] in PDF units, in drawing order. */
+  const boxes = (source: string): [number, number][] =>
+    (source.match(/\d+\.?\d* \d+\.?\d* 9\.2 9\.2 re S/g) ?? []).map((m) => {
+      const [x = "", y = ""] = m.split(" ");
+      return [Number(x), Number(y)];
+    });
+
+  const days = ["2026-11-16", "2026-11-19", "2026-11-20"];
+  /** `counts[n]` offers that start on the n-th day. */
+  const spread = (...counts: number[]): ListItem[] =>
+    counts.flatMap((count, d) =>
+      Array.from({ length: count }, (_, n) => item(d * 100 + n, { salesFrom: days[d] ?? "" })),
+    );
+  /** The bands of every page, top to bottom. */
+  const bands = (sheet: SheetOptions): string[][] =>
+    sheetSource(sheet, new Map())
+      .split("/Type /Page ")
+      .slice(0, -1) // a page's content comes before its page object
+      .map((page) => page.match(/G\\374ltig ab \w+, [\d.]+(?: \\\(Fortsetzung\\\))?/g) ?? []);
+
+  it.each(["kacheln", "liste"] as const)("sets the start days on one page (%s)", (layout) => {
+    const sheet = options(spread(1, 2, 1), { layout });
+    expect(sheetPageCount(sheet)).toBe(1);
+    expect(sheetPageCount({ ...sheet, split: false })).toBe(1);
+    expect(bands(sheet)).toEqual([
+      ["G\\374ltig ab Mo, 16.11.", "G\\374ltig ab Do, 19.11.", "G\\374ltig ab Fr, 20.11."],
+    ]);
+    expect(bands({ ...sheet, split: false })).toEqual([[]]);
+  });
+
+  it("is the same sheet on whatever day it is made", () => {
+    for (const layout of ["kacheln", "liste"] as const) {
+      const sheet = options(spread(4, 3, 2), { layout, generatedAt: null });
+      const made = ["2026-11-15", "2026-11-19", "2026-11-21"].map((today) =>
+        sheetSource({ ...sheet, today }, new Map()),
+      );
+      expect(new Set(made).size).toBe(1);
+    }
+  });
+
+  it.each(["kacheln", "liste"] as const)(
+    "goes on with a start day under its band on the next page (%s)",
+    (layout) => {
+      const sheet = options(spread(4, 30, 3), { layout });
+      const { pages, ends, bottom } = sheetLayout(sheet);
+      const split = bands(sheet);
+      expect(pages).toBe(split.length);
+      expect(pages).toBeLessThanOrEqual(sheetPageCount({ ...sheet, split: false }) + 1);
+      expect(split[0]).toEqual(["G\\374ltig ab Mo, 16.11.", "G\\374ltig ab Do, 19.11."]);
+      expect(split[1]?.[0]).toBe("G\\374ltig ab Do, 19.11. \\(Fortsetzung\\)");
+      expect(split.at(-1)?.at(-1)).toBe("G\\374ltig ab Fr, 20.11.");
+      for (const end of ends.slice(0, -1)) expect(Math.abs(end - bottom)).toBeLessThan(0.01);
+      for (const end of ends) expect(end).toBeLessThanOrEqual(bottom + 0.01);
+    },
+  );
+
+  it("spreads the rows of a start day over both columns", () => {
+    const sheet = options(spread(4, 6), { layout: "liste" });
+    const all = boxes(sheetSource(sheet, new Map()));
+    const xs = [...new Set(all.map(([x]) => x))];
+    expect(xs).toHaveLength(2);
+    expect(xs.map((x) => all.filter(([at]) => at === x).length)).toEqual([5, 5]);
   });
 
   it.each(["kacheln", "liste"] as const)("fills every page but the last (%s)", (layout) => {
@@ -214,13 +250,6 @@ describe("sheet layout", () => {
     expect(pages).toBe(1);
     expect(ends[0]).toBeLessThan(bottom / 2);
   });
-
-  /** Check boxes of a page of rows: [x, y] in PDF units, in drawing order. */
-  const boxes = (source: string): [number, number][] =>
-    (source.match(/\d+\.?\d* \d+\.?\d* 9\.2 9\.2 re S/g) ?? []).map((m) => {
-      const [x = "", y = ""] = m.split(" ");
-      return [Number(x), Number(y)];
-    });
 
   it("keeps a short list of rows in the left column", () => {
     const { pages, ends, bottom } = sheetLayout(options(many(8), { layout: "liste" }));
@@ -292,16 +321,16 @@ describe("sheetSource", () => {
     const source = sheetSource(options(items), images);
     expect(source.startsWith("%PDF-1.4")).toBe(true);
     expect(source.trimEnd().endsWith("%%EOF")).toBe(true);
-    expect(source.match(/\/Type \/Page /g)).toHaveLength(2);
+    expect(source.match(/\/Type \/Page /g)).toHaveLength(1);
     expect(source.match(/\/Filter \/DCTDecode/g)).toHaveLength(1);
     expect(source).toContain("(Einkaufszettel)");
     expect(source).toContain("(G\\374ltig ab Do, 19.11.)");
     expect(source).toContain("(M\\374llermilch 1)");
     expect(source).toContain("(Brot \\(frisch\\))");
-    // The page is headed with the day, so its offers are not marked again.
+    // The band names the day, so its offers are not marked again.
     expect(source).not.toContain("(erst ab Do.)");
     expect(sheetSource(options(items, { split: false }), images)).toContain("(erst ab Do.)");
-    expect(source).toContain("(Seite 2/2)");
+    expect(source).toContain("(Seite 1/1)");
     // Every byte is a byte: nothing above 255 slipped in.
     expect(/[\u0100-\uffff]/.test(source)).toBe(false);
   });
