@@ -157,10 +157,22 @@ describe("sheetSections", () => {
     ]);
   });
 
-  it("puts everything that has started in one section", () => {
+  it("puts everything that has started in one section, headed with its latest start", () => {
     const sections = sheetSections(items, true, "2026-11-19");
-    expect(sections.map((s) => s.heading)).toEqual(["Jetzt gültig", "Gültig ab Fr, 20.11."]);
+    expect(sections.map((s) => s.heading)).toEqual([
+      "Gültig ab Do, 19.11.",
+      "Gültig ab Fr, 20.11.",
+    ]);
     expect(sections[0]?.items.map((i) => i.id)).toEqual(["i1", "i2", "i4", "t1", "i5"]);
+  });
+
+  it("names the day in the heading on the day the offers start and after it", () => {
+    const monday = [item(1), text(1, "Brot")];
+    for (const today of ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21"]) {
+      expect(sheetSections(monday, true, today).map((s) => s.heading)).toEqual([
+        "Gültig ab Mo, 16.11.",
+      ]);
+    }
   });
 
   it("is one section without a heading when the list is not split", () => {

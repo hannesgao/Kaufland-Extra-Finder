@@ -41,7 +41,7 @@ export interface SheetSection {
 
 /**
  * With `split`, one section per day on which offers of the list start; offers that already
- * apply share one. Free-text entries and ended offers belong to no day: they go first.
+ * apply share one, headed with the latest of their days. Free-text entries and ended offers belong to no day: they go first.
  */
 export function sheetSections(
   items: readonly ListItem[],
@@ -63,11 +63,15 @@ export function sheetSections(
   }
   const sections = [...byStart]
     .sort(([a], [b]) => a.localeCompare(b))
-    .map(([start, list]) => ({
-      heading:
-        start === "" ? "Jetzt gültig" : `Gültig ab ${weekdayShort(start)}, ${formatDay(start)}`,
-      items: list,
-    }));
+    .map(([start, list]) => {
+      // The heading names a day whenever the sheet is made: for the offers that have started,
+      // the day since which all of them apply.
+      const from =
+        start === ""
+          ? list.map((item) => item.offer?.salesFrom ?? "").reduce((a, b) => (a > b ? a : b))
+          : start;
+      return { heading: `Gültig ab ${weekdayShort(from)}, ${formatDay(from)}`, items: list };
+    });
   const [first] = sections;
   if (!first) return [{ heading: null, items: other }];
   first.items = [...first.items, ...other];
