@@ -213,6 +213,12 @@ export function removeItem(list: ShoppingList, id: string): ShoppingList {
   );
 }
 
+/** Removes several entries at once: those of one shopping trip, or the offers that have ended. */
+export function removeItems(list: ShoppingList, ids: ReadonlySet<string>): ShoppingList {
+  const items = list.items.filter((item) => !ids.has(item.id));
+  return items.length === list.items.length ? list : withItems(list, items);
+}
+
 export function removeOffer(list: ShoppingList, key: string): ShoppingList {
   return withItems(
     list,

@@ -16,6 +16,7 @@ import {
   planTrips,
   refreshOffer,
   removeItem,
+  removeItems,
   removeOffer,
   saveList,
   setLayout,
@@ -94,6 +95,9 @@ describe("editing", () => {
     expect(list.items[1]?.note).toBe("geschnitten");
     expect(removeItem(list, "b").items.map((i) => i.id)).toEqual(["a", "c"]);
     expect(removeOffer(list, MILK.key).items.map((i) => i.id)).toEqual(["b", "c"]);
+    expect(removeItems(list, new Set(["a", "c"])).items.map((i) => i.id)).toEqual(["b"]);
+    expect(removeItems(list, new Set(["a", "c"])).store).toEqual(STORE);
+    expect(removeItems(list, new Set(["zzz"]))).toBe(list);
     expect(clearList(list).items).toEqual([]);
     expect(clearList(list).store).toEqual(STORE);
   });

@@ -3784,6 +3784,22 @@ button.segment:disabled {
   font-weight: 600;
 }
 
+.ztrip__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+.ztrip__clear {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
 .zitem__when .icon,
 .zitem__status .icon {
   flex: none;
