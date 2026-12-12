@@ -10,12 +10,34 @@ import {
   germanDecimals,
   lateStart,
   multiBuyText,
+  offerNames,
   packPrefix,
   packText,
   splitDeposit,
   tripText,
   unitFacts,
 } from "../src/ui/shopping";
+
+describe("offerNames", () => {
+  it("takes the title as the brand line and the subtitle as the name", () => {
+    expect(offerNames({ title: "MÜLLER", subtitle: "Müllermilch" })).toEqual({
+      brand: "MÜLLER",
+      name: "Müllermilch",
+    });
+    expect(offerNames({ title: "Bananen", subtitle: "" })).toEqual({ brand: "", name: "Bananen" });
+    // A brand that ends like a connecting word is still a brand.
+    expect(offerNames({ title: "UND", subtitle: "Kekse" }).brand).toBe("UND");
+  });
+
+  it.each([
+    ["HASELNUSS Röllchen oder", "NUSSKERN Würfel", "HASELNUSS Röllchen oder NUSSKERN Würfel"],
+    ["Cookie Zimt- oder", "Beeren-Traum", "Cookie Zimt- oder Beeren-Traum"],
+    ["Hörnchen mit", "Würstchen", "Hörnchen mit Würstchen"],
+    ["LIMO, BRAUSE,", "SAFT oder SCHORLE", "LIMO, BRAUSE, SAFT oder SCHORLE"],
+  ])("joins a title that runs on into the subtitle (%s)", (title, subtitle, name) => {
+    expect(offerNames({ title, subtitle })).toEqual({ brand: "", name });
+  });
+});
 
 describe("comparisonPrice", () => {
   it("formats a plain price", () => {

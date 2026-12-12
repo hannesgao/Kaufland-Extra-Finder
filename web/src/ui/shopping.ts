@@ -23,9 +23,22 @@ import { comparisonPrice, lateStart, packText, salesText, tilePicture } from "./
 
 export { comparisonPrice, lateStart, packText, salesText };
 
-/** Brand line and product name; Kaufland leaves some titles empty. */
-export function offerNames(offer: Offer): { brand: string; name: string } {
-  return { brand: offer.subtitle ? offer.title : "", name: offer.subtitle || offer.title };
+/** A title that is not a brand but the first half of the name: "AMICELLI Waffelröllchen oder". */
+const RUNS_ON = /(?:\s(?:oder|und|mit|bzw\.)|,)$/i;
+
+/**
+ * Brand line and product name; Kaufland leaves some titles empty. An offer of two products has
+ * the first in the title and the second in the subtitle ("AMICELLI Waffelröllchen oder" /
+ * "RITTER SPORT Schokowürfel"): both together are the name, and there is no brand line.
+ */
+export function offerNames(offer: Pick<Offer, "title" | "subtitle">): {
+  brand: string;
+  name: string;
+} {
+  const title = offer.title.trim();
+  if (!offer.subtitle) return { brand: "", name: offer.title };
+  if (RUNS_ON.test(title)) return { brand: "", name: `${title} ${offer.subtitle.trim()}` };
+  return { brand: offer.title, name: offer.subtitle };
 }
 
 /** "KW 47 · Alles gültig Do, 19.11. – Sa, 21.11.": the days on which a trip gets every price. */
