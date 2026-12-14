@@ -383,7 +383,10 @@ KEF_EXTRA_JSON=fixtures/extra.json npm run build && npm run preview
   and add own entries. Each entry has a quantity and a note. The list belongs to one store and is
   kept in `localStorage` (`kef.einkaufszettel.v1`) with a copy of each offer, so it still prints
   when the data has moved on; entries whose offer has ended, is gone or has another price are
-  marked. "PDF öffnen" (not on phones) makes an A4 PDF in the browser and opens it in a new tab
+  marked. "Zettel exportieren" saves the list as a JSON file (`format: "kef.einkaufszettel"`),
+  "Zettel importieren" reads such a file back, in another browser or on a site built from this
+  code: it replaces the list or adds what the list lacks, and the file's content is checked like
+  stored data. "PDF öffnen" (not on phones) makes an A4 PDF in the browser and opens it in a new tab
   (`export/sheet.ts` on the small PDF writer `export/pdfdoc.ts`; the pictures are fetched as
   JPEGs and embedded as they are): clippings with picture, name, price, comparison price, unit,
   card price and the days the price applies, or compact rows by category. Pages that are

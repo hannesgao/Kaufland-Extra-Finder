@@ -4039,6 +4039,17 @@ button.zoffer__stores {
   margin-left: auto;
 }
 
+.zactions__transfer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.zactions__note {
+  margin: 12px 0 0;
+}
+
 .zactions__ask {
   font-size: 0.875rem;
 }

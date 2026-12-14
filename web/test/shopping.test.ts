@@ -5,25 +5,31 @@ import {
   addText,
   clearList,
   emptyList,
+  EXPORT_FORMAT,
+  exportList,
   groupItems,
   hasOffer,
   itemStatus,
   loadList,
   MAX_ITEMS,
   MAX_QUANTITY,
+  mergeItems,
   OWN_ENTRIES,
   parseList,
   planTrips,
+  readExport,
   refreshOffer,
   removeItem,
   removeItems,
   removeOffer,
+  replaceList,
   saveList,
   setLayout,
   setNote,
   setQuantity,
   setStore,
   STORAGE_KEY,
+  storesDiffer,
   type ShoppingList,
 } from "../src/shopping";
 
@@ -271,5 +277,102 @@ describe("planTrips", () => {
     const ended = item("x", "2026-11-02", "2026-11-07");
     expect(plan([ended, text])).toEqual({ trips: [], other: ["x", "t"] });
     expect(plan([])).toEqual({ trips: [], other: [] });
+  });
+});
+
+describe("export and import", () => {
+  const STAMP = "2026-12-14T09:00:00.000Z";
+  const file = (list: unknown, more: Record<string, unknown> = {}) =>
+    JSON.stringify({ format: EXPORT_FORMAT, version: 1, list, ...more });
+
+  it("reads back what it exported", () => {
+    const list = setLayout(sample(), "liste");
+    const result = readExport(exportList(list, STAMP));
+    expect(result).toEqual({ ok: true, list, foreign: 0, unreadable: 0 });
+    expect(JSON.parse(exportList(list, STAMP))).toMatchObject({
+      format: "kef.einkaufszettel",
+      version: 1,
+      exportedAt: STAMP,
+    });
+  });
+
+  it("rejects other files and files of a later format", () => {
+    expect(readExport("no json")).toEqual({ ok: false, reason: "invalid" });
+    expect(readExport("[]")).toEqual({ ok: false, reason: "invalid" });
+    expect(readExport(JSON.stringify(sample()))).toEqual({ ok: false, reason: "invalid" });
+    expect(readExport(JSON.stringify({ format: EXPORT_FORMAT, version: 1 }))).toEqual({
+      ok: false,
+      reason: "invalid",
+    });
+    expect(readExport(file(sample(), { version: "1" }))).toEqual({ ok: false, reason: "invalid" });
+    expect(readExport(file(sample(), { version: 2 }))).toEqual({ ok: false, reason: "newer" });
+  });
+
+  it("leaves out offers of other retailers and counts what it cannot read", () => {
+    const list = sample();
+    const leaflet = { id: "l", quantity: 1, note: "", offer: { ...BEER, key: "x", leaflet: {} } };
+    const broken = { id: "z", quantity: 1, note: "" };
+    const result = readExport(file({ ...list, items: [...list.items, leaflet, broken, 7] }));
+    expect(result).toMatchObject({ ok: true, foreign: 1, unreadable: 2 });
+    expect(result.ok && result.list.items.map((i) => i.id)).toEqual(["a", "b", "c"]);
+  });
+
+  it("checks the content like stored data", () => {
+    const evil = { ...MILK, thumbnail: "javascript:alert(1)" };
+    const result = readExport(
+      file({ store: { id: "x" }, layout: "?", items: [{ id: "a", quantity: 500, offer: evil }] }),
+    );
+    expect(result.ok && result.list).toMatchObject({ store: null, layout: "kacheln" });
+    const [item] = result.ok ? result.list.items : [];
+    expect(item?.quantity).toBe(MAX_QUANTITY);
+    expect(item?.offer?.thumbnail).toBeUndefined();
+  });
+
+  it("adds only what the list lacks, with ids of its own", () => {
+    const list = sample();
+    let n = 0;
+    const imported = [
+      { id: "a", quantity: 3, note: "", offer: MILK },
+      { id: "b", quantity: 1, note: "", text: "Brot vom Bäcker" },
+      { id: "c", quantity: 2, note: "kalt", offer: PROMO },
+      { id: "d", quantity: 1, note: "", text: "Eier" },
+      { id: "e", quantity: 1, note: "", text: "Eier" },
+    ];
+    const merged = mergeItems(list, imported, () => `new${String(++n)}`);
+    expect(merged).toMatchObject({ added: 2, duplicates: 3, overflow: 0 });
+    expect(merged.list.store).toEqual(STORE);
+    expect(merged.list.items.map((i) => [i.id, i.quantity])).toEqual([
+      ["a", 1],
+      ["b", 1],
+      ["c", 1],
+      ["new1", 2],
+      ["new2", 1],
+    ]);
+    expect(mergeItems(list, imported.slice(0, 2), () => "x").list).toBe(list);
+  });
+
+  it("stops at the size of the list", () => {
+    const many = Array.from({ length: MAX_ITEMS + 5 }, (_, i) => ({
+      id: String(i),
+      quantity: 1,
+      note: "",
+      text: `Eintrag ${String(i)}`,
+    }));
+    const merged = mergeItems(sample(), many, () => "n");
+    expect(merged.list.items).toHaveLength(MAX_ITEMS);
+    expect(merged).toMatchObject({ added: MAX_ITEMS - 3, overflow: 8 });
+  });
+
+  it("replaces the list and knows lists of two stores", () => {
+    const other = { ...sample(), store: { ...STORE, id: "DE8530" } };
+    expect(storesDiffer(sample(), other)).toBe(true);
+    expect(storesDiffer(sample(), sample())).toBe(false);
+    expect(storesDiffer(sample(), { ...other, store: null })).toBe(false);
+    expect(replaceList(sample(), other).store?.id).toBe("DE8530");
+    expect(replaceList(sample(), { ...emptyList(), split: false })).toMatchObject({
+      store: STORE,
+      split: false,
+      items: [],
+    });
   });
 });
