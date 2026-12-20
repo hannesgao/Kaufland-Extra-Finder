@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:42:04+01:00",
+  "generated_at": "2026-12-20T10:47:07+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -22,6 +22,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -64,6 +68,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -119,6 +127,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -172,6 +184,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -227,6 +243,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -274,6 +294,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -315,6 +339,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -358,6 +386,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -399,6 +431,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -454,6 +490,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -508,6 +548,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -549,6 +593,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -604,6 +652,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -658,6 +710,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -705,6 +761,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -746,6 +806,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -801,6 +865,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -842,6 +910,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -897,6 +969,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -951,6 +1027,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -993,6 +1073,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1034,6 +1118,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1089,6 +1177,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1143,6 +1235,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1196,6 +1292,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1256,6 +1356,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1315,6 +1419,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1356,6 +1464,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1416,6 +1528,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1462,6 +1578,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1510,6 +1630,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1551,6 +1675,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1606,6 +1734,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1647,6 +1779,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1695,6 +1831,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1736,6 +1876,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1779,6 +1923,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1820,6 +1968,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1875,6 +2027,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -1916,6 +2072,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -1971,6 +2131,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2024,6 +2188,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2079,6 +2247,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2121,6 +2293,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2162,6 +2338,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2217,6 +2397,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2271,6 +2455,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2313,6 +2501,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2354,6 +2546,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2409,6 +2605,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2462,6 +2662,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2522,6 +2726,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2575,6 +2783,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2630,6 +2842,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2671,6 +2887,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2731,6 +2951,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2773,6 +2997,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2814,6 +3042,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2869,6 +3101,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2910,6 +3146,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -2953,6 +3193,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -2995,6 +3239,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3036,6 +3284,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3091,6 +3343,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3145,6 +3401,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3186,6 +3446,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3241,6 +3505,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3282,6 +3550,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3337,6 +3609,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3379,6 +3655,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3420,6 +3700,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3475,6 +3759,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3529,6 +3817,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3570,6 +3862,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3625,6 +3921,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3666,6 +3966,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3721,6 +4025,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3774,6 +4082,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3829,6 +4141,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3870,6 +4186,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -3913,6 +4233,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3955,6 +4279,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -3996,6 +4324,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4056,6 +4388,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4097,6 +4433,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4140,6 +4480,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4182,6 +4526,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4223,6 +4571,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4271,6 +4623,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4312,6 +4668,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4360,6 +4720,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4407,6 +4771,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4448,6 +4816,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4491,6 +4863,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4532,6 +4908,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4587,6 +4967,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4641,6 +5025,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4682,6 +5070,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4737,6 +5129,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4778,6 +5174,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4833,6 +5233,10 @@
         {
           "date": "2026-12-25",
           "closed": true
+        },
+        {
+          "date": "2026-12-26",
+          "closed": true
         }
       ],
       "past": [
@@ -4873,6 +5277,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
@@ -4915,6 +5323,10 @@
         },
         {
           "date": "2026-12-25",
+          "closed": true
+        },
+        {
+          "date": "2026-12-26",
           "closed": true
         }
       ],
