@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T10:47:07+01:00",
+  "generated_at": "2026-12-21T12:04:36+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -282,11 +282,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -541,11 +536,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -748,11 +738,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-spandau-pichelsw--2043.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -1344,11 +1329,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -1406,11 +1386,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-haselhorst-3290.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -1516,11 +1491,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -1567,11 +1537,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -1617,11 +1582,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-pankow-3650.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -1818,11 +1778,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-lichtenberg-4033.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -2714,11 +2669,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -2938,11 +2888,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-h--blankenstein-str-4460.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -4376,11 +4321,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -4611,11 +4551,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "06:00",
           "close": "14:00"
@@ -4708,11 +4643,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
-        {
           "date": "2026-12-24",
           "open": "07:00",
           "close": "14:00"
@@ -4758,11 +4688,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-rummelsburg-7370.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
@@ -5265,11 +5190,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-wilhelmstadt-8860.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-20",
-          "open": "13:00",
-          "close": "18:00"
-        },
         {
           "date": "2026-12-24",
           "open": "07:00",
