@@ -392,7 +392,12 @@ KEF_EXTRA_JSON=fixtures/extra.json npm run build && npm run preview
   card price and the days the price applies, or compact rows by category. Pages that are
   followed by another one are filled to the bottom. With "Nach Starttag gruppieren" (on by
   default) the offers of every start day stand under a band of their own, one after the other on
-  the same page; the sheet is the same on whatever day it is made. `data/offers/` is optional (`fixtures/offers/` in development, `KEF_OFFERS_DIR` for a
+  the same page. The list estimates its sum (`src/estimate.ts`): every offer at its lowest price
+  (with the Kaufland Card where there is one) times its quantity, deposits included. Offers sold
+  by weight ("je kg", "je 100 g") count once their weight in grams is entered; own entries and
+  offers that have ended are left out, and the sum says how many entries it lacks. It is shown
+  above the list, beside each shopping trip, in the band of each start day of the PDF and under
+  the PDF's last entry. `data/offers/` is optional (`fixtures/offers/` in development, `KEF_OFFERS_DIR` for a
   build); without it the list still takes own entries.
 - _Extra-Angebote_: `data/deals.json` is loaded after the Extra stores and is optional like
   `cards.json` (`fixtures/deals.json` in development, `KEF_DEALS_JSON` for a build). One card per

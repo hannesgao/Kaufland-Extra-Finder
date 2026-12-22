@@ -3724,6 +3724,16 @@ button.segment:disabled {
   color: var(--md-on-surface);
 }
 
+/* What an offer sold by weight comes to, or the request for its weight. */
+.zitem__cost {
+  margin: 0;
+  color: var(--md-on-surface);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
 .zitem__when,
 .zitem__status {
   display: flex;
@@ -3782,6 +3792,15 @@ button.segment:disabled {
   margin: 0;
   font-size: 1.125rem;
   font-weight: 600;
+}
+
+/* What the trip comes to: beside its title, the button stays at the end. */
+.ztrip__sum {
+  margin: 0 auto 0 0;
+  color: var(--md-on-surface-variant);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .ztrip__head {
@@ -4058,6 +4077,13 @@ button.zoffer__stores {
   margin: 12px 0 0;
 }
 
+/* List and estimate: two boxes of the same width. */
+@media (min-width: 720px) {
+  .status-bar--even {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .status-bar--single {
   grid-template-columns: minmax(0, 1fr);
 }
@@ -4170,6 +4196,57 @@ button.zoffer__stores {
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   text-align: center;
+}
+
+/* With a weight field the note goes below where the row is too narrow for all four. */
+.zitem__edit--weight {
+  flex-wrap: wrap;
+}
+
+.zitem__edit--weight .zitem__note {
+  flex: 1 1 8rem;
+}
+
+/* Grams of an offer sold by weight: a pill like the note, with the unit inside its end. */
+.zitem__weight {
+  position: relative;
+  flex: none;
+  width: 7rem;
+}
+
+.zitem__weight input {
+  width: 100%;
+  height: 40px;
+  padding: 0 2rem 0 16px;
+  border: 1px solid var(--md-outline);
+  border-radius: var(--shape-full);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  appearance: textfield;
+}
+
+.zitem__weight input::-webkit-outer-spin-button,
+.zitem__weight input::-webkit-inner-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.zitem__weight input:focus {
+  border-color: var(--md-primary);
+  outline: 1px solid var(--md-primary);
+}
+
+.zitem__weight-unit {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  color: var(--md-on-surface-variant);
+  font-size: 0.875rem;
+  transform: translateY(-50%);
+  pointer-events: none;
 }
 
 .zitem__note {

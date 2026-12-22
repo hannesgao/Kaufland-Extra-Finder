@@ -8,10 +8,12 @@ import { formatDay, isoWeek, weekdayShort } from "../dates";
 import { discountPercent } from "../deals";
 import { h, type Child } from "../dom";
 import { icon, type IconName } from "../icons";
-import { isMultiBuy, NO_DEPARTMENT, type Offer } from "../offers";
+import { itemCost, formatCents, measureOf } from "../estimate";
+import { isMultiBuy, NO_DEPARTMENT, splitDeposit, type Offer } from "../offers";
 import {
   MAX_NOTE,
   MAX_QUANTITY,
+  MAX_WEIGHT,
   OWN_ENTRIES,
   type ItemStatus,
   type ListItem,
@@ -21,7 +23,7 @@ import { formatPrice } from "./cards";
 import { sectionIcon } from "./deals";
 import { comparisonPrice, lateStart, packText, salesText, tilePicture } from "./tile";
 
-export { comparisonPrice, lateStart, packText, salesText };
+export { comparisonPrice, lateStart, packText, salesText, splitDeposit };
 
 /** A title that is not a brand but the first half of the name: "AMICELLI Waffelröllchen oder". */
 const RUNS_ON = /(?:\s(?:oder|und|mit|bzw\.)|,)$/i;
@@ -188,22 +190,6 @@ export function basePriceFacts(basePrice: string | undefined): UnitFact[] {
     });
 }
 
-const DEPOSIT = /\s*\(\+\s*(\d+(?:[.,]\d{1,2})?)\s*(?:Flaschen)?pfand\)/i;
-
-/**
- * Kaufland notes the deposit in the description: "auch alkoholfrei (+ 3.10 Pfand)". It is shown
- * with the price instead; `text` is the description without it (undefined when nothing is left).
- */
-export function splitDeposit(description: string | undefined): {
-  text?: string;
-  deposit?: string;
-} {
-  const match = description === undefined ? null : DEPOSIT.exec(description);
-  if (!description || !match?.[1]) return description ? { text: description } : {};
-  const text = description.replace(DEPOSIT, "").trim();
-  return { ...(text && { text }), deposit: match[1].replace(",", ".") };
-}
-
 const OWN_BASE = /^je (?:1-(kg|l)-.+|(kg|l)|(100 g))$/;
 
 /**
@@ -362,6 +348,8 @@ export function renderOfferTile(
 export interface ItemHandlers {
   onQuantity(id: string, quantity: number): void;
   onNote(id: string, note: string): void;
+  /** Grams or millilitres of an offer sold by weight; undefined when the field is emptied. */
+  onWeight(id: string, weight: number | undefined): void;
   onRemove(id: string): void;
   onRefresh(id: string, offer: Offer): void;
 }
@@ -441,6 +429,55 @@ function quantityControl(item: ListItem, name: string, handlers: ItemHandlers): 
   );
 }
 
+/**
+ * What an offer sold by weight comes to: "500 g: ca. 2,99 €", or what is missing for it. Null
+ * for every other entry: its price is on the tile already.
+ */
+export function weightCost(item: ListItem, today: IsoDate): string | null {
+  const measure = item.offer ? measureOf(item.offer) : null;
+  if (!measure) return null;
+  const cost = itemCost(item, today);
+  if (cost.kind === "unpriced") return null;
+  if (cost.kind === "unweighed") {
+    return measure.unit === "g"
+      ? "Gewicht eintragen, dann zählt der Preis zur Summe."
+      : "Menge eintragen, dann zählt der Preis zur Summe.";
+  }
+  const amount = `${String(item.weight ?? 0)}\u00a0${measure.unit}`;
+  const times = item.quantity > 1 ? `${String(item.quantity)}\u00a0×\u00a0` : "";
+  return `${times}${amount}: ca.\u00a0${formatCents(cost.cents)}`;
+}
+
+function weightField(item: ListItem, name: string, handlers: ItemHandlers): HTMLElement | null {
+  const measure = item.offer ? measureOf(item.offer) : null;
+  if (!measure) return null;
+  const id = `zweight-${item.id}`;
+  const what = measure.unit === "g" ? "Gewicht in Gramm" : "Menge in Millilitern";
+  return h(
+    "label",
+    { class: "zitem__weight", for: id, title: what },
+    h("span", { class: "visually-hidden" }, `${what}: ${name}`),
+    h("input", {
+      id,
+      type: "number",
+      inputmode: "numeric",
+      min: "1",
+      max: String(MAX_WEIGHT),
+      step: "1",
+      placeholder: measure.unit === "g" ? "Gramm" : "ml",
+      value: item.weight === undefined ? "" : String(item.weight),
+      autocomplete: "off",
+      on: {
+        change: (event) => {
+          const value = Number((event.target as HTMLInputElement).value);
+          handlers.onWeight(item.id, Number.isFinite(value) && value >= 1 ? value : undefined);
+        },
+      },
+    }),
+    h("span", { class: "zitem__weight-unit", "aria-hidden": "true" }, measure.unit),
+  );
+}
+
 /** "erst ab Do." next to the days of an offer that starts later than its week. */
 function lateMark(offer: Offer, today: IsoDate): HTMLElement | null {
   const late = lateStart(offer, today);
@@ -456,6 +493,8 @@ export function renderItem(
   const { offer } = item;
   const name = offer ? offerNames(offer).name : (item.text ?? "");
   const noteId = `znote-${item.id}`;
+  const cost = weightCost(item, today);
+  const weight = weightField(item, name, handlers);
   return h(
     "li",
     { class: `zitem zitem--${status.kind}${offer ? "" : " zitem--text"}`, "data-id": item.id },
@@ -479,12 +518,14 @@ export function renderItem(
             ),
           ]
         : [h("p", { class: "zitem__name" }, name)]),
+      cost !== null && h("p", { class: "zitem__cost", "data-cost": item.id }, cost),
       statusNote(item, status, handlers),
     ),
     h(
       "div",
-      { class: "zitem__edit" },
+      { class: `zitem__edit${weight ? " zitem__edit--weight" : ""}` },
       quantityControl(item, name, handlers),
+      weight,
       h(
         "label",
         { class: "zitem__note", for: noteId },
