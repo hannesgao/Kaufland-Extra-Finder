@@ -98,6 +98,22 @@ export interface Offer {
   sections: string[];
 }
 
+const DEPOSIT = /\s*\(\+\s*(\d+(?:[.,]\d{1,2})?)\s*(?:Flaschen)?pfand\)/i;
+
+/**
+ * Kaufland notes the deposit in the description: "auch alkoholfrei (+ 3.10 Pfand)". It is shown
+ * with the price instead; `text` is the description without it (undefined when nothing is left).
+ */
+export function splitDeposit(description: string | undefined): {
+  text?: string;
+  deposit?: string;
+} {
+  const match = description === undefined ? null : DEPOSIT.exec(description);
+  if (!description || !match?.[1]) return description ? { text: description } : {};
+  const text = description.replace(DEPOSIT, "").trim();
+  return { ...(text && { text }), deposit: match[1].replace(",", ".") };
+}
+
 export interface OfferStore {
   id: string;
   name: string;

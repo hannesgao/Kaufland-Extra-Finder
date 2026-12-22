@@ -64,6 +64,7 @@ import {
   setSplit,
   setNote,
   setQuantity,
+  setWeight,
   setStore,
   storesDiffer,
   type ImportedList,
@@ -75,6 +76,7 @@ import {
 } from "./shopping";
 import { loadPdfImages } from "./export/jpeg";
 import { download } from "./export/table";
+import { estimate, estimateSum, estimateText } from "./estimate";
 import { sheetPageCount, sheetPdf, sheetPictures, type SheetOptions } from "./export/sheet";
 import { setupSelect, type SelectOption } from "./ui/select";
 import {
@@ -83,6 +85,7 @@ import {
   renderItem,
   renderOfferTile,
   tripText,
+  weightCost,
   type ItemHandlers,
 } from "./ui/shopping";
 
@@ -507,6 +510,13 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     role: "status",
   });
   const listStatus = banner("receipt_long");
+  const estimateStatus = banner("sell");
+  const statusBar = h(
+    "div",
+    { class: "status-bar status-bar--even" },
+    listStatus.box,
+    estimateStatus.box,
+  );
   const storageNote = h("p", { class: "supporting-text zlist__storage" });
   const groups = h("div", { class: "zgroups" });
   const listView = h(
@@ -522,7 +532,7 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
       transferText,
       storageNote,
     ),
-    h("div", { class: "status-bar status-bar--single" }, listStatus.box),
+    statusBar,
     groups,
   );
 
@@ -569,6 +579,11 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
     },
     onNote: (id, note) => {
       change(setNote(list, id, note), false);
+    },
+    onWeight: (id, weight) => {
+      // No new list: the field keeps the focus, and the next one can take it.
+      change(setWeight(list, id, weight), false);
+      renderSums();
     },
     onRemove: (id) => {
       change(removeItem(list, id));
@@ -1037,6 +1052,8 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
       "div",
       { class: "ztrip__head" },
       h("h3", { class: "ztrip__title" }, title),
+      // Filled by `renderSums`: what the trip comes to.
+      key.startsWith("trip:") && h("p", { class: "ztrip__sum", "data-sum": key, hidden: true }),
       h(
         "div",
         { class: "ztrip__clear" },
@@ -1155,6 +1172,28 @@ export function mountShopping(root: HTMLElement, ctx: ShoppingContext): Shopping
                 : []),
             ]),
     );
+    renderSums();
+  }
+
+  /** The estimated sums: of the list, of every trip, and of the offers sold by weight. */
+  function renderSums(): void {
+    const day = today();
+    const text = estimateText(estimate(list.items, day));
+    estimateStatus.text.textContent = text ?? "";
+    estimateStatus.box.hidden = text === null;
+    statusBar.classList.toggle("status-bar--single", text === null);
+    const { trips } = planTrips(list.items, day);
+    for (const slot of groups.querySelectorAll<HTMLElement>("[data-sum]")) {
+      const trip = trips.find(({ from, to }) => `trip:${from}:${to}` === slot.dataset.sum);
+      const sum = trip ? estimateSum(estimate(trip.items, day)) : null;
+      slot.textContent = sum ?? "";
+      slot.hidden = sum === null;
+    }
+    for (const line of groups.querySelectorAll<HTMLElement>("[data-cost]")) {
+      const item = list.items.find(({ id }) => id === line.dataset.cost);
+      const cost = item ? weightCost(item, day) : null;
+      if (cost !== null) line.textContent = cost;
+    }
   }
 
   function sheetOptions(): SheetOptions {

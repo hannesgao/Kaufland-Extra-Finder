@@ -354,3 +354,57 @@ describe("split setting", () => {
     expect(parseList(JSON.stringify(off)).split).toBe(false);
   });
 });
+
+describe("the estimated sum on the sheet", () => {
+  const texts = (source: string): string[] =>
+    [...source.matchAll(/\((.*?)\) Tj/g)].map((match) => (match[1] ?? "").replaceAll("\\240", " "));
+  const sums = (sheet: SheetOptions): string[] =>
+    texts(sheetSource(sheet, new Map())).filter((line) => line.startsWith("ca."));
+
+  it.each(["kacheln", "liste"] as const)("ends the list, once (%s)", (layout) => {
+    // 30 offers at 0,59 € and 0,25 € deposit each.
+    const sheet = options(many(30), { layout, split: false });
+    const all = texts(sheetSource(sheet, new Map()));
+    expect(all.filter((line) => line === "Gesch\\344tzte Summe")).toHaveLength(1);
+    expect(sums(sheet)).toEqual(["ca. 25,20 \\200"]);
+    expect(all.some((line) => line.includes("inkl. 7,50 \\200 Pfand"))).toBe(true);
+    const { ends, bottom } = sheetLayout(sheet);
+    for (const end of ends) expect(end).toBeLessThanOrEqual(bottom + 0.01);
+  });
+
+  it("stands in the band of every start day as well", () => {
+    const items = [
+      item(1),
+      item(2, { salesFrom: "2026-11-19", price: "2.00", description: "gekühlt" }),
+      item(3, { salesFrom: "2026-11-19", price: "5.99", unit: "je kg", description: "roh" }),
+    ];
+    const sheet = options(items);
+    const source = sheetSource(sheet, new Map());
+    expect(texts(source)).toContain("1 Eintrag \\267 ca. 0,84 \\200");
+    expect(texts(source)).toContain("2 Eintr\\344ge \\267 ca. 2,00 \\200");
+    expect(sums(sheet)).toEqual(["ca. 2,84 \\200"]);
+    expect(texts(source).some((line) => line.includes("1 Eintrag ohne Gewicht"))).toBe(true);
+  });
+
+  it("prints the weight that is entered with the quantity", () => {
+    const meat = { ...item(3, { price: "5.99", unit: "je kg" }), weight: 750, quantity: 2 };
+    const source = sheetSource(options([meat], { layout: "liste" }), new Map());
+    expect(texts(source).some((line) => line.startsWith("2\\327 750 g"))).toBe(true);
+  });
+
+  it("is left out when nothing has a price", () => {
+    const unpriced = offer(2);
+    delete unpriced.price;
+    const sheet = options([text(1, "Brot"), { ...item(2), offer: unpriced }]);
+    expect(sheetSource(sheet, new Map())).not.toContain("Summe");
+  });
+
+  it.each(["kacheln", "liste"] as const)("keeps the pages before it full (%s)", (layout) => {
+    for (const count of [16, 18, 32, 40, 48]) {
+      const { pages, ends, bottom } = sheetLayout(options(many(count), { layout }));
+      for (const end of ends.slice(0, -1)) expect(Math.abs(end - bottom)).toBeLessThan(0.01);
+      expect(ends.at(-1)).toBeLessThanOrEqual(bottom + 0.01);
+      expect(pages).toBe(ends.length);
+    }
+  });
+});

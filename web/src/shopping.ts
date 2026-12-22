@@ -14,6 +14,8 @@ export const MAX_ITEMS = 200;
 export const MAX_QUANTITY = 99;
 export const MAX_TEXT = 80;
 export const MAX_NOTE = 120;
+/** Grams or millilitres of an offer that is sold by weight. */
+export const MAX_WEIGHT = 99_999;
 
 export const LAYOUTS = ["kacheln", "liste"] as const;
 /** Printed as clippings with large pictures, or as compact rows. */
@@ -31,6 +33,11 @@ export interface ListItem {
   id: string;
   quantity: number;
   note: string;
+  /**
+   * How much of an offer sold by weight ("je kg", "je 100 g") is to be bought, in grams or
+   * millilitres per piece of the quantity. The estimate of the sum needs it.
+   */
+  weight?: number;
   /** The offer as it was when it was added or last updated; absent for free-text entries. */
   offer?: Offer;
   /** Free-text entries only. */
@@ -107,6 +114,12 @@ function storedOffer(raw: unknown): Offer | undefined {
   };
 }
 
+function storedWeight(raw: unknown): number | undefined {
+  return typeof raw === "number" && Number.isInteger(raw) && raw >= 1 && raw <= MAX_WEIGHT
+    ? raw
+    : undefined;
+}
+
 function storedItem(raw: unknown): ListItem | undefined {
   if (!isRecord(raw) || typeof raw.id !== "string") return undefined;
   const quantity = Number(raw.quantity);
@@ -116,7 +129,8 @@ function storedItem(raw: unknown): ListItem | undefined {
     note: typeof raw.note === "string" ? raw.note.slice(0, MAX_NOTE) : "",
   };
   const offer = storedOffer(raw.offer);
-  if (offer) return { ...base, offer };
+  const weight = storedWeight(raw.weight);
+  if (offer) return { ...base, ...(weight !== undefined && { weight }), offer };
   const entry = text(raw.text, MAX_TEXT);
   return entry === undefined ? undefined : { ...base, text: entry };
 }
@@ -346,6 +360,21 @@ export function setQuantity(list: ShoppingList, id: string, quantity: number): S
 
 export function setNote(list: ShoppingList, id: string, note: string): ShoppingList {
   return update(list, id, (item) => ({ ...item, note: note.slice(0, MAX_NOTE) }));
+}
+
+/** The weight to buy of an offer sold by weight; anything that is no weight removes it. */
+export function setWeight(
+  list: ShoppingList,
+  id: string,
+  weight: number | undefined,
+): ShoppingList {
+  const value = storedWeight(Math.round(weight ?? 0));
+  return update(list, id, (item) => {
+    const next = { ...item };
+    if (value === undefined) delete next.weight;
+    else next.weight = value;
+    return next;
+  });
 }
 
 /** Replace the copy of an offer with the current one (after a price change). */
