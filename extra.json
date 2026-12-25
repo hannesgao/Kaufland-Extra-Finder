@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:52:45+01:00",
+  "generated_at": "2026-12-25T08:58:14+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -16,17 +16,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -62,17 +62,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -120,17 +120,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -178,17 +178,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -236,17 +236,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -282,17 +282,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -328,17 +328,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -374,17 +374,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "17:30"
         }
       ],
       "past": [
@@ -420,17 +420,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -478,17 +478,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "01:00"
         }
       ],
       "past": [
@@ -577,17 +577,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -635,11 +635,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -651,6 +646,11 @@
           "date": "2026-12-29",
           "open": "04:00",
           "close": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -698,17 +698,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -744,17 +744,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -790,17 +790,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -848,17 +848,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -894,17 +894,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -952,17 +952,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1010,17 +1010,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1056,17 +1056,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1102,11 +1102,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "06:30",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -1118,6 +1113,11 @@
           "date": "2026-12-29",
           "open": "05:00",
           "close": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -1165,17 +1165,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "06:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "06:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1223,17 +1223,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1281,17 +1281,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "06:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "06:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -1339,17 +1339,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1397,17 +1397,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -1443,17 +1443,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1501,17 +1501,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1547,17 +1547,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -1593,17 +1593,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1639,17 +1639,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1697,17 +1697,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1743,17 +1743,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -1789,17 +1789,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -1835,17 +1835,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "06:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "06:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1881,17 +1881,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1927,17 +1927,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "08:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "08:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -1985,17 +1985,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2031,17 +2031,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2089,17 +2089,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2147,17 +2147,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "15:00"
         }
       ],
       "past": [
@@ -2205,17 +2205,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2251,17 +2251,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2297,11 +2297,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -2313,6 +2308,11 @@
           "date": "2026-12-29",
           "open": "06:00",
           "close": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2360,17 +2360,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2418,17 +2418,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "08:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "08:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2464,17 +2464,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2510,17 +2510,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2568,17 +2568,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2626,17 +2626,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2684,17 +2684,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -2742,17 +2742,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2800,17 +2800,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -2846,17 +2846,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2904,17 +2904,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -2950,17 +2950,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -2996,17 +2996,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3054,17 +3054,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -3100,17 +3100,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -3146,17 +3146,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3192,17 +3192,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3238,17 +3238,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3296,17 +3296,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3354,17 +3354,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "08:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "08:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3400,17 +3400,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3458,17 +3458,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3504,17 +3504,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "17:00"
         }
       ],
       "past": [
@@ -3562,17 +3562,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3608,11 +3608,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -3624,6 +3619,11 @@
           "date": "2026-12-29",
           "open": "06:00",
           "close": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3659,17 +3659,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3717,17 +3717,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "08:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "08:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3775,17 +3775,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3821,17 +3821,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -3879,17 +3879,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -3925,17 +3925,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -3983,17 +3983,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4041,17 +4041,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -4099,17 +4099,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4145,17 +4145,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4191,17 +4191,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4237,17 +4237,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4283,17 +4283,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4341,17 +4341,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4387,17 +4387,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4433,17 +4433,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4479,17 +4479,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4525,17 +4525,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4571,17 +4571,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "06:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "06:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4617,17 +4617,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4663,17 +4663,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4709,17 +4709,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4755,17 +4755,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4801,17 +4801,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -4847,17 +4847,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -4905,17 +4905,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -4963,17 +4963,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "14:00"
         }
       ],
       "past": [
@@ -5009,11 +5009,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
@@ -5025,6 +5020,11 @@
           "date": "2026-12-29",
           "open": "06:00",
           "close": "22:00"
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
@@ -5072,17 +5072,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -5118,17 +5118,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "13:30"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "15:30"
         }
       ],
       "past": [
@@ -5176,17 +5176,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "00:00",
+          "close": "01:00"
         }
       ],
       "past": [
@@ -5216,17 +5216,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "18:00"
         }
       ],
       "past": [
@@ -5262,17 +5262,17 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-24",
-          "open": "07:00",
-          "close": "14:00"
-        },
-        {
           "date": "2026-12-25",
           "closed": true
         },
         {
           "date": "2026-12-26",
           "closed": true
+        },
+        {
+          "date": "2026-12-31",
+          "open": "07:00",
+          "close": "16:00"
         }
       ],
       "past": [
