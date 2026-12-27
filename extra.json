@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:28:55+01:00",
+  "generated_at": "2026-12-27T03:50:12+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -15,10 +15,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/rostock-suedstadt-1443.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -61,10 +57,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/hagen-hohenlimburg-1480.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -120,10 +112,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -177,10 +165,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/soest-1600.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -236,10 +220,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -281,10 +261,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-spandau-1643.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -328,10 +304,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -374,10 +346,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "17:30"
@@ -419,10 +387,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/mainz-mombach-1733.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -478,10 +442,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "01:00"
@@ -536,10 +496,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2027-01-01",
           "closed": true
         }
@@ -576,10 +532,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/monheim-am-rhein-1970.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -634,10 +586,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/aachen-vaalser-str--1990.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-29",
           "open": "04:00",
@@ -698,10 +646,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -744,10 +688,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -789,10 +729,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/baden-baden-2310.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -848,10 +784,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -893,10 +825,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/steinheim-an-der-murr-2560.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -952,10 +880,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1010,10 +934,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -1056,10 +976,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1101,10 +1017,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/neckarsulm-3000.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-29",
           "open": "05:00",
@@ -1165,10 +1077,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "06:00",
           "close": "16:00"
@@ -1222,10 +1130,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/leipzig-paunsdorf-3140.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1281,10 +1185,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "06:00",
           "close": "18:00"
@@ -1338,10 +1238,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/dallgow-doeberitz-3180.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1397,10 +1293,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -1442,10 +1334,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/freiberg-haeuersteig-3300.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1501,10 +1389,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1546,10 +1430,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-koepenick-3580.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1593,10 +1473,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1638,10 +1514,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/bentwisch-3700.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1697,10 +1569,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1742,10 +1610,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/aachen-breslauer-str--4003.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -1789,10 +1653,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -1834,10 +1694,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/leipzig-heiterblick-4110.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "06:00",
@@ -1881,10 +1737,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -1926,10 +1778,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/celle-4123.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "08:00",
@@ -1985,10 +1833,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2030,10 +1874,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/dreieich-4163.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2089,10 +1929,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2146,10 +1982,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/duesseldorf-friedrichstadt-4193.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2205,10 +2037,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2251,10 +2079,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2296,10 +2120,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/garbsen-4273.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-29",
           "open": "06:00",
@@ -2360,10 +2180,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -2418,10 +2234,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "08:00",
           "close": "14:00"
@@ -2464,10 +2276,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -2509,10 +2317,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/greifswald-4333.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2568,10 +2372,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2625,10 +2425,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/heinsberg-4393.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2684,10 +2480,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -2741,10 +2533,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/dortmund-hombruch-4420.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2800,10 +2588,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -2845,10 +2629,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/kassel-wesertor-4453.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2904,10 +2684,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -2950,10 +2726,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -2995,10 +2767,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/bremerhaven-fischereihafen-4520.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3054,10 +2822,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -3099,10 +2863,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/mainz-bretzenheim-4563.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3146,10 +2906,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -3192,10 +2948,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -3237,10 +2989,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/muenchen-schwabing-freimann-4613.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3296,10 +3044,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -3354,10 +3098,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "08:00",
           "close": "16:00"
@@ -3399,10 +3139,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/limburg-4720.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3458,10 +3194,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -3503,10 +3235,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/amberg-4750.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3562,10 +3290,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -3607,10 +3331,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/schwerin-krebsfoerden-4803.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-29",
           "open": "06:00",
@@ -3658,10 +3378,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/wolfsburg-4863.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3717,10 +3433,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "08:00",
           "close": "16:00"
@@ -3775,10 +3487,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -3820,10 +3528,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/freiburg-bruehl-4950.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3879,10 +3583,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -3924,10 +3624,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/goettingen-weststadt-5060.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3983,10 +3679,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4040,10 +3732,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/wiesbaden-5093.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4099,10 +3787,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4144,10 +3828,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/heilbronn-olgastr--5190.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4191,10 +3871,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4237,10 +3913,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -4282,10 +3954,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/leonberg-6130.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4341,10 +4009,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -4386,10 +4050,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/heilbronn-neckargartacher-6220.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4433,10 +4093,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -4478,10 +4134,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/bad-rappenau-6400.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4525,10 +4177,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -4570,10 +4218,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-alt-hohenschoenhaus--6620.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "06:00",
@@ -4617,10 +4261,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4662,10 +4302,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-friedrichsfelde-6740.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4709,10 +4345,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4754,10 +4386,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/forst-7470.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4801,10 +4429,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -4846,10 +4470,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/weissenburg-7760.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4905,10 +4525,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "16:00"
@@ -4963,10 +4579,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "14:00"
@@ -5008,10 +4620,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/schwerin-muesser-holz-8340.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-29",
           "open": "06:00",
@@ -5072,10 +4680,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -5117,10 +4721,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/karlsruhe-gruenwinkel-8530.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -5176,10 +4776,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-26",
-          "closed": true
-        },
-        {
           "date": "2026-12-31",
           "open": "00:00",
           "close": "01:00"
@@ -5215,10 +4811,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/berlin-wilhelmstadt-8860.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -5261,10 +4853,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/ilsfeld-8950.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-26",
-          "closed": true
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
