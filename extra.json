@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T03:37:43+01:00",
+  "generated_at": "2026-12-30T09:19:29+01:00",
   "store_count": 789,
   "failed_count": 0,
   "stores": [
@@ -587,11 +587,6 @@
       "leaflets": [],
       "special_days": [
         {
-          "date": "2026-12-29",
-          "open": "04:00",
-          "close": "22:00"
-        },
-        {
           "date": "2026-12-31",
           "open": "07:00",
           "close": "18:00"
@@ -1017,11 +1012,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/neckarsulm-3000.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-29",
-          "open": "05:00",
-          "close": "22:00"
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -2120,11 +2110,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/garbsen-4273.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-29",
-          "open": "06:00",
-          "close": "22:00"
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -3331,11 +3316,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/schwerin-krebsfoerden-4803.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-29",
-          "open": "06:00",
-          "close": "22:00"
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
@@ -4620,11 +4600,6 @@
       "url": "https://filiale.kaufland.de/service/filiale/schwerin-muesser-holz-8340.html",
       "leaflets": [],
       "special_days": [
-        {
-          "date": "2026-12-29",
-          "open": "06:00",
-          "close": "22:00"
-        },
         {
           "date": "2026-12-31",
           "open": "07:00",
