@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T03:50:12+01:00",
+ "generated_at": "2026-12-31T09:23:31+01:00",
  "common": [
   "00010494|2026-12-25",
   "00011065|2026-12-25",
@@ -30,6 +30,7 @@
   "00376749|2026-12-25",
   "00377531|2026-12-25",
   "00379081|2026-12-25",
+  "00398271|2026-12-25",
   "00398727|2026-12-25",
   "00399121|2026-12-25",
   "00399618|2026-12-25",
@@ -65,10 +66,6 @@
   "00873779|2026-12-25",
   "00885229|2026-12-25",
   "00886341|2026-12-25",
-  "00896025|2026-12-26",
-  "00896028|2026-12-26",
-  "00896029|2026-12-26",
-  "00896031|2026-12-26",
   "00900691|2026-12-25",
   "00909662|2026-12-25",
   "00933989|2026-12-25",
@@ -78,7 +75,6 @@
   "00952294|2026-12-25",
   "00952394|2026-12-25",
   "00962475|2026-12-25",
-  "00963177|2026-12-26",
   "00964299|2026-12-25",
   "00967244|2026-12-25",
   "00967893|2026-12-25",
@@ -98,9 +94,8 @@
   "01028305|2026-12-25",
   "01035998|2026-12-25",
   "01041276|2026-12-25",
-  "01041754|2026-12-26",
-  "01043867|2026-12-26",
-  "01043869|2026-12-26",
+  "01043867|2027-01-03",
+  "01043869|2027-01-03",
   "01046170|2026-12-25",
   "01051160|2026-12-25",
   "01055081|2026-12-25",
@@ -115,12 +110,11 @@
   "01082526|2026-12-25",
   "01088564|2026-12-25",
   "01093618|2026-12-25",
-  "01096374|2026-12-26",
+  "01096374|2027-01-03",
   "01096432|2026-12-25",
   "01096597|2026-12-25",
   "01100011|2026-12-25",
   "01101906|2026-12-25",
-  "01102756|2026-12-26",
   "01103649|2026-12-25",
   "01106370|2026-12-25",
   "01106954|2026-12-25",
@@ -137,10 +131,6 @@
   "01126893|2026-12-25",
   "01130587|2026-12-25",
   "01132309|2026-12-25",
-  "01136154|2026-12-26",
-  "01139250|2026-12-26",
-  "01139762|2026-12-26",
-  "01139763|2026-12-26",
   "01139937|2026-12-25",
   "01140103|2026-12-25",
   "01140247|2026-12-25",
@@ -148,7 +138,7 @@
   "01144981|2026-12-25",
   "01146451|2026-12-25",
   "01146805|2026-12-25",
-  "01147299|2026-12-26",
+  "01147299|2027-01-03",
   "01149151|2026-12-25",
   "01149730|2026-12-25",
   "01154794|2026-12-25",
@@ -156,7 +146,6 @@
   "01160315|2026-12-25",
   "01160751|2026-12-25",
   "01161561|2026-12-25",
-  "01167095|2026-12-26",
   "01169539|2026-12-25",
   "01170541|2026-12-25",
   "01170725|2026-12-25",
@@ -164,7 +153,6 @@
   "01176236|2026-12-25",
   "01181545|2026-12-12",
   "01185923|2026-12-25",
-  "01187343|2026-12-26",
   "01187694|2026-12-25",
   "01189486|2026-12-25",
   "01199634|2026-12-25",
@@ -183,14 +171,13 @@
   "01220784|2026-12-25",
   "01220808|2026-12-25",
   "01227288|2026-12-25",
-  "01227392|2026-12-26",
+  "01227392|2027-01-03",
   "01228035|2026-12-25",
   "01228527|2026-12-25",
   "01229338|2026-12-25",
   "01229620|2026-12-25",
-  "01230536|2026-12-26",
   "01231316|2026-12-25",
-  "01237527|2026-12-26",
+  "01237527|2027-01-03",
   "01238274|2026-12-25",
   "01244270|2026-12-25",
   "01252827|2026-12-25",
@@ -198,7 +185,7 @@
   "01261582|2026-12-26",
   "01263444|2026-12-25",
   "01265508|2026-12-25",
-  "01267903|2026-12-26",
+  "01267903|2027-01-03",
   "01270364|2026-12-25",
   "01270617|2026-12-25",
   "01270639|2026-12-25",
@@ -220,7 +207,7 @@
   "01355417|2026-12-25",
   "01355433|2026-12-25",
   "01355441|2026-12-25",
-  "01355864|2026-12-26",
+  "01355864|2027-01-03",
   "01357190|2026-12-25",
   "01359119|2026-12-25",
   "01363285|2026-12-25",
@@ -233,7 +220,6 @@
   "01406121|2026-12-25",
   "01409266|2026-12-25",
   "01413677|2026-12-25",
-  "01415959|2026-12-26",
   "01416189|2026-12-25",
   "01425728|2026-12-25",
   "01426243|2026-12-25",
@@ -241,7 +227,6 @@
   "01431315|2026-12-25",
   "01437483|2026-12-25",
   "01441816|2026-12-25",
-  "01444199|2026-12-26",
   "01451152|2026-12-25",
   "01453392|2026-12-25",
   "01453446|2026-12-25",
@@ -261,17 +246,11 @@
   "01481760|2026-12-25",
   "01485998|2026-12-25",
   "01486453|2026-12-25",
-  "01495023|2026-12-26",
-  "01495097|2026-12-26",
-  "01495099|2026-12-26",
-  "01495101|2026-12-26",
-  "01495107|2026-12-26",
   "01495686|2026-12-25",
   "01496083|2026-12-12",
   "01498395|2026-12-25",
   "01502515|2026-12-25",
   "01505953|2026-12-25",
-  "01507423|2026-12-26",
   "01507953|2026-12-25",
   "01509015|2026-12-25",
   "01509550|2026-12-25",
@@ -281,14 +260,12 @@
   "01522397|2026-12-25",
   "01528373|2026-12-25",
   "01528546|2026-12-25",
-  "01529088|2026-12-26",
   "01533761|2026-12-25",
   "01534008|2026-12-25",
-  "01535389|2026-12-26",
+  "01535389|2027-01-03",
   "01536166|2026-12-25",
   "01537740|2026-12-25",
   "01544175|2026-12-25",
-  "01545751|2026-12-26",
   "01546873|2026-12-25",
   "01548798|2026-12-25",
   "01601467|2026-12-25",
@@ -362,7 +339,7 @@
   "04724484|2026-12-25",
   "05029018|2026-12-25",
   "05107115|2026-12-25",
-  "06607857|2026-12-26",
+  "06607857|2027-01-03",
   "09900277_09900638|2026-12-25",
   "09903253|2026-12-25",
   "09903881|2026-12-25",
@@ -386,7 +363,6 @@
   "20618292|2026-12-25",
   "20618300|2026-12-25",
   "20618310|2026-12-25",
-  "20618906|2026-12-26",
   "20619002|2026-12-12",
   "20619141|2026-12-12",
   "20619161|2026-12-12",
@@ -402,7 +378,7 @@
   "20620235|2026-12-25",
   "20620251|2026-12-25",
   "20625763|2026-12-25",
-  "20627022|2026-12-26",
+  "20627022|2027-01-03",
   "20664259|2026-12-25",
   "20668727|2026-12-25",
   "20670121|2026-12-25",
@@ -418,8 +394,6 @@
   "20695248|2026-12-25",
   "20699472|2026-12-25",
   "20700462|2026-12-25",
-  "20704684|2026-12-26",
-  "20704685|2026-12-26",
   "20705354|2026-12-25",
   "20706096|2026-12-25",
   "20706646|2026-12-25",
@@ -435,27 +409,23 @@
   "20711309|2026-12-25",
   "20713165|2026-12-25",
   "20714741|2026-12-25",
-  "20721732|2026-12-26",
   "20722497|2026-12-25",
   "20723393|2026-12-25",
   "20724054|2026-12-25",
   "20736685|2026-12-25",
   "20736970|2026-12-25",
-  "20741921|2026-12-26",
+  "20741921|2027-01-03",
   "20742752|2026-12-25",
-  "20745202|2026-12-26",
   "20747053|2026-12-25",
   "20751438|2026-12-25",
-  "20753060|2026-12-26",
   "20758064|2026-12-25",
-  "20758431|2026-12-26",
   "20765114|2026-12-25",
   "20765125|2026-12-25",
   "20768126|2026-12-25",
-  "20768648|2026-12-26",
-  "20769206|2026-12-26",
-  "20769207|2026-12-26",
-  "20769211|2026-12-26",
+  "20768648|2027-01-03",
+  "20769206|2027-01-03",
+  "20769207|2027-01-03",
+  "20769211|2027-01-03",
   "20773882|2026-12-25",
   "20776601|2026-12-25",
   "20778947|2026-12-25",
@@ -463,21 +433,19 @@
   "20786091|2026-12-25",
   "20787108|2026-12-25",
   "20788942|2026-12-25",
-  "20791074|2026-12-26",
+  "20791074|2027-01-03",
   "20792598|2026-12-25",
-  "20813316|2026-12-26",
   "20813930|2026-12-25",
-  "20814207|2026-12-26",
+  "20814207|2027-01-03",
   "20817241|2026-12-25",
   "20820899|2026-12-25",
-  "20821564|2026-12-26",
   "20836494|2026-12-12",
   "20836497|2026-12-12",
   "20836499|2026-12-12",
   "20836500|2026-12-12",
   "20836502|2026-12-12",
   "20836564|2026-12-25",
-  "20836596|2026-12-26",
+  "20836596|2027-01-03",
   "20839018|2026-12-25",
   "20841099|2026-12-25",
   "20841514|2026-12-12",
@@ -490,39 +458,34 @@
   "20841526|2026-12-12",
   "20841530|2026-12-25",
   "20841534|2026-12-25",
-  "20842095|2026-12-26",
-  "20842096|2026-12-26",
-  "20842097|2026-12-26",
-  "20842098|2026-12-26",
-  "20842099|2026-12-26",
-  "20842100|2026-12-26",
+  "20842095|2027-01-03",
+  "20842096|2027-01-03",
+  "20842097|2027-01-03",
+  "20842098|2027-01-03",
+  "20842099|2027-01-03",
+  "20842100|2027-01-03",
   "20848950|2026-12-25",
   "20849205|2026-12-25",
   "20850883|2026-12-25",
-  "20854782|2026-12-26",
-  "20855054|2026-12-26",
   "20857853|2026-12-25",
   "20863857|2026-12-25",
-  "20864507|2026-12-26",
-  "20865438|2026-12-26",
   "20872301|2026-12-25",
   "20878852|2026-12-25",
   "20881969|2026-12-25",
-  "20882019|2026-12-26",
   "20899686|2026-12-25",
   "20902521|2026-12-25",
   "20907766|2026-12-25",
   "20908287|2026-12-25",
   "20910271|2026-12-12",
   "20913310|2026-12-25",
-  "20916036|2026-12-26",
+  "20916036|2027-01-03",
   "20917651|2026-12-25",
   "20921513|2026-12-25",
   "20925787|2026-12-25",
   "20926300|2026-12-25",
   "20929494|2026-12-25",
   "20930737|2026-12-25",
-  "20932100|2026-12-26",
+  "20932100|2027-01-03",
   "20933776|2026-12-25",
   "20934047|2026-12-12",
   "20934048|2026-12-12",
@@ -534,66 +497,58 @@
   "20934056|2026-12-12",
   "20934058|2026-12-12",
   "20937200|2026-12-25",
-  "20937651|2026-12-26",
-  "20937652|2026-12-26",
-  "20937653|2026-12-26",
-  "20937716|2026-12-26",
-  "20937717|2026-12-26",
-  "20937718|2026-12-26",
-  "20937719|2026-12-26",
-  "20937720|2026-12-26",
+  "20937651|2027-01-03",
+  "20937652|2027-01-03",
+  "20937653|2027-01-03",
+  "20937716|2027-01-03",
+  "20937717|2027-01-03",
+  "20937718|2027-01-03",
+  "20937719|2027-01-03",
+  "20937720|2027-01-03",
   "20938130|2026-12-25",
   "20938540|2026-12-12",
   "20946691|2026-12-25",
   "20946692|2026-12-25",
-  "20952694|2026-12-26",
-  "20952704|2026-12-26",
-  "20958535|2026-12-26",
-  "20959167|2026-12-26",
+  "20952694|2027-01-03",
+  "20952704|2027-01-03",
+  "20959167|2027-01-03",
   "20960540|2026-12-12",
   "20961407|2026-12-25",
   "20961754|2026-12-25",
-  "20962077|2026-12-26",
-  "20962133|2026-12-26",
+  "20962077|2027-01-03",
+  "20962133|2027-01-03",
   "20963910|2026-12-25",
-  "20965487|2026-12-26",
-  "20965489|2026-12-26",
+  "20965487|2027-01-03",
+  "20965489|2027-01-03",
   "20965796|2026-12-25",
-  "20966531|2026-12-26",
-  "20966550|2026-12-26",
-  "20966553|2026-12-26",
+  "20966531|2027-01-03",
+  "20966550|2027-01-03",
+  "20966553|2027-01-03",
   "20966568|2026-12-12",
   "20968255|2026-12-25",
-  "20968426|2026-12-26",
+  "20968426|2027-01-03",
   "20968433|2026-12-25",
-  "20968539|2026-12-26",
+  "20968539|2027-01-03",
   "20968565|2026-12-25",
   "20969930|2026-12-25",
-  "20970006|2026-12-26",
-  "20970007|2026-12-26",
   "20970358|2026-12-25",
   "20970550|2026-12-25",
-  "20971875|2026-12-26",
-  "20971924|2026-12-26",
-  "20971925|2026-12-26",
+  "20971875|2027-01-03",
+  "20971924|2027-01-03",
+  "20971925|2027-01-03",
   "20972117|2026-12-25",
   "20974498|2026-12-25",
-  "20974500|2026-12-26",
-  "20974514|2026-12-26",
-  "20974515|2026-12-26",
-  "20974522|2026-12-26",
+  "20974514|2027-01-03",
+  "20974515|2027-01-03",
   "20974534|2026-12-25",
   "20974535|2026-12-25",
-  "20974548|2026-12-26",
-  "20974551|2026-12-26",
-  "20974576|2026-12-26",
-  "20974577|2026-12-26",
-  "20974579|2026-12-26",
-  "20974580|2026-12-26",
+  "20974576|2027-01-03",
+  "20974577|2027-01-03",
+  "20974579|2027-01-03",
+  "20974580|2027-01-03",
   "20974593|2026-12-25",
-  "20974618|2026-12-26",
-  "20974635|2026-12-26",
-  "20978003|2026-12-26",
+  "20974618|2027-01-03",
+  "20974635|2027-01-03",
   "20980147|2026-12-25",
   "20980169|2026-12-25",
   "20980170|2026-12-25",
@@ -601,46 +556,42 @@
   "20980214|2026-12-25",
   "20980660|2026-12-25",
   "20980661|2026-12-25",
-  "20980662|2026-12-26",
+  "20980662|2027-01-03",
   "20980670|2026-12-25",
   "20981640|2026-12-25",
   "20982115|2026-12-25",
-  "20983424|2026-12-26",
-  "20984914|2026-12-26",
-  "20984944|2026-12-26",
-  "20984947|2026-12-26",
-  "20985523|2026-12-26",
-  "20986058|2026-12-26",
+  "20984914|2027-01-03",
+  "20984944|2027-01-03",
+  "20984947|2027-01-03",
+  "20985523|2027-01-03",
+  "20986058|2027-01-03",
   "20986275|2026-12-25",
-  "20986794|2026-12-26",
-  "20986795|2026-12-26",
-  "20986833|2026-12-26",
+  "20986794|2027-01-03",
+  "20986795|2027-01-03",
   "20986897|2026-12-25",
-  "20987763|2026-12-26",
+  "20987763|2027-01-03",
   "20987860|2026-12-25",
   "20987893|2026-12-25",
-  "20988077|2026-12-26",
-  "20988670|2026-12-26",
-  "20989043|2026-12-26",
+  "20988077|2027-01-03",
+  "20989043|2027-01-03",
   "20989621|2026-12-25",
   "20989683|2026-12-25",
   "20990183|2026-12-25",
   "20990270|2026-12-12",
   "20990271|2026-12-12",
   "20992119|2026-12-25",
-  "20993022|2026-12-26",
+  "20993022|2027-01-03",
   "20996129|2026-12-25",
-  "20997071|2026-12-26",
-  "20998353|2026-12-26",
-  "20998365|2026-12-26",
-  "20998367|2026-12-26",
-  "20998369|2026-12-26",
-  "20998371|2026-12-26",
-  "21007854|2026-12-26",
-  "21007855|2026-12-26",
-  "21007856|2026-12-26",
-  "21007885|2026-12-26",
-  "21007886|2026-12-26",
+  "20998353|2027-01-03",
+  "20998365|2027-01-03",
+  "20998367|2027-01-03",
+  "20998369|2027-01-03",
+  "20998371|2027-01-03",
+  "21007854|2027-01-03",
+  "21007855|2027-01-03",
+  "21007856|2027-01-03",
+  "21007885|2027-01-03",
+  "21007886|2027-01-03",
   "21016557|2026-12-25"
  ],
  "products": {
@@ -826,8 +777,8 @@
    "shown_to": "2027-01-02",
    "sales_from": "2026-12-28",
    "sales_to": "2027-01-02",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050003944892_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050003944892_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/2050003944892_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/2050003944892_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.49",
    "description": "mild geräuchert, herzhaft gewürzt, aus eigener Herstellung",
    "department": "Fleisch, Geflügel, Wurst",
@@ -2226,6 +2177,24 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
+  "00398271|2026-12-25": {
+   "kl_nr": "00398271",
+   "title": "Niederl./span. Gurke, lose",
+   "subtitle": "",
+   "price": "0.59",
+   "unit": "je Stück",
+   "shown_from": "2026-12-25",
+   "shown_to": "2027-01-02",
+   "sales_from": "2027-01-02",
+   "sales_to": "2027-01-02",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4300175308243_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4300175308243_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "old_price": "1.29",
+   "description": "Kl. I",
+   "sections": [
+    "Unsere Preisknüller zum Wochenende"
+   ]
+  },
   "00398727|2026-12-25": {
    "kl_nr": "00398727",
    "title": "Ital. Rucolasalat",
@@ -2649,8 +2618,8 @@
    "shown_to": "2027-01-02",
    "sales_from": "2026-12-28",
    "sales_to": "2027-01-02",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00502302?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00502302?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4002468084000_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4002468084000_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.99",
    "base_price": "(1 kg = 6.60)",
    "description": "Doppelrahmstufe, versch. Sorten, gekühlt",
@@ -3007,78 +2976,6 @@
     "Silvester zum besten Preis"
    ]
   },
-  "00896025|2026-12-26": {
-   "kl_nr": "00896025",
-   "title": "GLASSLOCK",
-   "subtitle": "Frischhaltedose ca. 1.000 ml",
-   "price": "5.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00896025?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00896025?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 16.50",
-   "description": "> Aus getempertem Glas > Kunststoffdeckel mit Silikondichtung > Stapelbar, luft- und wasserdicht > Gefrier-, mikrowellen- und spülmaschinengeeignet > Volumen ca. 1.000 ml",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "00896028|2026-12-26": {
-   "kl_nr": "00896028",
-   "title": "GLASSLOCK",
-   "subtitle": "Frischhaltedose ca. 400 ml",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8807246005071_DE_V_9336-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8807246005071_DE_V_9336-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 10.50",
-   "description": "> Aus getempertem Glas > Kunststoffdeckel mit Silikondichtung > Stapelbar, luft- und wasserdicht > Gefrier-, mikrowellen- und spülmaschinengeeignet > Volumen ca. 400 ml",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "00896029|2026-12-26": {
-   "kl_nr": "00896029",
-   "title": "GLASSLOCK",
-   "subtitle": "Frischhaltedose ca. 1.200 ml",
-   "price": "6.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00896029?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00896029?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 16.90",
-   "description": "> Aus getempertem Glas > Kunststoffdeckel mit Silikondichtung > Stapelbar, luft- und wasserdicht > Gefrier-, mikrowellen- und spülmaschinengeeignet > Volumen ca. 1.200 ml",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "00896031|2026-12-26": {
-   "kl_nr": "00896031",
-   "title": "GLASSLOCK",
-   "subtitle": "Frischhaltedose ca. 490 ml",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8807246005279_DE_V_5744-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8807246005279_DE_V_5744-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 11.90",
-   "description": "> Aus getempertem Glas > Kunststoffdeckel mit Silikondichtung > Stapelbar, luft- und wasserdicht > Gefrier-, mikrowellen- und spülmaschinengeeignet > Volumen ca. 490 ml",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "00897629|2026-12-25": {
    "kl_nr": "00897629",
    "title": "RED BAND",
@@ -3303,24 +3200,6 @@
    "description": "Hygieneeinlagen bei Blasenschwäche, versch. Sorten",
    "sections": [
     "Unsere Preisknüller zum Wochenende"
-   ]
-  },
-  "00963177|2026-12-26": {
-   "kl_nr": "00963177",
-   "title": "EMSA",
-   "subtitle": "Folienschneider »Click & Cut«",
-   "price": "7.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/00963177_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/00963177_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 17.99",
-   "description": "> Aus Kunststoff > Für Alu- und Frischhaltefolie > Einhandbedienung > Mit Verriegelungsschalter > Größe ca. B 33 x H 6 x T 6 cm",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "00964299|2026-12-25": {
@@ -3760,31 +3639,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "01041754|2026-12-26": {
-   "kl_nr": "01041754",
-   "title": "SANITAS",
-   "subtitle": "Pulsoximeter »SPO 18«",
-   "price": "14.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01041754_P_311225?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01041754_P_311225?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Ermittlung der Sauerstoffsättigung (SpO2) > Ermittlung der Herzfrequenz (Puls) > Pulskurven-Anzeige > Inkl. Aufbewahrungstasche und Batterien",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01043867|2026-12-26": {
+  "01043867|2027-01-03": {
    "kl_nr": "01043867",
    "title": "ENERGIZER",
    "subtitle": "Knopfzellen CR2032",
    "price": "2.99",
    "unit": "je 4-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01043867?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -3794,14 +3656,14 @@
     "Nächste Woche"
    ]
   },
-  "01043869|2026-12-26": {
+  "01043869|2027-01-03": {
    "kl_nr": "01043869",
    "title": "ENERGIZER",
    "subtitle": "Knopfzellen CR2025",
    "price": "2.99",
    "unit": "je 4-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01043869?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -4093,14 +3955,14 @@
     "Molkereiprodukte, Fette"
    ]
   },
-  "01096374|2026-12-26": {
+  "01096374|2027-01-03": {
    "kl_nr": "01096374",
    "title": "VILEDA",
    "subtitle": "Sprühwischer »1-2-SPRAYmax«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01096374?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -4166,8 +4028,6 @@
    "shown_to": "2027-01-02",
    "sales_from": "2026-12-28",
    "sales_to": "2027-01-02",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/7613030700067_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/7613030700067_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "1.49",
    "base_price": "(1 kg = 5.83 - 8.32)",
    "description": "versch. Sorten",
@@ -4198,24 +4058,6 @@
     "Feinkost, Konserven",
     "Silvester zum besten Preis",
     "Jetzt sparen mit Kaufland Card XTRA"
-   ]
-  },
-  "01102756|2026-12-26": {
-   "kl_nr": "01102756",
-   "title": "SANITAS",
-   "subtitle": "Blutdruckmessgerät »SBC 15«",
-   "price": "12.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4211125650490_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4211125650490_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "24.99",
-   "description": "> Für Handgelenksumfänge von 14 bis 19,5 cm > Einstufung der Messergebnisse mit Farbskala > Arrhythmie-Erkennung > 2 x 60 Speicherplätze > Inkl. Aufbewahrungsbox und Batterien",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01103649|2026-12-25": {
@@ -4538,75 +4380,6 @@
     "Silvester zum besten Preis"
    ]
   },
-  "01136154|2026-12-26": {
-   "kl_nr": "01136154",
-   "title": "SANITAS",
-   "subtitle": "Infrarotlampe »SIL 06«",
-   "price": "12.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4211125106256_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4211125106256_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Schirm 5-stufig neigungsverstellbar > Dauerstufe > 100 W > Inkl. Schutzbrille",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01139250|2026-12-26": {
-   "kl_nr": "01139250",
-   "title": "CURVER",
-   "subtitle": "Mikrowellen-Dose ca. 0,9 l",
-   "price": "2.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01139250?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01139250?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 5.99",
-   "description": "> Aus Kunststoff > Mit Henkel > Mit 4 Clip-Verschlüssen und Dampfablassventil > 100 % luft- und wasserdicht > Spülmaschinengeeignet > Fassungsvermögen ca. 0,9 l",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01139762|2026-12-26": {
-   "kl_nr": "01139762",
-   "title": "CURVER",
-   "subtitle": "Mikrowellen-Dampfgarer ca. 1,1 l",
-   "price": "2.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01139762c?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01139762c?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Kunststoff > Mit 4 Clip-Verschlüssen und Dampfablassventil > 100 % luft- und wasserdicht > Mit Einsatz zum Dampfgaren > Spülmaschinengeeignet > Fassungsvermögen ca. 1,1 l",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01139763|2026-12-26": {
-   "kl_nr": "01139763",
-   "title": "CURVER",
-   "subtitle": "Mikrowellen-Multikocher ca. 3 l",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01139763e?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01139763e?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Kunststoff > Mit 4 Clip-Verschlüssen und Dampfablassventil > 100 % luft- und wasserdicht > Mit 2 Dampfgar-Einsätzen und Gardeckel > Spülmaschinengeeignet > Fassungsvermögen ca. 3 l",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01139937|2026-12-25": {
    "kl_nr": "01139937",
    "title": "Marokk./chil. Avocado, lose",
@@ -4769,14 +4542,14 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "01147299|2026-12-26": {
+  "01147299|2027-01-03": {
    "kl_nr": "01147299",
    "title": "VILEDA",
    "subtitle": "Ersatz-Wischbezug »Spray&Clean« (1-2-SPRAYmax)",
    "price": "5.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01147299?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -4944,24 +4717,6 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "01167095|2026-12-26": {
-   "kl_nr": "01167095",
-   "title": "ROTHO",
-   "subtitle": "Kühlschrank-Organizer-Set »Loft«",
-   "price": "6.99",
-   "unit": "je 3-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01276463_P_331392?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01276463_P_331392?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 13.49",
-   "description": "> Aus Kunststoff > Volumen ca. 1,6, 3,1 und 5 l > Größen ca. B 7,5/14/22 x H 9 x T 31 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01169539|2026-12-25": {
    "kl_nr": "01169539",
    "title": "K-CLASSIC",
@@ -5104,23 +4859,6 @@
    "sections": [
     "Feinkost, Konserven",
     "Silvester zum besten Preis"
-   ]
-  },
-  "01187343|2026-12-26": {
-   "kl_nr": "01187343",
-   "title": "CURVER",
-   "subtitle": "Mikrowellen-Dampfgarer ca. 1,6 l",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01187343a-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01187343a-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Kunststoff > Mit 4 Clip-Verschlüssen und Dampfablassventil > 100 % luft- und wasserdicht > Mit Einsatz zum Dampfgaren > Spülmaschinengeeignet > Fassungsvermögen ca. 1,6 l",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01187694|2026-12-25": {
@@ -5532,14 +5270,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "01227392|2026-12-26": {
+  "01227392|2027-01-03": {
    "kl_nr": "01227392",
    "title": "ENERGIZER",
    "subtitle": "Batterien AA oder AAA »Max«",
    "price": "6.99",
    "unit": "je 20-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01227392_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -5630,23 +5368,6 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "01230536|2026-12-26": {
-   "kl_nr": "01230536",
-   "title": "SANITAS",
-   "subtitle": "Fuß-Massagegerät »SFM 34«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066299645106_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066299645106_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Mit 6 rotierenden Massageköpfen > Oberfläche aus atmungsaktivem Mesh > Mit Wärmefunktion > Bequem mit dem Fuß bedienbar > 25 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01231316|2026-12-25": {
    "kl_nr": "01231316",
    "title": "WECO",
@@ -5666,18 +5387,18 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "01237527|2026-12-26": {
+  "01237527|2027-01-03": {
    "kl_nr": "01237527",
    "title": "MEDIARANGE",
    "subtitle": "Speicherkarte microSDXC 128 GB",
    "price": "17.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260459613633_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260459613633_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260459613633_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260459613633_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 29.99",
    "description": "> Geschwindigkeit: UHS-1, Klasse 10 > Lesegeschwindigkeit bis zu 80 MB/s > Schreibgeschwindigkeit min. 10 MB/s > Inkl. SD-Karten-Adapter",
    "sections": [
@@ -5818,14 +5539,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "01267903|2026-12-26": {
+  "01267903|2027-01-03": {
    "kl_nr": "01267903",
    "title": "ONE FOR ALL",
    "subtitle": "TV-Wandhalterung »WM2451«",
    "price": "17.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01267903a?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -6302,14 +6023,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "01355864|2026-12-26": {
+  "01355864|2027-01-03": {
    "kl_nr": "01355864",
    "title": "BOSCH",
    "subtitle": "2-in-1-Akkustaubsauger »BCHF2BST«",
    "price": "84.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01355864_P_336180?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -6581,8 +6302,6 @@
    "shown_to": "2027-01-02",
    "sales_from": "2026-12-28",
    "sales_to": "2027-01-02",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367227868_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4063367227868_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "base_price": "(1 kg = 6.87)",
    "description": "aus dem Schenkelfleisch geschnitten, zum Braten, gekühlt",
    "department": "Fleisch, Geflügel, Wurst",
@@ -6647,23 +6366,6 @@
    "description": "im eigenen Saft (Abtropfgewicht 150 g) oder in Sonnenblumenöl",
    "sections": [
     "Unsere Preisknüller zum Wochenende"
-   ]
-  },
-  "01415959|2026-12-26": {
-   "kl_nr": "01415959",
-   "title": "SANITAS",
-   "subtitle": "Fuß-Sprudelbad »SFB 07«",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066299632342_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066299632342_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Vibrations- und Sprudelmassage > Wassertemperierung einstellbar > Abnehmbarer Spritzschutz > 60 W > Inkl. Massageaufsatz",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01416189|2026-12-25": {
@@ -6845,24 +6547,6 @@
    "sections": [
     "Getränke, Spirituosen",
     "Getränke zum besten Preis"
-   ]
-  },
-  "01444199|2026-12-26": {
-   "kl_nr": "01444199",
-   "title": "SNIPS",
-   "subtitle": "Salatschleuder »Wash & Dry«",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8001136904028_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8001136904028_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 9.95",
-   "description": "> Aus Kunststoff > Deckel mit Drehknopf > Öffnungen zum Wassereinlassen und -abgießen > Herausnehmbarer Abtropfkorb > Spülmaschinengeeignet > Größe ca. Ø 20 x 27 cm (ca. 3 l)",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01451152|2026-12-25": {
@@ -7278,95 +6962,6 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "01495023|2026-12-26": {
-   "kl_nr": "01495023",
-   "title": "TEFAL",
-   "subtitle": "Pfanne »Jamie Oliver« ca. Ø 20 cm",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495023_P_634280?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01495023_P_634280?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 39.99",
-   "description": "> Aus Edelstahl > Mit 2-fach-Titanium-Antihaftversiegelung > Mit Thermo-Signal™-Temperaturindikator > Genieteter Komfortgriff mit Silikoneinlage > Für alle Herdarten und Backofen (bis 175 °C) > Spülmaschinengeeignet > Größe ca. Ø 20 x 5 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01495097|2026-12-26": {
-   "kl_nr": "01495097",
-   "title": "TEFAL",
-   "subtitle": "Pfanne »Jamie Oliver« ca. Ø 24 cm",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495097_P_634281?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01495097_P_634281?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 51.99",
-   "description": "> Aus Edelstahl > Mit 2-fach-Titanium-Antihaftversiegelung > Mit Thermo-Signal™-Temperaturindikator > Genieteter Komfortgriff mit Silikoneinlage > Für alle Herdarten und Backofen (bis 175 °C) > Spülmaschinengeeignet > Größe ca. Ø 24 x 5 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01495099|2026-12-26": {
-   "kl_nr": "01495099",
-   "title": "TEFAL",
-   "subtitle": "Intelligenter Kontaktgrill »OptiGrill GC7058«",
-   "price": "79.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495099_P_608294?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01495099_P_608294?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Steak auf den Punkt gegart > Automatisch von rare bis well done > Misst die Dicke und passt die Grillzeit an > Lichtindikator zeigt den Gargrad an > 6 automatische Programme wie Fisch, Sandwiches > Manueller Modus und Auftaufunktion > Platte und Saftauffang spülmaschinengeeignet > 2.000 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01495101|2026-12-26": {
-   "kl_nr": "01495101",
-   "title": "TEFAL",
-   "subtitle": "Pfanne »Jamie Oliver« ca. Ø 28 cm",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495101_P_634282?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01495101_P_634282?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 59.99",
-   "description": "> Aus Edelstahl > Mit 2-fach-Titanium-Antihaftversiegelung > Mit Thermo-Signal™-Temperaturindikator > Genieteter Komfortgriff mit Silikoneinlage > Für alle Herdarten und Backofen (bis 175 °C) > Spülmaschinengeeignet > Größe ca. Ø 28 x 5 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "01495107|2026-12-26": {
-   "kl_nr": "01495107",
-   "title": "TEFAL",
-   "subtitle": "Wokpfanne »Jamie Oliver« ca. Ø 30 cm",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/01495107_P_634284?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/01495107_P_634284?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 59.99",
-   "description": "> Aus Edelstahl > Mit 2-fach-Titanium-Antihaftversiegelung > Mit Thermo-Signal™-Temperaturindikator > Genieteter Komfortgriff mit Silikoneinlage > Für alle Herdarten und Backofen (bis 175 °C) > Spülmaschinengeeignet > Größe ca. Ø 28 x 9 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01495686|2026-12-25": {
    "kl_nr": "01495686",
    "title": "ÜLTJE",
@@ -7485,23 +7080,6 @@
    "sections": [
     "Kaffee, Tee, Süßwaren, Knabberartikel",
     "Silvester zum besten Preis"
-   ]
-  },
-  "01507423|2026-12-26": {
-   "kl_nr": "01507423",
-   "title": "KRUPS",
-   "subtitle": "Nescafé Dolce Gusto Piccolo XS »KP1A3B«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3016661159121_DE_V_4873-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3016661159121_DE_V_4873-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Pumpendruck 15 bar > Höhenverstellbare Abstellfläche > Abnehmbarer Wassertank ca. 0,8 l > Abschaltautomatik > Max. 1.500 W > Größe ca. B 14 x H 27 x T 26 cm",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01507953|2026-12-25": {
@@ -7707,24 +7285,6 @@
     "Fisch"
    ]
   },
-  "01529088|2026-12-26": {
-   "kl_nr": "01529088",
-   "title": "SHARP",
-   "subtitle": "Mikrowelle »YC-MS181AE B«",
-   "price": "64.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4550556103954_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4550556103954_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "card_price": "59.99",
-   "description": "> Garraum ca. 18 l mit LED-Beleuchtung > Glas-Drehteller ca. Ø 24,5 cm > 5 Mikrowellenstufen inkl. Auftauen > 35-min-Zeitschaltuhr > Sehr einfache Bedienung über 2 Drehschalter > 700 W > Größe ca. B 44 x H 24 x T 33 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "01533761|2026-12-25": {
    "kl_nr": "01533761",
    "title": "RIEMERSCHMID",
@@ -7767,14 +7327,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "01535389|2026-12-26": {
+  "01535389|2027-01-03": {
    "kl_nr": "01535389",
    "title": "LEIFHEIT",
    "subtitle": "Dampfreiniger »CleanTenso Power«",
    "price": "59.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006501119407_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -7866,24 +7426,6 @@
    "department": "Drogerie, Tiernahrung",
    "sections": [
     "Drogerie, Tiernahrung"
-   ]
-  },
-  "01545751|2026-12-26": {
-   "kl_nr": "01545751",
-   "title": "NUR DIE",
-   "subtitle": "Herren-Socken",
-   "price": "9.99",
-   "unit": "je 6 Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4058401261847_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4058401261847_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 14.99",
-   "description": "> Aus Baumwolle und Polyamid > Hautsympathisch und atmungsaktiv > Komfortbund ohne Gummifäden > Versch. Farben > Größen 39/42 - 43/46",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "01546873|2026-12-25": {
@@ -8314,8 +7856,8 @@
    "shown_to": "2027-01-02",
    "sales_from": "2026-12-28",
    "sales_to": "2027-01-02",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/02143303?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/02143303?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5202795130022_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5202795130022_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "20.99",
    "base_price": "(1 l = 18.56)",
    "description": "griech. Branntweinspezialität, 40 Vol. %",
@@ -9603,14 +9145,14 @@
     "Drogerie, Tiernahrung"
    ]
   },
-  "06607857|2026-12-26": {
+  "06607857|2027-01-03": {
    "kl_nr": "06607857",
    "title": "VILEDA",
    "subtitle": "Bodenwischer »WISCHMAT EXTRA«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE06607857-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -10043,23 +9585,6 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20618906|2026-12-26": {
-   "kl_nr": "20618906",
-   "title": "SEVERIN",
-   "subtitle": "Allesschneider »AS 3912«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20618906_P_949474?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20618906_P_949474?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Zusammenklappbare Grundplatte > Mit Fingerschutz und Sicherheitsschalter > Messer aus rostfreiem Edelstahl > Abnehmbare Edelstahlklinge ca. Ø 17 cm > Schnittstärke einstellbar von 0 bis 15 mm > 100 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20619002|2026-12-12": {
    "kl_nr": "20619002",
    "title": "COMET",
@@ -10327,18 +9852,18 @@
     "Unsere Knüller"
    ]
   },
-  "20627022|2026-12-26": {
+  "20627022|2027-01-03": {
    "kl_nr": "20627022",
    "title": "DENVER",
    "subtitle": "Smartwatch »SWC-156 MK2«",
    "price": "8.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751089817_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706751089817_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751089817_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/5706751089817_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "9.99",
    "card_price": "6.99",
    "description": "> Touchscreen 1,44 Zoll > Sensor für Herzfrequenz > Sportmodus für Laufen, Fußball, Radfahren etc. > Mit Schrittzähler und Schlaftracking > Anruf- und Benachrichtigungsfunktion > Freisprechmikrofon und Lautsprecher integriert > Steuerung der Musikwiedergabe vom Handy > Verbindung mit dem Handy per Bluetooth > Kompatibel mit iOS und Android > Inkl. USB-Ladekabel",
@@ -10703,42 +10228,6 @@
     "Nächste Woche"
    ]
   },
-  "20704684|2026-12-26": {
-   "kl_nr": "20704684",
-   "title": "PHILIPS",
-   "subtitle": "Nasenhaartrimmer »NT2650/16«",
-   "price": "12.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20704684_P_1066302?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20704684_P_1066302?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 14.99",
-   "description": "> Für Nasen- und Ohrenhaare > Müheloses Trimmen aus jedem Winkel > Vollständig abwaschbar > Inkl. Batterie",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20704685|2026-12-26": {
-   "kl_nr": "20704685",
-   "title": "PHILIPS",
-   "subtitle": "Rotationsrasierer »S1134/00«",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8720689024846_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8720689024846_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 39.99",
-   "description": "> Für Gesichts- und Kopfrasur > 3D-Flex-Scherköpfe > PowerCut-Schersystem > Mit selbstschärfenden Klingen > Wasserdicht (IPX7) > Mit Akkustandanzeige > Akkulaufzeit bis zu 30 min > Inkl. Schutzkappe",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20705354|2026-12-25": {
    "kl_nr": "20705354",
    "title": "KESPER",
@@ -11014,24 +10503,6 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "20721732|2026-12-26": {
-   "kl_nr": "20721732",
-   "title": "SOEHNLE",
-   "subtitle": "Digitale Personenwaage »Style Sense Compact 100«",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006501638502_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4006501638502_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 17.99",
-   "description": "> Kompaktes, extraflaches Design > Oberfläche aus extrastarkem Sicherheitsglas > Gut lesbare LCD-Anzeige mit großen Ziffern > Wiegebereich bis 180 kg (in 100-g-Schritten) > Einheiten umschaltbar (kg, lb und st) > Einschaltautomatik beim Betreten (Step On) > Abschaltautomatik > Standsicher dank rutschhemmender Füße > Größe ca. B/T 25 x H 1,8 cm > Inkl. Batterien",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20722497|2026-12-25": {
    "kl_nr": "20722497",
    "title": "AHEAD",
@@ -11178,14 +10649,14 @@
     "Unsere Knüller"
    ]
   },
-  "20741921|2026-12-26": {
+  "20741921|2027-01-03": {
    "kl_nr": "20741921",
    "title": "DENVER",
    "subtitle": "TWS-In-Ear-Kopfhörer »TWE-48«",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20741921_P_1146889?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11266,23 +10737,6 @@
     "Markenartikel in Bio-Qualität"
    ]
   },
-  "20745202|2026-12-26": {
-   "kl_nr": "20745202",
-   "title": "CARRERA",
-   "subtitle": "Haartrockner »02464«",
-   "price": "14.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805024649_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017805024649_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Griff klappbar > 2 Gebläse- und 2 Heizstufen + Kaltstufe > Mit Stylingdüse und Diffusor > Kabel mit Aufhängeöse ca. 1,8 m > 2.000 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20747053|2026-12-25": {
    "kl_nr": "20747053",
    "title": "K-CLASSIC",
@@ -11323,23 +10777,6 @@
     "Kaffee, Tee, Süßwaren, Knabberartikel"
    ]
   },
-  "20753060|2026-12-26": {
-   "kl_nr": "20753060",
-   "title": "SEVERIN",
-   "subtitle": "Allesschneider »AS 9578«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4008146045868_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4008146045868_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Zusammenklappbare Grundplatte > Abnehmbare Edelstahlklinge > Schnittstärke einstellbar von 0 bis 15 mm > Sicherheits-Tast-Schalter > Gleitschlitten mit Fingerschutz > Restehalter > 100 W",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20758064|2026-12-25": {
    "kl_nr": "20758064",
    "title": "GLADE",
@@ -11358,24 +10795,6 @@
    "department": "Drogerie, Tiernahrung",
    "sections": [
     "Drogerie, Tiernahrung"
-   ]
-  },
-  "20758431|2026-12-26": {
-   "kl_nr": "20758431",
-   "title": "PHILIPS",
-   "subtitle": "Heißluftfritteuse »Airfryer NA110/00«",
-   "price": "49.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20758431_P_1524976?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20758431_P_1524976?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 89.99",
-   "description": "> RapidAir-Technologie > 12 Zubereitungsmethoden in einem Gerät > Einstellbare Temperatur 80 bis 200 °C > Timer bis 60 min > Fassungsvermögen ca. 3,2 l (ca. 400 g Pommes) > Antihaftbeschichteter Korb spülmaschinengeeignet > Anti-Rutsch-Füße > Größe ca. B/T 32 x H 31 cm > 1.300 W",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20765114|2026-12-25": {
@@ -11436,14 +10855,14 @@
     "Getränke zum besten Preis"
    ]
   },
-  "20768648|2026-12-26": {
+  "20768648|2027-01-03": {
    "kl_nr": "20768648",
    "title": "MEBUS",
    "subtitle": "LED-Stirnleuchte »37653«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805376533_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11454,14 +10873,14 @@
     "Nächste Woche"
    ]
   },
-  "20769206|2026-12-26": {
+  "20769206|2027-01-03": {
    "kl_nr": "20769206",
    "title": "DENVER",
    "subtitle": "Bluetooth-Lautsprecher »BTL-360BK«",
    "price": "12.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751080043_DE_V_0901-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11471,14 +10890,14 @@
     "Nächste Woche"
    ]
   },
-  "20769207|2026-12-26": {
+  "20769207|2027-01-03": {
    "kl_nr": "20769207",
    "title": "DENVER",
    "subtitle": "Soundbar »DSB-4030K«",
    "price": "39.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751080128_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11488,14 +10907,14 @@
     "Nächste Woche"
    ]
   },
-  "20769211|2026-12-26": {
+  "20769211|2027-01-03": {
    "kl_nr": "20769211",
    "title": "DENVER",
    "subtitle": "TWS-In-Ear-Kopfhörer »TWE-48«",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5706751080012_DE_V_2512-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11676,14 +11095,14 @@
     "Jetzt sparen mit Kaufland Card XTRA"
    ]
   },
-  "20791074|2026-12-26": {
+  "20791074|2027-01-03": {
    "kl_nr": "20791074",
    "title": "MEDIASHOP",
    "subtitle": "Multi-Oberflächenreiniger »pure100 MagicShine",
    "price": "14.99",
    "unit": "je 300-g-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20791074-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11775,23 +11194,6 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20813316|2026-12-26": {
-   "kl_nr": "20813316",
-   "title": "KRUPS",
-   "subtitle": "Nescafé Dolce Gusto Piccolo XS »KP1A31«",
-   "price": "29.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20813316-P_V_0544?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/DE20813316-P_V_0544?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Pumpendruck 15 bar > Höhenverstellbare Abstellfläche > Abnehmbarer Wassertank ca. 0,8 l > Abschaltautomatik > Max. 1.500 W > Größe ca. B 14 x H 28 x T 26 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20813930|2026-12-25": {
    "kl_nr": "20813930",
    "title": "ROTKÄPPCHEN",
@@ -11813,14 +11215,14 @@
     "Getränke zum besten Preis"
    ]
   },
-  "20814207|2026-12-26": {
+  "20814207|2027-01-03": {
    "kl_nr": "20814207",
    "title": "",
    "subtitle": "Stielseiher faltbar",
    "price": "1.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4063367672507_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -11868,24 +11270,6 @@
    "description": "nach isländischer Art, natur, gekühlt",
    "sections": [
     "Unsere Preisknüller zum Wochenende"
-   ]
-  },
-  "20821564|2026-12-26": {
-   "kl_nr": "20821564",
-   "title": "MEBUS",
-   "subtitle": "Wetterstation »11364«",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805113640_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017805113640_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 24.99",
-   "description": "> Innen- und Außenthermometer > Anzeige von Tag, Monat und Wochentag > Weckfunktion > Inkl. Funksensor und Batterien",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20836494|2026-12-12": {
@@ -11993,14 +11377,14 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20836596|2026-12-26": {
+  "20836596|2027-01-03": {
    "kl_nr": "20836596",
    "title": "",
    "subtitle": "Eimer faltbar 10 l",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20836596_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12223,14 +11607,14 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20842095|2026-12-26": {
+  "20842095|2027-01-03": {
    "kl_nr": "20842095",
    "title": "LEIFHEIT",
    "subtitle": "Staubwedel »Superduster XL«",
    "price": "6.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20842095b?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12241,14 +11625,14 @@
     "Nächste Woche"
    ]
   },
-  "20842096|2026-12-26": {
+  "20842096|2027-01-03": {
    "kl_nr": "20842096",
    "title": "LEIFHEIT",
    "subtitle": "Staubbezug »Superduster XL«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006501412522_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12259,14 +11643,14 @@
     "Nächste Woche"
    ]
   },
-  "20842097|2026-12-26": {
+  "20842097|2027-01-03": {
    "kl_nr": "20842097",
    "title": "LEIFHEIT",
    "subtitle": "Staubwedel »Superduster«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006501412515_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12277,14 +11661,14 @@
     "Nächste Woche"
    ]
   },
-  "20842098|2026-12-26": {
+  "20842098|2027-01-03": {
    "kl_nr": "20842098",
    "title": "LEIFHEIT",
    "subtitle": "Staubbezug »Superduster«",
    "price": "2.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4006501412539_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12295,14 +11679,14 @@
     "Nächste Woche"
    ]
   },
-  "20842099|2026-12-26": {
+  "20842099|2027-01-03": {
    "kl_nr": "20842099",
    "title": "LEIFHEIT",
    "subtitle": "Staubwischer »Superduster Floor«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20842099-P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12313,14 +11697,14 @@
     "Nächste Woche"
    ]
   },
-  "20842100|2026-12-26": {
+  "20842100|2027-01-03": {
    "kl_nr": "20842100",
    "title": "LEIFHEIT",
    "subtitle": "Staubbezug »Superduster Floor M«",
    "price": "6.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20842100-P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -12505,40 +11889,6 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20854782|2026-12-26": {
-   "kl_nr": "20854782",
-   "title": "SANITAS",
-   "subtitle": "Oberarm-Blutdruckmessgerät »SBM 15«",
-   "price": "14.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066299609832_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066299609832_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Manschette für Oberarmumfänge von 22 bis 42 cm > Automatische Blutdruck- und Pulsmessung > Einstufung der Messergebnisse > Warnt vor evtl. Herzrhythmusstörungen > Inkl. Batterien",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20855054|2026-12-26": {
-   "kl_nr": "20855054",
-   "title": "SANITAS",
-   "subtitle": "Inhalator »SIH 08«",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/6970229253911_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/6970229253911_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Zur Behandlung der oberen und unteren Atemwege > Hoher Anteil an lungengängigen Partikeln > Partikelgröße (MMAD) 4,12 μm > Inkl. Aufbewahrungstasche",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20857853|2026-12-25": {
    "kl_nr": "20857853",
    "title": "VITA COCO",
@@ -12575,42 +11925,6 @@
    "sections": [
     "Fisch",
     "Silvester zum besten Preis"
-   ]
-  },
-  "20864507|2026-12-26": {
-   "kl_nr": "20864507",
-   "title": "PIERRE CARDIN",
-   "subtitle": "Herren-Retroshorts",
-   "price": "6.99",
-   "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3614002117573_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3614002117573_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 12.99",
-   "description": "> Aus Baumwolle und Elastan > Größen M - XXL",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20865438|2026-12-26": {
-   "kl_nr": "20865438",
-   "title": "PHILIPS",
-   "subtitle": "Bodygroomer »MG 3920/15«",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8720689026543_DE_V_1907-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8720689026543_DE_V_1907-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 34.99",
-   "description": "> 7 in 1: Zum Trimmen, Schneiden und Stylen > Für Gesicht, Haar und Körper > 7 Aufsätze inkl. Nasen- und Ohrhaartrimmer > Aufsätze abwaschbar > Selbstschärfende Klingen > Klingen mit abgerundeten Spitzen > Längeneinstellungen 0,5 - 12 mm > Akku-Laufzeit bis zu 60 min > LED-Ladestandsanzeige > USB-A-Ladeanschluss > Inkl. Tasche und Reinigungsbürste",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20872301|2026-12-25": {
@@ -12671,24 +11985,6 @@
    "sections": [
     "Getränke, Spirituosen",
     "Getränke zum besten Preis"
-   ]
-  },
-  "20882019|2026-12-26": {
-   "kl_nr": "20882019",
-   "title": "PHILIPS",
-   "subtitle": "Bartschneider »BT3615/15«",
-   "price": "19.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8720689029322_DE_V_1209-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8720689029322_DE_V_1209-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 34.99",
-   "description": "> Selbstschärfende Klingen > Klingen mit abgerundeten Spitzen > 20 Schnittlängen einstellbar (0,5 - 20 mm) > Lift-&-Trimm-Kämme heben das Haar an > Abwaschbar > Akku-Laufzeit bis zu 60 min > LED-Ladestandsanzeige > USB-A-Ladeanschluss > Inkl. Reinigungsbürste",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20890357|2026-12-25": {
@@ -12901,14 +12197,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "20916036|2026-12-26": {
+  "20916036|2027-01-03": {
    "kl_nr": "20916036",
    "title": "W5",
    "subtitle": "Kleiderbügel",
    "price": "3.49",
    "unit": "je 10-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627782176_DE_V_0085-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13105,14 +12401,14 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20932100|2026-12-26": {
+  "20932100|2027-01-03": {
    "kl_nr": "20932100",
    "title": "",
    "subtitle": "Aufbewahrungsregal mit 2 Boxen",
    "price": "29.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/5705868149223_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13313,14 +12609,14 @@
     "Getränke zum besten Preis"
    ]
   },
-  "20937651|2026-12-26": {
+  "20937651|2027-01-03": {
    "kl_nr": "20937651",
    "title": "",
    "subtitle": "Geschirrabtropfkorb faltbar",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937651_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13330,14 +12626,14 @@
     "Nächste Woche"
    ]
   },
-  "20937652|2026-12-26": {
+  "20937652|2027-01-03": {
    "kl_nr": "20937652",
    "title": "",
    "subtitle": "Korb faltbar",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937652_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13347,14 +12643,14 @@
     "Nächste Woche"
    ]
   },
-  "20937653|2026-12-26": {
+  "20937653|2027-01-03": {
    "kl_nr": "20937653",
    "title": "",
    "subtitle": "Eimer faltbar 5 l",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937653_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13364,14 +12660,14 @@
     "Nächste Woche"
    ]
   },
-  "20937716|2026-12-26": {
+  "20937716|2027-01-03": {
    "kl_nr": "20937716",
    "title": "",
    "subtitle": "Universalwanne faltbar",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937716_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13381,13 +12677,13 @@
     "Nächste Woche"
    ]
   },
-  "20937717|2026-12-26": {
+  "20937717|2027-01-03": {
    "kl_nr": "20937717",
    "title": "",
    "subtitle": "Küchensieb faltbar",
    "price": "1.99",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937717_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13397,14 +12693,14 @@
     "Nächste Woche"
    ]
   },
-  "20937718|2026-12-26": {
+  "20937718|2027-01-03": {
    "kl_nr": "20937718",
    "title": "",
    "subtitle": "Salatschleuder faltbar",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937718_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13414,14 +12710,14 @@
     "Nächste Woche"
    ]
   },
-  "20937719|2026-12-26": {
+  "20937719|2027-01-03": {
    "kl_nr": "20937719",
    "title": "",
    "subtitle": "Abfalleimer faltbar",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937719_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13431,14 +12727,14 @@
     "Nächste Woche"
    ]
   },
-  "20937720|2026-12-26": {
+  "20937720|2027-01-03": {
    "kl_nr": "20937720",
    "title": "",
    "subtitle": "Abfalleimer faltbar",
    "price": "9.99",
    "unit": "> Größe ca. B 30 x H 24 x T 29 cm je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20937720_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13522,14 +12818,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20952694|2026-12-26": {
+  "20952694|2027-01-03": {
    "kl_nr": "20952694",
    "title": "UNDER ARMOUR",
    "subtitle": "Herren-Quarter-Socken",
    "price": "8.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20952694-P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13539,14 +12835,14 @@
     "Nächste Woche"
    ]
   },
-  "20952704|2026-12-26": {
+  "20952704|2027-01-03": {
    "kl_nr": "20952704",
    "title": "UNDER ARMOUR",
    "subtitle": "Herren-Crew-Socken",
    "price": "8.99",
    "unit": "je 3 Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE20952704-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13556,31 +12852,14 @@
     "Nächste Woche"
    ]
   },
-  "20958535|2026-12-26": {
-   "kl_nr": "20958535",
-   "title": "GOURMETMAXX",
-   "subtitle": "Frischhaltedosen-Set",
-   "price": "7.99",
-   "unit": "je 17-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4067522104384_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4067522104384_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Kunststoff > Zum Einfrieren, Erwärmen und Transportieren > Temperaturbeständig von -20 bis 100 °C > Gefrier-, mikrowellen- und spülmaschinengeeignet > Platzsparend ineinander nestbar > Fassungsvermögen von 180 bis 2.100 ml",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20959167|2026-12-26": {
+  "20959167|2027-01-03": {
    "kl_nr": "20959167",
    "title": "PARKSIDE PERFORMANCE®",
    "subtitle": "Herren-Arbeitsbundhose Softshell",
    "price": "19.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20959167_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13644,32 +12923,32 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "20962077|2026-12-26": {
+  "20962077|2027-01-03": {
    "kl_nr": "20962077",
    "title": "MEDIARANGE",
    "subtitle": "USB-Stick »MR918«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260283118878_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260283118878_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260283118878_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260283118878_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 22.99",
    "description": "> Aluminiumgehäuse > Mit Schiebemechanismus > Kapazität 128 GB > USB 3.2 Gen1",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20962133|2026-12-26": {
+  "20962133|2027-01-03": {
    "kl_nr": "20962133",
    "title": "SAMSUNG",
    "subtitle": "UHD-Smart-TV 58 Zoll »GU58U8079HUXZG«",
    "price": "399.00",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20962133_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13738,14 +13017,14 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20965487|2026-12-26": {
+  "20965487|2027-01-03": {
    "kl_nr": "20965487",
    "title": "CRIVIT®",
    "subtitle": "Damen-Trekkingstiefel",
    "price": "19.99",
    "unit": "je Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20965487_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13755,14 +13034,14 @@
     "Nächste Woche"
    ]
   },
-  "20965489|2026-12-26": {
+  "20965489|2027-01-03": {
    "kl_nr": "20965489",
    "title": "CRIVIT®",
    "subtitle": "Herren-Leder-Trekkingstiefel",
    "price": "19.99",
    "unit": "je Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20965489_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13937,14 +13216,14 @@
     "Feuerwerks-Artikel von Pyroland"
    ]
   },
-  "20966531|2026-12-26": {
+  "20966531|2027-01-03": {
    "kl_nr": "20966531",
    "title": "FONTASTIC",
    "subtitle": "Ladegerät 20 W",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20966531_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13954,14 +13233,14 @@
     "Nächste Woche"
    ]
   },
-  "20966550|2026-12-26": {
+  "20966550|2027-01-03": {
    "kl_nr": "20966550",
    "title": "FONTASTIC",
    "subtitle": "Ladegerät 35 W",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20966550_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -13971,14 +13250,14 @@
     "Nächste Woche"
    ]
   },
-  "20966553|2026-12-26": {
+  "20966553|2027-01-03": {
    "kl_nr": "20966553",
    "title": "FONTASTIC",
    "subtitle": "Ladegerät 65 W",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20966553_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14103,14 +13382,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20968426|2026-12-26": {
+  "20968426|2027-01-03": {
    "kl_nr": "20968426",
    "title": "CRIVIT®",
    "subtitle": "Herren-Thermo-Funktionshose",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20968426_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14139,14 +13418,14 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "20968539|2026-12-26": {
+  "20968539|2027-01-03": {
    "kl_nr": "20968539",
    "title": "CRIVIT®",
    "subtitle": "Damen-Thermo-Funktionstights",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20968539_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14197,40 +13476,6 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20970006|2026-12-26": {
-   "kl_nr": "20970006",
-   "title": "",
-   "subtitle": "Emaille-Minitopf (ca. 450 ml)",
-   "price": "3.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20970007_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20970007_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus emailliertem Karbonstahl > Mit Deckel > Für alle Herdarten und Backofen geeignet > Spülmaschinengeeignet > Fassungsvermögen ca. 450 ml > Größe ca. Ø 12 x 6,5 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20970007|2026-12-26": {
-   "kl_nr": "20970007",
-   "title": "",
-   "subtitle": "Emaille-Minitopf (ca. 700 ml)",
-   "price": "4.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20970007_Internet-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20970007_Internet-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus emailliertem Karbonstahl > Mit Deckel > Für alle Herdarten und Backofen geeignet > Spülmaschinengeeignet > Fassungsvermögen ca. 700 ml > Größe ca. Ø 14 x 7 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20970358|2026-12-25": {
    "kl_nr": "20970358",
    "title": "BLEND-A-DENT",
@@ -14270,14 +13515,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20971875|2026-12-26": {
+  "20971875|2027-01-03": {
    "kl_nr": "20971875",
    "title": "CRIVIT®",
    "subtitle": "Outdoorsocken",
    "price": "3.99",
    "unit": "je 2 Paar",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20971875_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14287,14 +13532,14 @@
     "Nächste Woche"
    ]
   },
-  "20971924|2026-12-26": {
+  "20971924|2027-01-03": {
    "kl_nr": "20971924",
    "title": "PARKSIDE®",
    "subtitle": "Herren-Thermo-Langarmshirt",
    "price": "5.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20971924_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14304,14 +13549,14 @@
     "Nächste Woche"
    ]
   },
-  "20971925|2026-12-26": {
+  "20971925|2027-01-03": {
    "kl_nr": "20971925",
    "title": "PARKSIDE®",
    "subtitle": "Herren-Fleecejacke",
    "price": "12.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20971925_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14379,31 +13624,14 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20974500|2026-12-26": {
-   "kl_nr": "20974500",
-   "title": "DENTALUX®",
-   "subtitle": "Zahnbürstenköpfe »Sonic White & Clean«",
-   "price": "4.99",
-   "unit": "je 6-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066627993015_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066627993015_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Für Schallzahnbürsten > Borsten aus Celanese®-Nylon-Filamenten > Mit Pedex®-Indikatorfilamenten > Mit Indikationsringen in 2 versch. Farben > Kompatibel mit Philips Sonicare® Akku-Zahnbürste",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20974514|2026-12-26": {
+  "20974514|2027-01-03": {
    "kl_nr": "20974514",
    "title": "CRIVIT®",
    "subtitle": "Stretch-Band",
    "price": "1.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169693_DE_V_8981-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14413,36 +13641,19 @@
     "Nächste Woche"
    ]
   },
-  "20974515|2026-12-26": {
+  "20974515|2027-01-03": {
    "kl_nr": "20974515",
    "title": "CRIVIT®",
    "subtitle": "Hula-Hoop-Reifen mit Gewicht",
    "price": "12.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20974515_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20974515_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Für ein effektives Hula-Hoop-Training > Ideal für Anfänger und Fortgeschrittene > Einfach zusammensteckbar > Einstellbar für Taillenumfänge von 60 bis 105 cm > Kein Herunterfallen des Reifens während Training > LED-Display mit Zählfunktion > 360°-Massage-Effekt durch flexible Pads > Ballgewicht mit längenverstellbarem Riemen > Größe ca. Ø 42 cm > 3 Jahre Garantie",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20974522|2026-12-26": {
-   "kl_nr": "20974522",
-   "title": "DENTALUX®",
-   "subtitle": "Schallzahnbürste »DSZB 3.7«",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20974522_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20974522_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Zur besonders gründliche Plaque-Entfernung > 28.000 bis 40.000 Bürstenkopfbewegungen/min > 6 Putzprogramme > 2-min-Timer mit 30-sec-Intervall > Abschaltautomatik nach 4 min > Andruckkontrolle per LED-Anzeige > Mit Farbdisplay > Akkulaufzeit bis zu 90 min > Induktive Ladestation > Zahnbürste und Ladestation IPX-7-geschützt > Kompatibel mit Köpfen von Philips Sonicare® > Mit 2 farbig gekennzeichneten Bürstenköpfen > Reise-Etui mit Anschluss und Ladefunktion > Inkl. USB-Kabel und Adapter",
    "sections": [
     "Nächste Woche"
    ]
@@ -14487,50 +13698,14 @@
     "Feuerwerk für Jugendliche"
    ]
   },
-  "20974548|2026-12-26": {
-   "kl_nr": "20974548",
-   "title": "KESPER",
-   "subtitle": "Seiher mit Schale",
-   "price": "3.99",
-   "unit": "je 2-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4000270908064_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4000270908064_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 12.99",
-   "description": "> Aus Edelstahl > Schüssel mit Anti-Rutsch-Boden > Spülmaschinengeeignet > Fassungsvermögen ca. 1.200 ml > Größe ca. Ø 19 x 8 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20974551|2026-12-26": {
-   "kl_nr": "20974551",
-   "title": "KESPER",
-   "subtitle": "Küchensieb",
-   "price": "2.49",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4000270908057_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4000270908057_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 6.99",
-   "description": "> Aus Edelstahl > Spülmaschinengeeignet > Größe ca. Ø 20 x 7 cm",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20974576|2026-12-26": {
+  "20974576|2027-01-03": {
    "kl_nr": "20974576",
    "title": "CRIVIT®",
    "subtitle": "Mini-Bänder-Set",
    "price": "1.99",
    "unit": "je 3-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169716_DE_V_1071-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14540,14 +13715,14 @@
     "Nächste Woche"
    ]
   },
-  "20974577|2026-12-26": {
+  "20974577|2027-01-03": {
    "kl_nr": "20974577",
    "title": "CRIVIT®",
    "subtitle": "Loop-Band-Set",
    "price": "1.99",
    "unit": "je 2-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169723_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14557,14 +13732,14 @@
     "Nächste Woche"
    ]
   },
-  "20974579|2026-12-26": {
+  "20974579|2027-01-03": {
    "kl_nr": "20974579",
    "title": "CRIVIT®",
    "subtitle": "Liegestützgriffe-Set",
    "price": "1.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169730_DE_V_5550-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14574,14 +13749,14 @@
     "Nächste Woche"
    ]
   },
-  "20974580|2026-12-26": {
+  "20974580|2027-01-03": {
    "kl_nr": "20974580",
    "title": "CRIVIT®",
    "subtitle": "Handtrainer",
    "price": "1.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169747_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14610,14 +13785,14 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "20974618|2026-12-26": {
+  "20974618|2027-01-03": {
    "kl_nr": "20974618",
    "title": "CRIVIT®",
    "subtitle": "Ab-Roller",
    "price": "9.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628117083_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14627,14 +13802,14 @@
     "Nächste Woche"
    ]
   },
-  "20974635|2026-12-26": {
+  "20974635|2027-01-03": {
    "kl_nr": "20974635",
    "title": "CRIVIT®",
    "subtitle": "Knöchelgewichte-Set",
    "price": "1.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628169709_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14661,23 +13836,6 @@
    "description": "knusprig paniert, tiefgefroren",
    "sections": [
     "Unsere Preisknüller zum Wochenende"
-   ]
-  },
-  "20978003|2026-12-26": {
-   "kl_nr": "20978003",
-   "title": "TEFAL",
-   "subtitle": "Topfset »Jamie Oliver« ca. Ø 16/20/24 cm",
-   "price": "69.99",
-   "unit": "je 3-teilig",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/3168430339897_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/3168430339897_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Aus Edelstahl > Mit Thermo-Fusion-Technologie > Messskala an der Innenseite > Genietete Komfortgriffe mit Silikoneinlage > Mit Glasdeckeln > Für alle Herdarten und Backofen (bis 175 °C) > Spülmaschinengeeignet > Stielkasserolle ca. Ø 16 cm > Töpfe ca. Ø 20 und 24 cm",
-   "sections": [
-    "Nächste Woche"
    ]
   },
   "20980147|2026-12-25": {
@@ -14816,14 +13974,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20980662|2026-12-26": {
+  "20980662|2027-01-03": {
    "kl_nr": "20980662",
    "title": "PARKSIDE PERFORMANCE®",
    "subtitle": "Herren-Arbeitsbundhose",
    "price": "19.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20980662_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14911,24 +14069,6 @@
     "Unsere Preisknüller zum Wochenende"
    ]
   },
-  "20983424|2026-12-26": {
-   "kl_nr": "20983424",
-   "title": "MAGNIVISION",
-   "subtitle": "Kombilösung »Basic«",
-   "price": "4.99",
-   "unit": "je 500-ml-Flasche",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8023384002356_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8023384002356_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "base_price": "(1 l = 9.98)",
-   "description": "> All-in-One-Lösung für weiche Kontaktlinsen > Zum Reinigen, Spülen, Desinfizieren, Aufbewahren > Boratfrei mit natürlichem Phosphatpuffer > Hergestellt in Europa",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
   "20984793|2026-12-25": {
    "kl_nr": "20984793",
    "title": "ADLER",
@@ -14947,14 +14087,14 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20984914|2026-12-26": {
+  "20984914|2027-01-03": {
    "kl_nr": "20984914",
    "title": "W5",
    "subtitle": "Wäschekorb",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20984914_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14964,14 +14104,14 @@
     "Nächste Woche"
    ]
   },
-  "20984944|2026-12-26": {
+  "20984944|2027-01-03": {
    "kl_nr": "20984944",
    "title": "PARKSIDE PERFORMANCE®",
    "subtitle": "Herren-Arbeitsjacke 3 in 1 reflektierend",
    "price": "29.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628160515_DE_V_3886-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -14981,35 +14121,35 @@
     "Nächste Woche"
    ]
   },
-  "20984947|2026-12-26": {
+  "20984947|2027-01-03": {
    "kl_nr": "20984947",
    "title": "W5",
    "subtitle": "Flaschen-Sammelbehälter",
    "price": "12.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628129130_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628129130_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4066628129130_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4066628129130_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "description": "> Aus strapazierfähigem, pflegeleichtem Material > Mit Klappdeckel und integriertem Schnell-Einwurf > Für ca. 30 leere 1,5-l-Flaschen (ca. 100 l) > Stabiler Stand durch einsetzbares Gestänge > Abnehmbare Tragetasche mit 2 Griffen > Platzsparend zusammenfaltbar > Tragetasche maschinenwaschbar > Belastbarkeit Behälter/Tasche je max. 5 kg > Sammelbehälter ca. B 43 x H 75 x T 33 cm > Tragetasche ca. B 36 x H 70 x T 28 cm",
    "sections": [
     "Nächste Woche"
    ]
   },
-  "20985523|2026-12-26": {
+  "20985523|2027-01-03": {
    "kl_nr": "20985523",
    "title": "MEDIARANGE",
    "subtitle": "USB-Stick Doppelpack »MR911«",
    "price": "9.99",
    "unit": "je 2-St.-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260459619468_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260459619468_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4260459619468_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4260459619468_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 15.99",
    "description": "> Kapazität je 32 GB > USB 2.0",
    "sections": [
@@ -15034,14 +14174,14 @@
     "Nächste Woche"
    ]
   },
-  "20986058|2026-12-26": {
+  "20986058|2027-01-03": {
    "kl_nr": "20986058",
    "title": "PHILIPS",
    "subtitle": "Beutelstaubsauger »XD1142.10«",
    "price": "64.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8720389073991_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15108,14 +14248,14 @@
     "Nächste Woche"
    ]
   },
-  "20986794|2026-12-26": {
+  "20986794|2027-01-03": {
    "kl_nr": "20986794",
    "title": "MEBUS",
    "subtitle": "LED-Taschenlampe »37780«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805377806_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15126,38 +14266,20 @@
     "Nächste Woche"
    ]
   },
-  "20986795|2026-12-26": {
+  "20986795|2027-01-03": {
    "kl_nr": "20986795",
    "title": "MEBUS",
    "subtitle": "Taschenlampe »37779«",
    "price": "4.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805377790_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
    "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017805377790_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 12.99",
    "description": "> Extrahelles Licht mit bis zu 1.000 lm > Versch. Leuchtmodi > Mit magnetischer Rückseite > Wiederaufladbar dank integriertem Akkus > Spritzwassergeschützt (IPX4)",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20986833|2026-12-26": {
-   "kl_nr": "20986833",
-   "title": "MEBUS",
-   "subtitle": "Wetterstation »11365«",
-   "price": "9.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4017805113657_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/4017805113657_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 24.99",
-   "description": "> Innen- und Außenthermometer > Anzeige von Tag, Monat und Wochentag > Weckfunktion > Inkl. Funksensor und Batterien",
    "sections": [
     "Nächste Woche"
    ]
@@ -15182,14 +14304,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20987763|2026-12-26": {
+  "20987763|2027-01-03": {
    "kl_nr": "20987763",
    "title": "VALE",
    "subtitle": "Android-Tablet »V10E LTE-464«",
    "price": "99.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20987763_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15236,14 +14358,14 @@
     "Obst, Gemüse, Pflanzen"
    ]
   },
-  "20988077|2026-12-26": {
+  "20988077|2027-01-03": {
    "kl_nr": "20988077",
    "title": "INTENSO",
    "subtitle": "Powerbank »B10000«",
    "price": "7.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4034303037513_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15254,32 +14376,14 @@
     "Nächste Woche"
    ]
   },
-  "20988670|2026-12-26": {
-   "kl_nr": "20988670",
-   "title": "PHILIPS",
-   "subtitle": "Haarschneider »HC3721/15«",
-   "price": "24.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/8720689057486_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/8720689057486_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "old_price": "UVP 49.99",
-   "description": "> Selbstschärfende Edelstahl-Klingen > 6 Längeneinstellungen von 0,5 bis 15 mm > Trim-n-Flow für Schneiden in einem Zug > Netzbetrieb",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20989043|2026-12-26": {
+  "20989043|2027-01-03": {
    "kl_nr": "20989043",
    "title": "SHARP",
    "subtitle": "Smart-TV »40HD2225E«",
    "price": "199.00",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20989043_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15391,8 +14495,8 @@
    "shown_to": "2027-01-01",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/745883921461_DE_P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/745883921461_DE_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/745883921461_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
+   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/745883921461_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
    "old_price": "UVP 39.99",
    "description": "> Schnelles Laden mit bis zu 50 W > 2 USB-C-Ausgänge > Unterstützt PD 3.1, PPS und SFC 2.0 > Kompakte Größe > Ideal für Reisen > Inkl. Ladekabel USB-C/USB-C",
    "sections": [
@@ -15439,14 +14543,14 @@
     "Fleisch, Geflügel, Wurst"
    ]
   },
-  "20993022|2026-12-26": {
+  "20993022|2027-01-03": {
    "kl_nr": "20993022",
    "title": "DENVER",
    "subtitle": "ANC-Bluetooth-Kopfhörer »BTN-211«",
    "price": "14.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20993022_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15496,31 +14600,14 @@
     "Silvester zum besten Preis"
    ]
   },
-  "20997071|2026-12-26": {
-   "kl_nr": "20997071",
-   "title": "SENSIPLAST®",
-   "subtitle": "Migräne-Maske",
-   "price": "5.99",
-   "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
-   "sales_from": "2027-01-04",
-   "sales_to": "2027-01-09",
-   "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/20997071_Internet?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
-   "thumbnail_2x": "https://kaufland.media.schwarz/is/image/schwarz/20997071_Internet?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-   "description": "> Tragbares Medizinprodukt > Zur Kälte- und Wärmeanwendung (5 - 42 °C) > Für Gesichts-, Stirn- und Schläfenbereich > Kältefunktion zur Symptomlinderung > Wärmefunktion zur Muskelentspannung > Wiederverwendbar > Größe ca. 57 x 15 cm (ca. 550 g)",
-   "sections": [
-    "Nächste Woche"
-   ]
-  },
-  "20998353|2026-12-26": {
+  "20998353|2027-01-03": {
    "kl_nr": "20998353",
    "title": "FONTASTIC",
    "subtitle": "Ladekabel USB-A auf USB-C",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4024559501302_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15530,14 +14617,14 @@
     "Nächste Woche"
    ]
   },
-  "20998365|2026-12-26": {
+  "20998365|2027-01-03": {
    "kl_nr": "20998365",
    "title": "FONTASTIC",
    "subtitle": "Ladekabel USB-C auf USB-C",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4024559501326_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15547,14 +14634,14 @@
     "Nächste Woche"
    ]
   },
-  "20998367|2026-12-26": {
+  "20998367|2027-01-03": {
    "kl_nr": "20998367",
    "title": "FONTASTIC",
    "subtitle": "Ladekabel USB-A auf 8-Pin",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4024559501340_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15564,14 +14651,14 @@
     "Nächste Woche"
    ]
   },
-  "20998369|2026-12-26": {
+  "20998369|2027-01-03": {
    "kl_nr": "20998369",
    "title": "FONTASTIC",
    "subtitle": "Ladekabel USB-C auf 8-Pin",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4024559501364_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15581,14 +14668,14 @@
     "Nächste Woche"
    ]
   },
-  "20998371|2026-12-26": {
+  "20998371|2027-01-03": {
    "kl_nr": "20998371",
    "title": "FONTASTIC",
    "subtitle": "3-in-1-Ladekabel",
    "price": "3.99",
    "unit": "je",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/4024559501388_DE_P-1?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15616,14 +14703,14 @@
     "Heim, Haus"
    ]
   },
-  "21007854|2026-12-26": {
+  "21007854|2027-01-03": {
    "kl_nr": "21007854",
    "title": "MEDIASHOP",
    "subtitle": "Schuhreiniger »pure100 ShoeShine«",
    "price": "7.99",
    "unit": "je 300-g-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE21007854-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15635,14 +14722,14 @@
     "Nächste Woche"
    ]
   },
-  "21007855|2026-12-26": {
+  "21007855|2027-01-03": {
    "kl_nr": "21007855",
    "title": "MEDIASHOP",
    "subtitle": "Outdoor-Spezialreiniger »pure100 OutdoorShine«",
    "price": "7.99",
    "unit": "je 500-g-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE21007855-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15654,14 +14741,14 @@
     "Nächste Woche"
    ]
   },
-  "21007856|2026-12-26": {
+  "21007856|2027-01-03": {
    "kl_nr": "21007856",
    "title": "MEDIASHOP",
    "subtitle": "Grill-/Backofenreiniger »pure100 GrillShine«",
    "price": "7.99",
    "unit": "je 500-g-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE21007856-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15673,14 +14760,14 @@
     "Nächste Woche"
    ]
   },
-  "21007885|2026-12-26": {
+  "21007885|2027-01-03": {
    "kl_nr": "21007885",
    "title": "MEDIASHOP",
    "subtitle": "Abflussreiniger-Granulat »pure100 GullyMagic«",
    "price": "14.99",
    "unit": "je 200-g-Packg.",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE21007885-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
@@ -15692,14 +14779,14 @@
     "Nächste Woche"
    ]
   },
-  "21007886|2026-12-26": {
+  "21007886|2027-01-03": {
    "kl_nr": "21007886",
    "title": "MEDIASHOP",
    "subtitle": "Reinigungskonzentrat »pure100 NavyClean«",
    "price": "12.99",
    "unit": "je 1-l-Flasche",
-   "shown_from": "2026-12-26",
-   "shown_to": "2027-01-01",
+   "shown_from": "2027-01-03",
+   "shown_to": "2027-01-09",
    "sales_from": "2027-01-04",
    "sales_to": "2027-01-09",
    "thumbnail": "https://kaufland.media.schwarz/is/image/schwarz/DE21007886-P?JGstbGVnYWN5LW9uc2l0ZS0xJA==",
